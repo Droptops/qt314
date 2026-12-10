@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/install-windows-3.11",
+        "ref": "sha256:1f1361b0012e1ad24054e7cfc039829459e8ab0631b3573d9b93499bf6b3563e",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "install-windows-3.11__aB3PvNe",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "45841da5-856a-4816-84cb-826233aae235"
+}

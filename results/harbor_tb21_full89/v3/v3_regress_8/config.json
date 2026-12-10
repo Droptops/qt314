@@ -1,0 +1,25 @@
+{
+    "job_name": "v3_regress_8",
+    "jobs_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3",
+    "agents": [
+        {
+            "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+        }
+    ],
+    "datasets": [
+        {
+            "name": "terminal-bench/terminal-bench-2-1",
+            "ref": "sha256:7d7bdc1cbedad549fc1140404bd4dc45e5fd0ea7c4186773687d177ad3a0699a",
+            "task_names": [
+                "terminal-bench/polyglot-c-py",
+                "terminal-bench/fix-git",
+                "terminal-bench/db-wal-recovery",
+                "terminal-bench/feal-differential-cryptanalysis",
+                "terminal-bench/qemu-alpine-ssh",
+                "terminal-bench/circuit-fibsqrt",
+                "terminal-bench/torch-tensor-parallelism",
+                "terminal-bench/sqlite-with-gcov"
+            ]
+        }
+    ]
+}

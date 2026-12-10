@@ -1,0 +1,56 @@
+{
+    "id": "3f12c9e6-ffc3-463d-b832-23951bc26cc9",
+    "started_at": "2026-12-10T15:48:10.474788",
+    "updated_at": "2026-12-10T16:08:04.040307",
+    "finished_at": "2026-12-10T16:08:04.040307",
+    "n_total_trials": 13,
+    "stats": {
+        "n_completed_trials": 13,
+        "n_errored_trials": 2,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "qt-fusion__terminal-bench/terminal-bench-2-1": {
+                "n_trials": 11,
+                "n_errors": 2,
+                "metrics": [
+                    {
+                        "mean": 0.46153846153846156
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "regex-chess__vcqBE9Q",
+                            "adaptive-rejection-sampler__YnkbWmn",
+                            "gcode-to-text__BBBSeEV",
+                            "dna-insert__azDUxEC",
+                            "largest-eigenval__qz8eofo",
+                            "fix-code-vulnerability__8Wc766E"
+                        ],
+                        "0.0": [
+                            "make-doom-for-mips__bcxQNSc",
+                            "video-processing__P83BhwB",
+                            "make-mips-interpreter__X6vmmhH",
+                            "install-windows-3.11__EiCzHQB",
+                            "pytorch-model-cli__QSLcrk7"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "BadRequestError": [
+                        "vulnerable-secret__ue3vneo",
+                        "break-filter-js-from-html__YY7CCPs"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 4154125,
+        "n_cache_tokens": null,
+        "n_output_tokens": 203127,
+        "cost_usd": 8.024619
+    }
+}

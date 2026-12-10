@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/adaptive-rejection-sampler",
+        "ref": "sha256:bcaa2399985cd57666018025846289ab25e193ae0dd8fb7f0ffab2410c24d4de",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "adaptive-rejection-sampler__YnkbWmn",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3/v3_failed_13",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "3f12c9e6-ffc3-463d-b832-23951bc26cc9"
+}

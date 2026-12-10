@@ -1,0 +1,46 @@
+{
+    "id": "77911caa-9d3f-467e-8c2d-ab3099071f0c",
+    "started_at": "2026-12-10T16:14:56.854031",
+    "updated_at": "2026-12-10T16:23:54.681541",
+    "finished_at": "2026-12-10T16:23:54.681541",
+    "n_total_trials": 8,
+    "stats": {
+        "n_completed_trials": 8,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "qt-fusion__terminal-bench/terminal-bench-2-1": {
+                "n_trials": 8,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "torch-tensor-parallelism__T66n6Qj",
+                            "qemu-alpine-ssh__KXTRShy",
+                            "circuit-fibsqrt__v4x3jaG",
+                            "feal-differential-cryptanalysis__rEL782J",
+                            "polyglot-c-py__kewosYD",
+                            "db-wal-recovery__oAp4P6b",
+                            "sqlite-with-gcov__vPVkwY4",
+                            "fix-git__kxRwKLF"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 862086,
+        "n_cache_tokens": null,
+        "n_output_tokens": 36631,
+        "cost_usd": 1.4406210000000002
+    }
+}

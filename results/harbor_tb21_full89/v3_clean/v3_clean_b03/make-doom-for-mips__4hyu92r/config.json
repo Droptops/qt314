@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/make-doom-for-mips",
+        "ref": "sha256:2d83dd3dee8e0f055e09973934cf0d7e3169a9cd90704cba5c8940b170be9498",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "make-doom-for-mips__4hyu92r",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "47be253a-8011-4f15-ad02-98d54e193d2f"
+}

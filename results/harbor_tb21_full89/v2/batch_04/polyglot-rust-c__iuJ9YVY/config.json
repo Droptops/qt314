@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/polyglot-rust-c",
+        "ref": "sha256:a33dc72e2278d225513c0724abe2e4539653d5ee7e4c2a90ba2d676586ba9f3d",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "polyglot-rust-c__iuJ9YVY",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5d76fe8c-055b-4d65-982b-6636eaac7d64"
+}

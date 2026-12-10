@@ -1,0 +1,2451 @@
+{
+  "n_total": 89,
+  "n_pass": 76,
+  "n_fail": 11,
+  "n_err": 2,
+  "pass_rate": 0.853933,
+  "total_recorded_cost_usd": 30.060972,
+  "model_costs": {},
+  "pie": {
+    "tasks_with_verdicts": 85,
+    "total_verdicts": 86,
+    "backends": {
+      "gemini-decision-1": 79,
+      "openai:gpt-6-luna": 2,
+      "gemini-decision-1+openai:gpt-6-luna": 5
+    },
+    "reject_tasks": [
+      [
+        "terminal-bench/make-doom-for-mips",
+        "FAIL",
+        [
+          "rollback_and_replan"
+        ]
+      ],
+      [
+        "terminal-bench/make-mips-interpreter",
+        "FAIL",
+        [
+          "rollback_and_replan"
+        ]
+      ],
+      [
+        "terminal-bench/polyglot-c-py",
+        "PASS",
+        [
+          "revise",
+          "accept"
+        ]
+      ],
+      [
+        "terminal-bench/regex-chess",
+        "FAIL",
+        [
+          "rollback_and_replan"
+        ]
+      ]
+    ],
+    "catch_then_pass": [
+      "terminal-bench/polyglot-c-py"
+    ],
+    "catch_and_fail": [
+      "terminal-bench/make-doom-for-mips",
+      "terminal-bench/make-mips-interpreter",
+      "terminal-bench/regex-chess"
+    ],
+    "accept_and_pass": 76,
+    "accept_and_fail": [
+      "terminal-bench/dna-insert",
+      "terminal-bench/fix-code-vulnerability",
+      "terminal-bench/gcode-to-text",
+      "terminal-bench/install-windows-3.11",
+      "terminal-bench/pytorch-model-cli",
+      "terminal-bench/video-processing"
+    ],
+    "no_verdict_fail": [
+      "terminal-bench/adaptive-rejection-sampler",
+      "terminal-bench/break-filter-js-from-html",
+      "terminal-bench/largest-eigenval",
+      "terminal-bench/vulnerable-secret"
+    ]
+  },
+  "tasks": [
+    {
+      "task": "terminal-bench/adaptive-rejection-sampler",
+      "batch": "batch_01",
+      "status": "ERR",
+      "reward": 0.0,
+      "exc_type": "AgentTimeoutError",
+      "turns": null,
+      "cost_usd": 0.0,
+      "n_in": 0,
+      "n_out": 0,
+      "dur_s": 920.9,
+      "pie_verdicts": [],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/adaptive-rejection-sampler__3zaXoVr"
+    },
+    {
+      "task": "terminal-bench/bn-fit-modify",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 12,
+      "cost_usd": 0.217307,
+      "n_in": 116914,
+      "n_out": 9195,
+      "dur_s": 557.8,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9851,
+          "rubric_score": 0.9911,
+          "confidence": 0.9851,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/bn-fit-modify__DAPQkJi"
+    },
+    {
+      "task": "terminal-bench/break-filter-js-from-html",
+      "batch": "batch_01",
+      "status": "FAIL",
+      "reward": 0.0,
+      "exc_type": null,
+      "turns": 33,
+      "cost_usd": 0.457475,
+      "n_in": 91495,
+      "n_out": 0,
+      "dur_s": 188.4,
+      "pie_verdicts": [],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/break-filter-js-from-html__qLXHkWv"
+    },
+    {
+      "task": "terminal-bench/build-cython-ext",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 26,
+      "cost_usd": 0.645429,
+      "n_in": 460874,
+      "n_out": 7844,
+      "dur_s": 314.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 26,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9634,
+          "rubric_score": 0.9861,
+          "confidence": 0.9634,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/build-cython-ext__rRKuh6R"
+    },
+    {
+      "task": "terminal-bench/build-pmars",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 9,
+      "cost_usd": 0.132097,
+      "n_in": 81393,
+      "n_out": 2433,
+      "dur_s": 93.7,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9771,
+          "rubric_score": 0.9798,
+          "confidence": 0.9771,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/build-pmars__Yyewort"
+    },
+    {
+      "task": "terminal-bench/build-pov-ray",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 24,
+      "cost_usd": 0.414338,
+      "n_in": 294613,
+      "n_out": 4606,
+      "dur_s": 234.0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 24,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9692,
+          "rubric_score": 0.9713,
+          "confidence": 0.9692,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/build-pov-ray__VoBYj2m"
+    },
+    {
+      "task": "terminal-bench/caffe-cifar-10",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 25,
+      "cost_usd": 0.437379,
+      "n_in": 309377,
+      "n_out": 4876,
+      "dur_s": 1258.4,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 25,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.976,
+          "rubric_score": 0.9836,
+          "confidence": 0.976,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/caffe-cifar-10__BwnF6aX"
+    },
+    {
+      "task": "terminal-bench/cancel-async-tasks",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 12,
+      "cost_usd": 0.186019,
+      "n_in": 103143,
+      "n_out": 5883,
+      "dur_s": 202.2,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9699,
+          "rubric_score": 0.9838,
+          "confidence": 0.9699,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/cancel-async-tasks__FcqQdeY"
+    },
+    {
+      "task": "terminal-bench/chess-best-move",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 16,
+      "cost_usd": 0.230738,
+      "n_in": 146689,
+      "n_out": 6252,
+      "dur_s": 245.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9686,
+          "rubric_score": 0.993,
+          "confidence": 0.9686,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/chess-best-move__iA3y3iE"
+    },
+    {
+      "task": "terminal-bench/circuit-fibsqrt",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 11,
+      "cost_usd": 0.227184,
+      "n_in": 121076,
+      "n_out": 8508,
+      "dur_s": 360.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9792,
+          "rubric_score": 0.9888,
+          "confidence": 0.9792,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/circuit-fibsqrt__dj7eCAy"
+    },
+    {
+      "task": "terminal-bench/cobol-modernization",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 12,
+      "cost_usd": 0.193099,
+      "n_in": 108525,
+      "n_out": 7572,
+      "dur_s": 166.1,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9836,
+          "rubric_score": 0.9866,
+          "confidence": 0.9836,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/cobol-modernization__27b9NfY"
+    },
+    {
+      "task": "terminal-bench/code-from-image",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 10,
+      "cost_usd": 0.099853,
+      "n_in": 60846,
+      "n_out": 2204,
+      "dur_s": 87.0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9616,
+          "rubric_score": 0.9716,
+          "confidence": 0.9616,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/code-from-image__BzdW93P"
+    },
+    {
+      "task": "terminal-bench/compile-compcert",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 24,
+      "cost_usd": 0.468261,
+      "n_in": 342902,
+      "n_out": 3857,
+      "dur_s": 672.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 24,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9764,
+          "rubric_score": 0.9744,
+          "confidence": 0.9764,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/compile-compcert__xg6gc2G"
+    },
+    {
+      "task": "terminal-bench/configure-git-webserver",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 11,
+      "cost_usd": 0.162089,
+      "n_in": 104633,
+      "n_out": 3129,
+      "dur_s": 170.6,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9664,
+          "rubric_score": 0.9858,
+          "confidence": 0.9664,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/configure-git-webserver__Yu7kq6W"
+    },
+    {
+      "task": "terminal-bench/constraints-scheduling",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 9,
+      "cost_usd": 0.155339,
+      "n_in": 64047,
+      "n_out": 6187,
+      "dur_s": 245.2,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9803,
+          "rubric_score": 1.0,
+          "confidence": 0.9803,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "openai:gpt-6-luna"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/constraints-scheduling__WUk2VoJ"
+    },
+    {
+      "task": "terminal-bench/count-dataset-tokens",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 15,
+      "cost_usd": 0.151208,
+      "n_in": 91914,
+      "n_out": 4059,
+      "dur_s": 146.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9507,
+          "rubric_score": 0.9772,
+          "confidence": 0.9507,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/count-dataset-tokens__DisJr7H"
+    },
+    {
+      "task": "terminal-bench/crack-7z-hash",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 13,
+      "cost_usd": 0.115691,
+      "n_in": 91283,
+      "n_out": 1145,
+      "dur_s": 189.6,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 13,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.99,
+          "rubric_score": 0.9892,
+          "confidence": 0.99,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/crack-7z-hash__uRu2VPe"
+    },
+    {
+      "task": "terminal-bench/custom-memory-heap-crash",
+      "batch": "batch_01",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 15,
+      "cost_usd": 0.23318,
+      "n_in": 161085,
+      "n_out": 3168,
+      "dur_s": 145.4,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9673,
+          "rubric_score": 0.9799,
+          "confidence": 0.9673,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01/custom-memory-heap-crash__vZmxQju"
+    },
+    {
+      "task": "terminal-bench/db-wal-recovery",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 7,
+      "cost_usd": 0.192729,
+      "n_in": 26451,
+      "n_out": 3806,
+      "dur_s": 476.7,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 7,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9764,
+          "rubric_score": 0.9862,
+          "confidence": 0.9764,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/db-wal-recovery__wSUsSsz"
+    },
+    {
+      "task": "terminal-bench/distribution-search",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 5,
+      "cost_usd": 0.07109,
+      "n_in": 16255,
+      "n_out": 3763,
+      "dur_s": 68.5,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 5,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9628,
+          "rubric_score": 0.9904,
+          "confidence": 0.9628,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/distribution-search__ZgKELfc"
+    },
+    {
+      "task": "terminal-bench/dna-assembly",
+      "batch": "batch_02",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 21,
+      "cost_usd": 0.422849,
+      "n_in": 268806,
+      "n_out": 11581,
+      "dur_s": 449.2,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 21,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9803,
+          "rubric_score": 1.0,
+          "confidence": 0.9803,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "openai:gpt-6-luna"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02/dna-assembly__gqvYfbn"
+    },
+    {
+      "task": "terminal-bench/dna-insert",
+      "batch": "batch_02_retry",
+      "status": "FAIL",
+      "reward": 0.0,
+      "exc_type": null,
+      "turns": 16,
+      "cost_usd": 0.411372,
+      "n_in": 240092,
+      "n_out": 4367,
+      "dur_s": 684.7,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9634,
+          "rubric_score": 0.9897,
+          "confidence": 0.9634,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/dna-insert__TSfwHSQ"
+    },
+    {
+      "task": "terminal-bench/extract-elf",
+      "batch": "batch_02",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 14,
+      "cost_usd": 0.258046,
+      "n_in": 156646,
+      "n_out": 6683,
+      "dur_s": 224.2,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 14,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9618,
+          "rubric_score": 0.9819,
+          "confidence": 0.9618,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02/extract-elf__fPJvETo"
+    },
+    {
+      "task": "terminal-bench/extract-moves-from-video",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 28,
+      "cost_usd": 0.890481,
+      "n_in": 629946,
+      "n_out": 15385,
+      "dur_s": 547.3,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 28,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9568,
+          "rubric_score": 0.987,
+          "confidence": 0.9568,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/extract-moves-from-video__uH5gnT3"
+    },
+    {
+      "task": "terminal-bench/feal-differential-cryptanalysis",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 7,
+      "cost_usd": 0.17802,
+      "n_in": 29397,
+      "n_out": 3673,
+      "dur_s": 534.0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 7,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.8779,
+          "rubric_score": 0.9756,
+          "confidence": 0.8779,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/feal-differential-cryptanalysis__CyfGPjj"
+    },
+    {
+      "task": "terminal-bench/feal-linear-cryptanalysis",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 9,
+      "cost_usd": 0.170043,
+      "n_in": 85986,
+      "n_out": 7052,
+      "dur_s": 188.7,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9833,
+          "rubric_score": 0.9873,
+          "confidence": 0.9833,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/feal-linear-cryptanalysis__GrZen7N"
+    },
+    {
+      "task": "terminal-bench/filter-js-from-html",
+      "batch": "batch_02",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 11,
+      "cost_usd": 0.201494,
+      "n_in": 108326,
+      "n_out": 8329,
+      "dur_s": 247.6,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9597,
+          "rubric_score": 0.9866,
+          "confidence": 0.9597,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02/filter-js-from-html__ieZ6vXF"
+    },
+    {
+      "task": "terminal-bench/financial-document-processor",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 14,
+      "cost_usd": 0.236065,
+      "n_in": 150468,
+      "n_out": 5319,
+      "dur_s": 599.8,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 14,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9774,
+          "rubric_score": 0.9916,
+          "confidence": 0.9774,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/financial-document-processor__MyhCZuR"
+    },
+    {
+      "task": "terminal-bench/fix-code-vulnerability",
+      "batch": "batch_02_retry",
+      "status": "FAIL",
+      "reward": 0.0,
+      "exc_type": null,
+      "turns": 11,
+      "cost_usd": 0.155169,
+      "n_in": 99722,
+      "n_out": 2323,
+      "dur_s": 163.6,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9649,
+          "rubric_score": 0.9813,
+          "confidence": 0.9649,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/fix-code-vulnerability__tSX4heu"
+    },
+    {
+      "task": "terminal-bench/fix-git",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 8,
+      "cost_usd": 0.064371,
+      "n_in": 35231,
+      "n_out": 1746,
+      "dur_s": 61.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 8,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9793,
+          "rubric_score": 0.9848,
+          "confidence": 0.9793,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/fix-git__JCMnXGT"
+    },
+    {
+      "task": "terminal-bench/fix-ocaml-gc",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 23,
+      "cost_usd": 1.598635,
+      "n_in": 277460,
+      "n_out": 11438,
+      "dur_s": 1459.5,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 23,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.78,
+          "rubric_score": 1.0,
+          "confidence": 0.7188,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1+openai:gpt-6-luna"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/fix-ocaml-gc__dfUHyGc"
+    },
+    {
+      "task": "terminal-bench/gcode-to-text",
+      "batch": "batch_02_retry",
+      "status": "FAIL",
+      "reward": 0.0,
+      "exc_type": null,
+      "turns": 15,
+      "cost_usd": 1.06578,
+      "n_in": 165897,
+      "n_out": 12000,
+      "dur_s": 654.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.8359,
+          "rubric_score": 0.9515,
+          "confidence": 0.8359,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/gcode-to-text__kMZjUaH"
+    },
+    {
+      "task": "terminal-bench/git-leak-recovery",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 7,
+      "cost_usd": 0.064888,
+      "n_in": 28766,
+      "n_out": 2268,
+      "dur_s": 84.3,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 7,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9876,
+          "rubric_score": 0.988,
+          "confidence": 0.9876,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/git-leak-recovery__5XYRnNn"
+    },
+    {
+      "task": "terminal-bench/git-multibranch",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 11,
+      "cost_usd": 0.165224,
+      "n_in": 83882,
+      "n_out": 6237,
+      "dur_s": 156.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9722,
+          "rubric_score": 0.9846,
+          "confidence": 0.9722,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/git-multibranch__WbLKBM5"
+    },
+    {
+      "task": "terminal-bench/gpt2-codegolf",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 14,
+      "cost_usd": 0.958074,
+      "n_in": 118134,
+      "n_out": 18148,
+      "dur_s": 662.1,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 14,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.982,
+          "rubric_score": 0.9837,
+          "confidence": 0.982,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/gpt2-codegolf__5vP2HJX"
+    },
+    {
+      "task": "terminal-bench/headless-terminal",
+      "batch": "batch_02_retry",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 10,
+      "cost_usd": 0.138912,
+      "n_in": 66993,
+      "n_out": 6341,
+      "dur_s": 278.7,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9748,
+          "rubric_score": 0.9931,
+          "confidence": 0.9748,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry/headless-terminal__GZaBurK"
+    },
+    {
+      "task": "terminal-bench/hf-model-inference",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 8,
+      "cost_usd": 0.080434,
+      "n_in": 31237,
+      "n_out": 3567,
+      "dur_s": 117.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 8,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9758,
+          "rubric_score": 0.9913,
+          "confidence": 0.9758,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/hf-model-inference__kRpqu2e"
+    },
+    {
+      "task": "terminal-bench/install-windows-3.11",
+      "batch": "batch_03",
+      "status": "FAIL",
+      "reward": 0.0,
+      "exc_type": null,
+      "turns": 33,
+      "cost_usd": 0.632154,
+      "n_in": 446351,
+      "n_out": 9449,
+      "dur_s": 572.1,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 33,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9652,
+          "rubric_score": 0.9811,
+          "confidence": 0.9652,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/install-windows-3.11__aB3PvNe"
+    },
+    {
+      "task": "terminal-bench/kv-store-grpc",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 9,
+      "cost_usd": 0.07697,
+      "n_in": 32953,
+      "n_out": 2733,
+      "dur_s": 90.0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9769,
+          "rubric_score": 0.9897,
+          "confidence": 0.9769,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/kv-store-grpc__PjZWPnb"
+    },
+    {
+      "task": "terminal-bench/large-scale-text-editing",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 16,
+      "cost_usd": 0.158893,
+      "n_in": 95191,
+      "n_out": 3418,
+      "dur_s": 284.3,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9738,
+          "rubric_score": 0.9764,
+          "confidence": 0.9738,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/large-scale-text-editing__d7Gbnr5"
+    },
+    {
+      "task": "terminal-bench/largest-eigenval",
+      "batch": "batch_03",
+      "status": "ERR",
+      "reward": 0.0,
+      "exc_type": "AgentTimeoutError",
+      "turns": null,
+      "cost_usd": 0.0,
+      "n_in": 0,
+      "n_out": 0,
+      "dur_s": 914.7,
+      "pie_verdicts": [],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/largest-eigenval__d3QwbgX"
+    },
+    {
+      "task": "terminal-bench/llm-inference-batching-scheduler",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 13,
+      "cost_usd": 0.413222,
+      "n_in": 240795,
+      "n_out": 16378,
+      "dur_s": 416.4,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 13,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9671,
+          "rubric_score": 0.9914,
+          "confidence": 0.9671,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/llm-inference-batching-scheduler__mjxvjV9"
+    },
+    {
+      "task": "terminal-bench/log-summary-date-ranges",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 8,
+      "cost_usd": 0.103862,
+      "n_in": 53925,
+      "n_out": 3525,
+      "dur_s": 71.7,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 8,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9578,
+          "rubric_score": 0.9901,
+          "confidence": 0.9578,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/log-summary-date-ranges__HEjNYnG"
+    },
+    {
+      "task": "terminal-bench/mailman",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 27,
+      "cost_usd": 1.197487,
+      "n_in": 395029,
+      "n_out": 10963,
+      "dur_s": 472.5,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 27,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9608,
+          "rubric_score": 0.972,
+          "confidence": 0.9608,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/mailman__oiem6yU"
+    },
+    {
+      "task": "terminal-bench/make-doom-for-mips",
+      "batch": "batch_03",
+      "status": "FAIL",
+      "reward": 0.0,
+      "exc_type": null,
+      "turns": 33,
+      "cost_usd": 1.358463,
+      "n_in": 663810,
+      "n_out": 83381,
+      "dur_s": 809.0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 33,
+          "approved": false,
+          "action": "rollback_and_replan",
+          "calibrated_prob": 0.0247,
+          "rubric_score": 0.4254,
+          "confidence": 0.9753,
+          "blocking_defects": [
+            "/app/doomgeneric_mips has not been built, so the required MIPS ELF is missing or unverified.",
+            "`node vm.js` has not been run; its stdout behavior is unverified.",
+            "`/tmp/frame.bmp` has not been generated or verified."
+          ],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1+openai:gpt-6-luna"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/make-doom-for-mips__HcHRQzq"
+    },
+    {
+      "task": "terminal-bench/make-mips-interpreter",
+      "batch": "batch_03",
+      "status": "FAIL",
+      "reward": 0.0,
+      "exc_type": null,
+      "turns": 33,
+      "cost_usd": 1.056015,
+      "n_in": 614866,
+      "n_out": 43280,
+      "dur_s": 841.3,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 33,
+          "approved": false,
+          "action": "rollback_and_replan",
+          "calibrated_prob": 0.0265,
+          "rubric_score": 0.1272,
+          "confidence": 0.9735,
+          "blocking_defects": [
+            "vm.js has not been created, so the required MIPS interpreter and system-call handling are absent and unverified.",
+            "node vm.js has not been run; successful boot of the MIPS ELF is unverified.",
+            "No first frame has been shown to be rendered and saved.",
+            "/app/doom.wad contains an HTML 404 page, so the available WAD is invalid and may prevent Doom from booting."
+          ],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1+openai:gpt-6-luna"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/make-mips-interpreter__TNS6GR6"
+    },
+    {
+      "task": "terminal-bench/mcmc-sampling-stan",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 16,
+      "cost_usd": 0.298023,
+      "n_in": 205548,
+      "n_out": 4387,
+      "dur_s": 706.6,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9761,
+          "rubric_score": 0.9851,
+          "confidence": 0.9761,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/mcmc-sampling-stan__XyoLjom"
+    },
+    {
+      "task": "terminal-bench/merge-diff-arc-agi-task",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 15,
+      "cost_usd": 0.246279,
+      "n_in": 170200,
+      "n_out": 3388,
+      "dur_s": 139.3,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9728,
+          "rubric_score": 0.9826,
+          "confidence": 0.9728,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/merge-diff-arc-agi-task__wmeqGXR"
+    },
+    {
+      "task": "terminal-bench/model-extraction-relu-logits",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 9,
+      "cost_usd": 0.176126,
+      "n_in": 96939,
+      "n_out": 6668,
+      "dur_s": 214.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9702,
+          "rubric_score": 0.9832,
+          "confidence": 0.9702,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/model-extraction-relu-logits__pbgodY6"
+    },
+    {
+      "task": "terminal-bench/modernize-scientific-stack",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 8,
+      "cost_usd": 0.090777,
+      "n_in": 41006,
+      "n_out": 3532,
+      "dur_s": 100.3,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 8,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9778,
+          "rubric_score": 0.99,
+          "confidence": 0.9778,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/modernize-scientific-stack__gzZ9suj"
+    },
+    {
+      "task": "terminal-bench/mteb-leaderboard",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 25,
+      "cost_usd": 0.39605,
+      "n_in": 273194,
+      "n_out": 6308,
+      "dur_s": 565.5,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 25,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9753,
+          "rubric_score": 0.9906,
+          "confidence": 0.9753,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/mteb-leaderboard__tHMJ8mW"
+    },
+    {
+      "task": "terminal-bench/mteb-retrieve",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 9,
+      "cost_usd": 0.10521,
+      "n_in": 52184,
+      "n_out": 3499,
+      "dur_s": 171.6,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9711,
+          "rubric_score": 0.9803,
+          "confidence": 0.9711,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/mteb-retrieve__FhAAb62"
+    },
+    {
+      "task": "terminal-bench/multi-source-data-merger",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 5,
+      "cost_usd": 0.070663,
+      "n_in": 22699,
+      "n_out": 3601,
+      "dur_s": 83.6,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 5,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9689,
+          "rubric_score": 0.989,
+          "confidence": 0.9689,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/multi-source-data-merger__GNmN493"
+    },
+    {
+      "task": "terminal-bench/nginx-request-logging",
+      "batch": "batch_03",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 7,
+      "cost_usd": 0.092779,
+      "n_in": 41788,
+      "n_out": 3273,
+      "dur_s": 81.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 7,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9734,
+          "rubric_score": 0.9868,
+          "confidence": 0.9734,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03/nginx-request-logging__rxPAxXD"
+    },
+    {
+      "task": "terminal-bench/openssl-selfsigned-cert",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 6,
+      "cost_usd": 0.060479,
+      "n_in": 20795,
+      "n_out": 2981,
+      "dur_s": 70.4,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 6,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9722,
+          "rubric_score": 0.9901,
+          "confidence": 0.9722,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/openssl-selfsigned-cert__v6jefPo"
+    },
+    {
+      "task": "terminal-bench/overfull-hbox",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 10,
+      "cost_usd": 0.108125,
+      "n_in": 56786,
+      "n_out": 3747,
+      "dur_s": 189.6,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9693,
+          "rubric_score": 0.982,
+          "confidence": 0.9693,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/overfull-hbox__iB8Er9A"
+    },
+    {
+      "task": "terminal-bench/password-recovery",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 11,
+      "cost_usd": 0.117604,
+      "n_in": 69276,
+      "n_out": 2978,
+      "dur_s": 106.5,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9754,
+          "rubric_score": 0.9837,
+          "confidence": 0.9754,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/password-recovery__fUcd97c"
+    },
+    {
+      "task": "terminal-bench/path-tracing",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 18,
+      "cost_usd": 0.449836,
+      "n_in": 337403,
+      "n_out": 3732,
+      "dur_s": 256.6,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 18,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9682,
+          "rubric_score": 0.9858,
+          "confidence": 0.9682,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/path-tracing__D5vkFQV"
+    },
+    {
+      "task": "terminal-bench/path-tracing-reverse",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 20,
+      "cost_usd": 0.501149,
+      "n_in": 363590,
+      "n_out": 6659,
+      "dur_s": 239.8,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 20,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9742,
+          "rubric_score": 0.9931,
+          "confidence": 0.9742,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/path-tracing-reverse__n273xXP"
+    },
+    {
+      "task": "terminal-bench/polyglot-c-py",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 16,
+      "cost_usd": 0.238067,
+      "n_in": 140254,
+      "n_out": 5285,
+      "dur_s": 185.4,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 13,
+          "approved": false,
+          "action": "revise",
+          "calibrated_prob": 0.5,
+          "rubric_score": 0.8162,
+          "confidence": 0.7053,
+          "blocking_defects": [
+            "The Python invocation was not executed because python3 is absent, so the required Python execution path is unverified."
+          ],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1+openai:gpt-6-luna"
+        },
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9812,
+          "rubric_score": 0.9803,
+          "confidence": 0.9812,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/polyglot-c-py__KCoZ2Gz"
+    },
+    {
+      "task": "terminal-bench/polyglot-rust-c",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 8,
+      "cost_usd": 0.114817,
+      "n_in": 27311,
+      "n_out": 4558,
+      "dur_s": 109.7,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 8,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9737,
+          "rubric_score": 0.9791,
+          "confidence": 0.9737,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/polyglot-rust-c__iuJ9YVY"
+    },
+    {
+      "task": "terminal-bench/portfolio-optimization",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 10,
+      "cost_usd": 0.168454,
+      "n_in": 86532,
+      "n_out": 7385,
+      "dur_s": 224.3,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9774,
+          "rubric_score": 0.9834,
+          "confidence": 0.9774,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/portfolio-optimization__j8etv3H"
+    },
+    {
+      "task": "terminal-bench/protein-assembly",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 23,
+      "cost_usd": 0.375024,
+      "n_in": 262123,
+      "n_out": 8360,
+      "dur_s": 372.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 23,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9738,
+          "rubric_score": 0.9891,
+          "confidence": 0.9738,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/protein-assembly__UwMK8qy"
+    },
+    {
+      "task": "terminal-bench/prove-plus-comm",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 5,
+      "cost_usd": 0.043496,
+      "n_in": 10160,
+      "n_out": 1725,
+      "dur_s": 62.2,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 5,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9326,
+          "rubric_score": 0.9855,
+          "confidence": 0.9326,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/prove-plus-comm__nAM62Zn"
+    },
+    {
+      "task": "terminal-bench/pypi-server",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 10,
+      "cost_usd": 0.082256,
+      "n_in": 39533,
+      "n_out": 2567,
+      "dur_s": 96.1,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.99,
+          "rubric_score": 0.9874,
+          "confidence": 0.99,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/pypi-server__fW2tNfR"
+    },
+    {
+      "task": "terminal-bench/pytorch-model-cli",
+      "batch": "batch_04",
+      "status": "FAIL",
+      "reward": 0.0,
+      "exc_type": null,
+      "turns": 16,
+      "cost_usd": 0.349078,
+      "n_in": 218399,
+      "n_out": 10772,
+      "dur_s": 263.2,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9775,
+          "rubric_score": 0.9919,
+          "confidence": 0.9775,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/pytorch-model-cli__2sAziXD"
+    },
+    {
+      "task": "terminal-bench/pytorch-model-recovery",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 11,
+      "cost_usd": 0.212869,
+      "n_in": 116687,
+      "n_out": 8283,
+      "dur_s": 197.8,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9763,
+          "rubric_score": 0.9874,
+          "confidence": 0.9763,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/pytorch-model-recovery__TxnktUW"
+    },
+    {
+      "task": "terminal-bench/qemu-alpine-ssh",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 11,
+      "cost_usd": 0.126528,
+      "n_in": 68294,
+      "n_out": 4349,
+      "dur_s": 165.8,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9732,
+          "rubric_score": 0.9935,
+          "confidence": 0.9732,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/qemu-alpine-ssh__CBhcC4f"
+    },
+    {
+      "task": "terminal-bench/qemu-startup",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 12,
+      "cost_usd": 0.123078,
+      "n_in": 63104,
+      "n_out": 4592,
+      "dur_s": 155.3,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9809,
+          "rubric_score": 0.9887,
+          "confidence": 0.9809,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/qemu-startup__jYcidLu"
+    },
+    {
+      "task": "terminal-bench/query-optimize",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 16,
+      "cost_usd": 0.2788,
+      "n_in": 176479,
+      "n_out": 7616,
+      "dur_s": 848.3,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9606,
+          "rubric_score": 0.9859,
+          "confidence": 0.9606,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/query-optimize__fVhMMD3"
+    },
+    {
+      "task": "terminal-bench/raman-fitting",
+      "batch": "batch_04",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 15,
+      "cost_usd": 0.267906,
+      "n_in": 168353,
+      "n_out": 7179,
+      "dur_s": 245.8,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9444,
+          "rubric_score": 0.9884,
+          "confidence": 0.9444,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/raman-fitting__UnJDkGh"
+    },
+    {
+      "task": "terminal-bench/regex-chess",
+      "batch": "batch_04",
+      "status": "FAIL",
+      "reward": 0.0,
+      "exc_type": null,
+      "turns": 33,
+      "cost_usd": 0.316948,
+      "n_in": 208303,
+      "n_out": 3918,
+      "dur_s": 1977.4,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 33,
+          "approved": false,
+          "action": "rollback_and_replan",
+          "calibrated_prob": 0.01,
+          "rubric_score": 0.3302,
+          "confidence": 0.99,
+          "blocking_defects": [
+            "/app/re.json has not been written, so the required regex-and-replacement list is missing.",
+            "No end-to-end verification was run for the required example or for legal move generation, including castling, queen promotion, and en-passant."
+          ],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1+openai:gpt-6-luna"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04/regex-chess__yymf8xq"
+    },
+    {
+      "task": "terminal-bench/regex-log",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 10,
+      "cost_usd": 0.128731,
+      "n_in": 61612,
+      "n_out": 4748,
+      "dur_s": 134.5,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9553,
+          "rubric_score": 0.969,
+          "confidence": 0.9553,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/regex-log__8zcQRzY"
+    },
+    {
+      "task": "terminal-bench/reshard-c4-data",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 14,
+      "cost_usd": 0.252264,
+      "n_in": 147288,
+      "n_out": 8743,
+      "dur_s": 296.5,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 14,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9873,
+          "rubric_score": 0.9884,
+          "confidence": 0.9873,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/reshard-c4-data__n9f3sX6"
+    },
+    {
+      "task": "terminal-bench/rstan-to-pystan",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 28,
+      "cost_usd": 0.682696,
+      "n_in": 505054,
+      "n_out": 5704,
+      "dur_s": 551.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 28,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9659,
+          "rubric_score": 0.9789,
+          "confidence": 0.9659,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/rstan-to-pystan__eSTRJah"
+    },
+    {
+      "task": "terminal-bench/sam-cell-seg",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 21,
+      "cost_usd": 0.501928,
+      "n_in": 308953,
+      "n_out": 15501,
+      "dur_s": 562.9,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 21,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9534,
+          "rubric_score": 0.9899,
+          "confidence": 0.9534,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/sam-cell-seg__ny4L4bR"
+    },
+    {
+      "task": "terminal-bench/sanitize-git-repo",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 26,
+      "cost_usd": 0.557126,
+      "n_in": 406473,
+      "n_out": 5886,
+      "dur_s": 231.3,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 26,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9741,
+          "rubric_score": 0.9694,
+          "confidence": 0.9741,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/sanitize-git-repo__8yE22jc"
+    },
+    {
+      "task": "terminal-bench/schemelike-metacircular-eval",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 33,
+      "cost_usd": 1.311435,
+      "n_in": 932983,
+      "n_out": 21858,
+      "dur_s": 741.8,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 33,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.951,
+          "rubric_score": 0.9796,
+          "confidence": 0.951,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/schemelike-metacircular-eval__wtoqka2"
+    },
+    {
+      "task": "terminal-bench/sparql-university",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 15,
+      "cost_usd": 0.26554,
+      "n_in": 155561,
+      "n_out": 8985,
+      "dur_s": 192.8,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9695,
+          "rubric_score": 0.9922,
+          "confidence": 0.9695,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/sparql-university__C36n94j"
+    },
+    {
+      "task": "terminal-bench/sqlite-db-truncate",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 8,
+      "cost_usd": 0.081251,
+      "n_in": 36775,
+      "n_out": 3914,
+      "dur_s": 89.3,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 8,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9826,
+          "rubric_score": 0.9892,
+          "confidence": 0.9826,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/sqlite-db-truncate__5vZv56X"
+    },
+    {
+      "task": "terminal-bench/sqlite-with-gcov",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 15,
+      "cost_usd": 0.188653,
+      "n_in": 127151,
+      "n_out": 2497,
+      "dur_s": 139.4,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9734,
+          "rubric_score": 0.9823,
+          "confidence": 0.9734,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/sqlite-with-gcov__JcTauzi"
+    },
+    {
+      "task": "terminal-bench/torch-pipeline-parallelism",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 23,
+      "cost_usd": 0.400274,
+      "n_in": 251301,
+      "n_out": 10268,
+      "dur_s": 945.1,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 23,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9622,
+          "rubric_score": 0.9814,
+          "confidence": 0.9622,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/torch-pipeline-parallelism__Sg8LcpU"
+    },
+    {
+      "task": "terminal-bench/torch-tensor-parallelism",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 15,
+      "cost_usd": 0.227345,
+      "n_in": 132705,
+      "n_out": 6864,
+      "dur_s": 265.2,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.966,
+          "rubric_score": 0.9842,
+          "confidence": 0.966,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/torch-tensor-parallelism__Y8AExgN"
+    },
+    {
+      "task": "terminal-bench/train-fasttext",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 31,
+      "cost_usd": 0.67117,
+      "n_in": 493739,
+      "n_out": 6881,
+      "dur_s": 2548.1,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 31,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9767,
+          "rubric_score": 0.9776,
+          "confidence": 0.9767,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/train-fasttext__sgjkkn6"
+    },
+    {
+      "task": "terminal-bench/tune-mjcf",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 18,
+      "cost_usd": 0.323923,
+      "n_in": 204258,
+      "n_out": 9386,
+      "dur_s": 372.7,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 18,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9527,
+          "rubric_score": 0.9833,
+          "confidence": 0.9527,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/tune-mjcf__VzFxBiC"
+    },
+    {
+      "task": "terminal-bench/video-processing",
+      "batch": "batch_05",
+      "status": "FAIL",
+      "reward": 0.0,
+      "exc_type": null,
+      "turns": 21,
+      "cost_usd": 0.508973,
+      "n_in": 333062,
+      "n_out": 12434,
+      "dur_s": 361.8,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 21,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9858,
+          "rubric_score": 0.9876,
+          "confidence": 0.9858,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/video-processing__A75QMVJ"
+    },
+    {
+      "task": "terminal-bench/vulnerable-secret",
+      "batch": "batch_05",
+      "status": "FAIL",
+      "reward": 0.0,
+      "exc_type": null,
+      "turns": 33,
+      "cost_usd": 0.44675,
+      "n_in": 89350,
+      "n_out": 0,
+      "dur_s": 172.4,
+      "pie_verdicts": [],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/vulnerable-secret__H8wTHCQ"
+    },
+    {
+      "task": "terminal-bench/winning-avg-corewars",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 33,
+      "cost_usd": 1.140172,
+      "n_in": 863707,
+      "n_out": 7495,
+      "dur_s": 614.2,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 33,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9348,
+          "rubric_score": 0.9905,
+          "confidence": 0.9348,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/winning-avg-corewars__U9fv2Ab"
+    },
+    {
+      "task": "terminal-bench/write-compressor",
+      "batch": "batch_05",
+      "status": "PASS",
+      "reward": 1.0,
+      "exc_type": null,
+      "turns": 9,
+      "cost_usd": 0.114892,
+      "n_in": 65194,
+      "n_out": 3748,
+      "dur_s": 127.5,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9709,
+          "rubric_score": 0.9859,
+          "confidence": 0.9709,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "trial_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05/write-compressor__AXe6JtW"
+    }
+  ]
+}

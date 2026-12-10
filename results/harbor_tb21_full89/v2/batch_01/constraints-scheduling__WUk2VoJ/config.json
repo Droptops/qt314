@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/constraints-scheduling",
+        "ref": "sha256:91dd6f87e1ee508328d5aafbd99a6bd1ccc47bc22671b4aaa4060bda492deb53",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "constraints-scheduling__WUk2VoJ",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_01",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "0a2e11aa-a561-469c-8f2e-cd64596b0e71"
+}

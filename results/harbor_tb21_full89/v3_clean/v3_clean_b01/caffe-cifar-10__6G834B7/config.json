@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/caffe-cifar-10",
+        "ref": "sha256:7b0045106d7d5af724efe96b610ba64f7893f5c88528401c573c4d47e384e2bf",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "caffe-cifar-10__6G834B7",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b01",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5084cc3f-5db5-4067-b1e0-fae5bc1a668e"
+}

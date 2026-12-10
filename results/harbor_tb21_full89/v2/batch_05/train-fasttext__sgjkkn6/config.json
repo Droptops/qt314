@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/train-fasttext",
+        "ref": "sha256:460fc0818971ec83545a76805267b65459128fad52e68c26a199a0d74022badb",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "train-fasttext__sgjkkn6",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "dc676897-0fdf-4f74-8a0d-9297a61f208f"
+}

@@ -1,0 +1,1216 @@
+{
+  "dataset": "terminal-bench/terminal-bench-2-1@sha256:7d7bdc1cbedad549fc1140404bd4dc45e5fd0ea7c4186773687d177ad3a0699a",
+  "v2_full89_pass": 76,
+  "v2_full89_total": 89,
+  "v2_full89_rate": 0.853933,
+  "v2_recorded_cost_usd": 30.061,
+  "v3_failed_13_effective_pass": 7,
+  "v3_failed_13_total": 13,
+  "v3_regress_8_pass": 8,
+  "v3_regress_8_total": 8,
+  "combined_v3_pass": 83,
+  "combined_v3_total": 89,
+  "combined_v3_rate": 0.932584,
+  "v3_total_recorded_cost_usd": 9.723609,
+  "v3_effective_failed13_cost_usd": 8.249645,
+  "v3_regress8_cost_usd": 1.440621,
+  "cumulative_recorded_cost_usd": 39.784609,
+  "v3_failed_13_raw": [
+    {
+      "job": "v3_failed_13",
+      "task": "adaptive-rejection-sampler",
+      "full_task_name": "terminal-bench/adaptive-rejection-sampler",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 11,
+      "wall_s": 799.1,
+      "cost_usd": 2.042796,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 103275,
+      "output_tokens": 80349,
+      "pie_audits": 0,
+      "pie_interventions": 0,
+      "pie_verdicts": [],
+      "models": {
+        "claude-opus-5-5": 6,
+        "gemini-4-neon": 5
+      },
+      "result_relpath": "v3_failed_13/adaptive-rejection-sampler__YnkbWmn/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "break-filter-js-from-html",
+      "full_task_name": "terminal-bench/break-filter-js-from-html",
+      "passed": false,
+      "reward": null,
+      "exception": "BadRequestError",
+      "turns": 2,
+      "wall_s": 17.6,
+      "cost_usd": 0.015396,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 2675,
+      "output_tokens": 214,
+      "pie_audits": 0,
+      "pie_interventions": 0,
+      "pie_verdicts": [],
+      "models": {
+        "gpt-6.2-sol": 1,
+        "claude-opus-5-5": 1
+      },
+      "result_relpath": "v3_failed_13/break-filter-js-from-html__YY7CCPs/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "dna-insert",
+      "full_task_name": "terminal-bench/dna-insert",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 17,
+      "wall_s": 185.7,
+      "cost_usd": 0.227761,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 155016,
+      "output_tokens": 6116,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 17,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9817,
+          "rubric_score": 0.9899,
+          "confidence": 0.9817,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 16
+      },
+      "result_relpath": "v3_failed_13/dna-insert__azDUxEC/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "fix-code-vulnerability",
+      "full_task_name": "terminal-bench/fix-code-vulnerability",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 15,
+      "wall_s": 190.0,
+      "cost_usd": 0.182611,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 116912,
+      "output_tokens": 2875,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9798,
+          "rubric_score": 0.9813,
+          "confidence": 0.9798,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 14
+      },
+      "result_relpath": "v3_failed_13/fix-code-vulnerability__8Wc766E/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "gcode-to-text",
+      "full_task_name": "terminal-bench/gcode-to-text",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 17,
+      "wall_s": 230.7,
+      "cost_usd": 0.328575,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 204289,
+      "output_tokens": 9879,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 17,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9654,
+          "rubric_score": 0.988,
+          "confidence": 0.9654,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 16
+      },
+      "result_relpath": "v3_failed_13/gcode-to-text__BBBSeEV/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "install-windows-3.11",
+      "full_task_name": "terminal-bench/install-windows-3.11",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 31,
+      "wall_s": 552.2,
+      "cost_usd": 0.593226,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 423708,
+      "output_tokens": 7136,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 31,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9568,
+          "rubric_score": 0.9805,
+          "confidence": 0.9568,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 30
+      },
+      "result_relpath": "v3_failed_13/install-windows-3.11__EiCzHQB/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "largest-eigenval",
+      "full_task_name": "terminal-bench/largest-eigenval",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 26,
+      "wall_s": 358.5,
+      "cost_usd": 0.704472,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 453297,
+      "output_tokens": 20461,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 26,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.936,
+          "rubric_score": 0.99,
+          "confidence": 0.936,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 25
+      },
+      "result_relpath": "v3_failed_13/largest-eigenval__qz8eofo/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "make-doom-for-mips",
+      "full_task_name": "terminal-bench/make-doom-for-mips",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 32,
+      "wall_s": 524.2,
+      "cost_usd": 1.564493,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 1129416,
+      "output_tokens": 22540,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 32,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9736,
+          "rubric_score": 0.9796,
+          "confidence": 0.9736,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 31
+      },
+      "result_relpath": "v3_failed_13/make-doom-for-mips__bcxQNSc/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "make-mips-interpreter",
+      "full_task_name": "terminal-bench/make-mips-interpreter",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 33,
+      "wall_s": 401.2,
+      "cost_usd": 0.995158,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 694739,
+      "output_tokens": 15984,
+      "pie_audits": 1,
+      "pie_interventions": 1,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 33,
+          "approved": false,
+          "action": "revise",
+          "calibrated_prob": 0.5,
+          "rubric_score": 0.8832,
+          "confidence": 0.5091,
+          "blocking_defects": [
+            "Running `node vm.js` does not successfully boot Doom: execution reports that `/app/doom.wad` lacks an IWAD or PWAD identifier, and the run times out.",
+            "No first frame is shown to have been rendered or saved; `/tmp/frame.bmp` was not verified to exist or contain a valid frame.",
+            "End-to-end behavior is unverified because execution stops during WAD loading."
+          ],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1+openai:gpt-6-luna"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 32
+      },
+      "result_relpath": "v3_failed_13/make-mips-interpreter__X6vmmhH/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "pytorch-model-cli",
+      "full_task_name": "terminal-bench/pytorch-model-cli",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 18,
+      "wall_s": 265.3,
+      "cost_usd": 0.388332,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 244711,
+      "output_tokens": 11843,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 18,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9816,
+          "rubric_score": 0.9914,
+          "confidence": 0.9816,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 17
+      },
+      "result_relpath": "v3_failed_13/pytorch-model-cli__QSLcrk7/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "regex-chess",
+      "full_task_name": "terminal-bench/regex-chess",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 11,
+      "wall_s": 324.1,
+      "cost_usd": 0.382393,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 233718,
+      "output_tokens": 12252,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.8174,
+          "rubric_score": 0.9819,
+          "confidence": 0.8174,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 10
+      },
+      "result_relpath": "v3_failed_13/regex-chess__vcqBE9Q/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "video-processing",
+      "full_task_name": "terminal-bench/video-processing",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 21,
+      "wall_s": 316.8,
+      "cost_usd": 0.581459,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 389753,
+      "output_tokens": 13033,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 21,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.957,
+          "rubric_score": 0.9839,
+          "confidence": 0.957,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 20
+      },
+      "result_relpath": "v3_failed_13/video-processing__P83BhwB/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "vulnerable-secret",
+      "full_task_name": "terminal-bench/vulnerable-secret",
+      "passed": false,
+      "reward": null,
+      "exception": "BadRequestError",
+      "turns": 2,
+      "wall_s": 19.5,
+      "cost_usd": 0.017947,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 2616,
+      "output_tokens": 445,
+      "pie_audits": 0,
+      "pie_interventions": 0,
+      "pie_verdicts": [],
+      "models": {
+        "gpt-6.2-sol": 1,
+        "claude-opus-5-5": 1
+      },
+      "result_relpath": "v3_failed_13/vulnerable-secret__ue3vneo/result.json"
+    }
+  ],
+  "v3_retry_2_oai": [
+    {
+      "job": "v3_retry_2_oai",
+      "task": "break-filter-js-from-html",
+      "full_task_name": "terminal-bench/break-filter-js-from-html",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 4,
+      "wall_s": 34.4,
+      "cost_usd": 0.037618,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 7134,
+      "output_tokens": 208,
+      "pie_audits": 0,
+      "pie_interventions": 0,
+      "pie_verdicts": [],
+      "models": {
+        "gpt-6.2-sol": 1,
+        "claude-opus-5-5": 3
+      },
+      "result_relpath": "v3_retry_2_oai/break-filter-js-from-html__xtXUniN/result.json"
+    },
+    {
+      "job": "v3_retry_2_oai",
+      "task": "vulnerable-secret",
+      "full_task_name": "terminal-bench/vulnerable-secret",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 11,
+      "wall_s": 115.2,
+      "cost_usd": 0.220751,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 49102,
+      "output_tokens": 1434,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9787,
+          "rubric_score": 0.9878,
+          "confidence": 0.9787,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "gpt-6.2-sol": 6,
+        "claude-opus-5-5": 5
+      },
+      "result_relpath": "v3_retry_2_oai/vulnerable-secret__MGR4S37/result.json"
+    }
+  ],
+  "v3_failed_13_effective": [
+    {
+      "job": "v3_failed_13",
+      "task": "adaptive-rejection-sampler",
+      "full_task_name": "terminal-bench/adaptive-rejection-sampler",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 11,
+      "wall_s": 799.1,
+      "cost_usd": 2.042796,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 103275,
+      "output_tokens": 80349,
+      "pie_audits": 0,
+      "pie_interventions": 0,
+      "pie_verdicts": [],
+      "models": {
+        "claude-opus-5-5": 6,
+        "gemini-4-neon": 5
+      },
+      "result_relpath": "v3_failed_13/adaptive-rejection-sampler__YnkbWmn/result.json"
+    },
+    {
+      "job": "v3_retry_2_oai",
+      "task": "break-filter-js-from-html",
+      "full_task_name": "terminal-bench/break-filter-js-from-html",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 4,
+      "wall_s": 34.4,
+      "cost_usd": 0.037618,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 7134,
+      "output_tokens": 208,
+      "pie_audits": 0,
+      "pie_interventions": 0,
+      "pie_verdicts": [],
+      "models": {
+        "gpt-6.2-sol": 1,
+        "claude-opus-5-5": 3
+      },
+      "result_relpath": "v3_retry_2_oai/break-filter-js-from-html__xtXUniN/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "dna-insert",
+      "full_task_name": "terminal-bench/dna-insert",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 17,
+      "wall_s": 185.7,
+      "cost_usd": 0.227761,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 155016,
+      "output_tokens": 6116,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 17,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9817,
+          "rubric_score": 0.9899,
+          "confidence": 0.9817,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 16
+      },
+      "result_relpath": "v3_failed_13/dna-insert__azDUxEC/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "fix-code-vulnerability",
+      "full_task_name": "terminal-bench/fix-code-vulnerability",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 15,
+      "wall_s": 190.0,
+      "cost_usd": 0.182611,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 116912,
+      "output_tokens": 2875,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9798,
+          "rubric_score": 0.9813,
+          "confidence": 0.9798,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 14
+      },
+      "result_relpath": "v3_failed_13/fix-code-vulnerability__8Wc766E/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "gcode-to-text",
+      "full_task_name": "terminal-bench/gcode-to-text",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 17,
+      "wall_s": 230.7,
+      "cost_usd": 0.328575,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 204289,
+      "output_tokens": 9879,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 17,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9654,
+          "rubric_score": 0.988,
+          "confidence": 0.9654,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 16
+      },
+      "result_relpath": "v3_failed_13/gcode-to-text__BBBSeEV/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "install-windows-3.11",
+      "full_task_name": "terminal-bench/install-windows-3.11",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 31,
+      "wall_s": 552.2,
+      "cost_usd": 0.593226,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 423708,
+      "output_tokens": 7136,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 31,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9568,
+          "rubric_score": 0.9805,
+          "confidence": 0.9568,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 30
+      },
+      "result_relpath": "v3_failed_13/install-windows-3.11__EiCzHQB/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "largest-eigenval",
+      "full_task_name": "terminal-bench/largest-eigenval",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 26,
+      "wall_s": 358.5,
+      "cost_usd": 0.704472,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 453297,
+      "output_tokens": 20461,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 26,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.936,
+          "rubric_score": 0.99,
+          "confidence": 0.936,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 25
+      },
+      "result_relpath": "v3_failed_13/largest-eigenval__qz8eofo/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "make-doom-for-mips",
+      "full_task_name": "terminal-bench/make-doom-for-mips",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 32,
+      "wall_s": 524.2,
+      "cost_usd": 1.564493,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 1129416,
+      "output_tokens": 22540,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 32,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9736,
+          "rubric_score": 0.9796,
+          "confidence": 0.9736,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 31
+      },
+      "result_relpath": "v3_failed_13/make-doom-for-mips__bcxQNSc/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "make-mips-interpreter",
+      "full_task_name": "terminal-bench/make-mips-interpreter",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 33,
+      "wall_s": 401.2,
+      "cost_usd": 0.995158,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 694739,
+      "output_tokens": 15984,
+      "pie_audits": 1,
+      "pie_interventions": 1,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 33,
+          "approved": false,
+          "action": "revise",
+          "calibrated_prob": 0.5,
+          "rubric_score": 0.8832,
+          "confidence": 0.5091,
+          "blocking_defects": [
+            "Running `node vm.js` does not successfully boot Doom: execution reports that `/app/doom.wad` lacks an IWAD or PWAD identifier, and the run times out.",
+            "No first frame is shown to have been rendered or saved; `/tmp/frame.bmp` was not verified to exist or contain a valid frame.",
+            "End-to-end behavior is unverified because execution stops during WAD loading."
+          ],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1+openai:gpt-6-luna"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 32
+      },
+      "result_relpath": "v3_failed_13/make-mips-interpreter__X6vmmhH/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "pytorch-model-cli",
+      "full_task_name": "terminal-bench/pytorch-model-cli",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 18,
+      "wall_s": 265.3,
+      "cost_usd": 0.388332,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 244711,
+      "output_tokens": 11843,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 18,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9816,
+          "rubric_score": 0.9914,
+          "confidence": 0.9816,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 17
+      },
+      "result_relpath": "v3_failed_13/pytorch-model-cli__QSLcrk7/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "regex-chess",
+      "full_task_name": "terminal-bench/regex-chess",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 11,
+      "wall_s": 324.1,
+      "cost_usd": 0.382393,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 233718,
+      "output_tokens": 12252,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.8174,
+          "rubric_score": 0.9819,
+          "confidence": 0.8174,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 10
+      },
+      "result_relpath": "v3_failed_13/regex-chess__vcqBE9Q/result.json"
+    },
+    {
+      "job": "v3_failed_13",
+      "task": "video-processing",
+      "full_task_name": "terminal-bench/video-processing",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "turns": 21,
+      "wall_s": 316.8,
+      "cost_usd": 0.581459,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 389753,
+      "output_tokens": 13033,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 21,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.957,
+          "rubric_score": 0.9839,
+          "confidence": 0.957,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 20
+      },
+      "result_relpath": "v3_failed_13/video-processing__P83BhwB/result.json"
+    },
+    {
+      "job": "v3_retry_2_oai",
+      "task": "vulnerable-secret",
+      "full_task_name": "terminal-bench/vulnerable-secret",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 11,
+      "wall_s": 115.2,
+      "cost_usd": 0.220751,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 49102,
+      "output_tokens": 1434,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9787,
+          "rubric_score": 0.9878,
+          "confidence": 0.9787,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "gpt-6.2-sol": 6,
+        "claude-opus-5-5": 5
+      },
+      "result_relpath": "v3_retry_2_oai/vulnerable-secret__MGR4S37/result.json"
+    }
+  ],
+  "v3_regress_8": [
+    {
+      "job": "v3_regress_8",
+      "task": "circuit-fibsqrt",
+      "full_task_name": "terminal-bench/circuit-fibsqrt",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 12,
+      "wall_s": 372.5,
+      "cost_usd": 0.286114,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 170659,
+      "output_tokens": 7990,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9816,
+          "rubric_score": 0.99,
+          "confidence": 0.9816,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 11
+      },
+      "result_relpath": "v3_regress_8/circuit-fibsqrt__v4x3jaG/result.json"
+    },
+    {
+      "job": "v3_regress_8",
+      "task": "db-wal-recovery",
+      "full_task_name": "terminal-bench/db-wal-recovery",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 7,
+      "wall_s": 104.6,
+      "cost_usd": 0.07688,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 35159,
+      "output_tokens": 3268,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 7,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9814,
+          "rubric_score": 0.9891,
+          "confidence": 0.9814,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 6
+      },
+      "result_relpath": "v3_regress_8/db-wal-recovery__oAp4P6b/result.json"
+    },
+    {
+      "job": "v3_regress_8",
+      "task": "feal-differential-cryptanalysis",
+      "full_task_name": "terminal-bench/feal-differential-cryptanalysis",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 7,
+      "wall_s": 141.0,
+      "cost_usd": 0.105099,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 51668,
+      "output_tokens": 4056,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 7,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9798,
+          "rubric_score": 0.9829,
+          "confidence": 0.9798,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 6
+      },
+      "result_relpath": "v3_regress_8/feal-differential-cryptanalysis__rEL782J/result.json"
+    },
+    {
+      "job": "v3_regress_8",
+      "task": "fix-git",
+      "full_task_name": "terminal-bench/fix-git",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 15,
+      "wall_s": 83.1,
+      "cost_usd": 0.139462,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 92392,
+      "output_tokens": 2176,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9758,
+          "rubric_score": 0.9778,
+          "confidence": 0.9758,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 14
+      },
+      "result_relpath": "v3_regress_8/fix-git__kxRwKLF/result.json"
+    },
+    {
+      "job": "v3_regress_8",
+      "task": "polyglot-c-py",
+      "full_task_name": "terminal-bench/polyglot-c-py",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 12,
+      "wall_s": 132.4,
+      "cost_usd": 0.133691,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 73845,
+      "output_tokens": 3432,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9642,
+          "rubric_score": 0.9863,
+          "confidence": 0.9642,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 11
+      },
+      "result_relpath": "v3_regress_8/polyglot-c-py__kewosYD/result.json"
+    },
+    {
+      "job": "v3_regress_8",
+      "task": "qemu-alpine-ssh",
+      "full_task_name": "terminal-bench/qemu-alpine-ssh",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 20,
+      "wall_s": 308.2,
+      "cost_usd": 0.232736,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 143159,
+      "output_tokens": 6222,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 20,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9706,
+          "rubric_score": 0.9908,
+          "confidence": 0.9706,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 19
+      },
+      "result_relpath": "v3_regress_8/qemu-alpine-ssh__KXTRShy/result.json"
+    },
+    {
+      "job": "v3_regress_8",
+      "task": "sqlite-with-gcov",
+      "full_task_name": "terminal-bench/sqlite-with-gcov",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 17,
+      "wall_s": 188.4,
+      "cost_usd": 0.242342,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 165356,
+      "output_tokens": 3092,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 17,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9622,
+          "rubric_score": 0.9747,
+          "confidence": 0.9622,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 16
+      },
+      "result_relpath": "v3_regress_8/sqlite-with-gcov__vPVkwY4/result.json"
+    },
+    {
+      "job": "v3_regress_8",
+      "task": "torch-tensor-parallelism",
+      "full_task_name": "terminal-bench/torch-tensor-parallelism",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "turns": 16,
+      "wall_s": 203.4,
+      "cost_usd": 0.224297,
+      "pie_cost_usd": 0.0,
+      "input_tokens": 129848,
+      "output_tokens": 6395,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9703,
+          "rubric_score": 0.9843,
+          "confidence": 0.9703,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 15
+      },
+      "result_relpath": "v3_regress_8/torch-tensor-parallelism__T66n6Qj/result.json"
+    }
+  ]
+}

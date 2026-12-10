@@ -1,0 +1,49 @@
+{
+    "id": "0222dd77-4434-48c7-b91c-17ecb7e5123f",
+    "started_at": "2026-12-10T01:21:52.869908",
+    "updated_at": "2026-12-10T01:25:39.870753",
+    "finished_at": "2026-12-10T01:25:39.870753",
+    "n_total_trials": 6,
+    "stats": {
+        "n_completed_trials": 6,
+        "n_errored_trials": 2,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "qt-baseline-react__terminal-bench/terminal-bench-2-1": {
+                "n_trials": 4,
+                "n_errors": 2,
+                "metrics": [
+                    {
+                        "mean": 0.3333333333333333
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "regex-log__w7BVvt7",
+                            "configure-git-webserver__wfCqbWa"
+                        ],
+                        "1.0": [
+                            "cancel-async-tasks__ZtfgnQT",
+                            "db-wal-recovery__G47CpET"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "BadRequestError": [
+                        "feal-differential-cryptanalysis__RAasQFa",
+                        "break-filter-js-from-html__SRgVNmi"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 338925,
+        "n_cache_tokens": null,
+        "n_output_tokens": 11231,
+        "cost_usd": 0.491042
+    }
+}

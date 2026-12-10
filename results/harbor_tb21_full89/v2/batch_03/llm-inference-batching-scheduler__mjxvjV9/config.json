@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/llm-inference-batching-scheduler",
+        "ref": "sha256:a3bf47589118daec5124fe3689b4439802c805b2f4ed9d402a48ae73ca2fea67",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "llm-inference-batching-scheduler__mjxvjV9",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "45841da5-856a-4816-84cb-826233aae235"
+}

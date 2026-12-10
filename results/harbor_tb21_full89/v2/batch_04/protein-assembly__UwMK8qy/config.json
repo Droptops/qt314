@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/protein-assembly",
+        "ref": "sha256:c491d45acce234e1aa1d44dcc6778c55fcf875e9eb254b8dd3ae5ef58119621b",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "protein-assembly__UwMK8qy",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5d76fe8c-055b-4d65-982b-6636eaac7d64"
+}

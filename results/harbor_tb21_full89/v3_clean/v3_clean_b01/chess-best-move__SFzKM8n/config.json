@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/chess-best-move",
+        "ref": "sha256:9ab8e4b3674282e751edafbd9b5bd551fef995fd6601585a2cdb04fd70c520da",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "chess-best-move__SFzKM8n",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b01",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5084cc3f-5db5-4067-b1e0-fae5bc1a668e"
+}

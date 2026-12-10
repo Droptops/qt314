@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/openssl-selfsigned-cert",
+        "ref": "sha256:d4afa2bd2a9ba1420db8d6cfde42ffdb4873ae2d955c35014e8da94444c83302",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "openssl-selfsigned-cert__vKPWE2x",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b04",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "16ca1829-3c1d-488c-a994-a5abd786a7f9"
+}

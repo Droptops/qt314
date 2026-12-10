@@ -1,0 +1,110 @@
+{
+    "id": "a745e501-6c38-437d-9804-2d16986923ad",
+    "task_name": "terminal-bench/break-filter-js-from-html",
+    "trial_name": "break-filter-js-from-html__YY7CCPs",
+    "trial_uri": "file:///home/droptops/qt314/results/harbor_tb21_full89_v3/v3_failed_13/break-filter-js-from-html__YY7CCPs",
+    "task_id": {
+        "org": "terminal-bench",
+        "name": "break-filter-js-from-html",
+        "ref": "sha256:678008d1a4fd1e6e1b9b3cc9a327219fe4b410a31eafc52e9099bbf947eea600"
+    },
+    "source": "terminal-bench/terminal-bench-2-1",
+    "task_checksum": "3b08ac8e870b13a6161363e4152bceaa9c945eb7c3c35cc33c8c5bc19f2a1873",
+    "config": {
+        "task": {
+            "path": null,
+            "git_url": null,
+            "git_commit_id": null,
+            "name": "terminal-bench/break-filter-js-from-html",
+            "ref": "sha256:678008d1a4fd1e6e1b9b3cc9a327219fe4b410a31eafc52e9099bbf947eea600",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench/terminal-bench-2-1"
+        },
+        "trial_name": "break-filter-js-from-html__YY7CCPs",
+        "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3/v3_failed_13",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "qt_fusion.harbor_agent:QTFusionHarborAgent",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "3f12c9e6-ffc3-463d-b832-23951bc26cc9"
+    },
+    "agent_info": {
+        "name": "qt-fusion",
+        "version": "3.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": 2675,
+        "n_cache_tokens": null,
+        "n_output_tokens": 214,
+        "cost_usd": 0.015396,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": null,
+    "exception_info": {
+        "exception_type": "BadRequestError",
+        "exception_message": "Error code: 400 - {'error': {'message': \"Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'low', 'medium', 'high', and 'xhigh'.\", 'type': 'invalid_request_error', 'param': 'reasoning_effort', 'code': 'unsupported_value'}}",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.12/site-packages/harbor/trial/trial.py\", line 354, in run\n    await self._run()\n  File \"/usr/local/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 41, in _run\n    await self._run_agent()\n  File \"/usr/local/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/usr/local/lib/python3.12/site-packages/harbor/trial/trial.py\", line 450, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/usr/local/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/home/droptops/qt314/qt_fusion/harbor_agent.py\", line 193, in run\n    result = await asyncio.to_thread(\n             ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/asyncio/threads.py\", line 25, in to_thread\n    return await loop.run_in_executor(None, func_call)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/concurrent/futures/thread.py\", line 59, in run\n    result = self.fn(*self.args, **self.kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/droptops/qt314/qt_fusion/agent.py\", line 805, in run\n    resp = self._chat_with_failover(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/droptops/qt314/qt_fusion/agent.py\", line 542, in _chat_with_failover\n    resp = self.client.chat(cand, messages, system=system, tools=tools, role=use_role)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/droptops/qt314/qt_fusion/providers.py\", line 210, in chat\n    return self._chat_openai(\n           ^^^^^^^^^^^^^^^^^^\n  File \"/home/droptops/qt314/qt_fusion/providers.py\", line 508, in _chat_openai\n    resp = client.chat.completions.create(**kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/openai/_utils/_utils.py\", line 298, in wrapper\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/openai/resources/chat/completions/completions.py\", line 1251, in create\n    return self._post(\n           ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/openai/_base_client.py\", line 1332, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/openai/_base_client.py\", line 1105, in request\n    raise self._make_status_error_from_response(err.response) from None\nopenai.BadRequestError: Error code: 400 - {'error': {'message': \"Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'low', 'medium', 'high', and 'xhigh'.\", 'type': 'invalid_request_error', 'param': 'reasoning_effort', 'code': 'unsupported_value'}}\n",
+        "occurred_at": "2026-12-10T16:04:12.393903"
+    },
+    "started_at": "2026-12-10T16:03:53.005812Z",
+    "finished_at": "2026-12-10T16:04:23.349345Z",
+    "environment_setup": {
+        "started_at": "2026-12-10T16:03:53.006754Z",
+        "finished_at": "2026-12-10T16:03:54.031246Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-10T16:03:54.031266Z",
+        "finished_at": "2026-12-10T16:03:54.031293Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-10T16:03:54.031331Z",
+        "finished_at": "2026-12-10T16:04:12.056671Z"
+    },
+    "verifier": null,
+    "step_results": null
+}

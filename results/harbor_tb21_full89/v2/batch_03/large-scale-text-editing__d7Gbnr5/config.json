@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/large-scale-text-editing",
+        "ref": "sha256:1f1cddc3df15e452fe2d3c6928f6b1e5b5330a7ae67cab373a0d089ea7d334a2",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "large-scale-text-editing__d7Gbnr5",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "45841da5-856a-4816-84cb-826233aae235"
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/overfull-hbox",
+        "ref": "sha256:3c3b16e4b2de5fea90ca98db242b155a6843f9cc4dfd00be3479985a34bab4f7",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "overfull-hbox__ion9kV2",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b04",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "16ca1829-3c1d-488c-a994-a5abd786a7f9"
+}

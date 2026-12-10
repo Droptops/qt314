@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/fix-ocaml-gc",
+        "ref": "sha256:2031f3d5224b891fe443a31526b569eb756be2f88b663cb025448af9c4f97e2c",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "fix-ocaml-gc__csm9BTT",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b02",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "52bcff6c-3c37-4e9c-977f-dc5db9c16dae"
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/torch-pipeline-parallelism",
+        "ref": "sha256:db605337c749a872cea7b5b413429b3915bb4c3efe0f7875f0c46ce81bd8c4fb",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "torch-pipeline-parallelism__AR7vJH9",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b05",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "2e402c9b-26e0-453a-8b18-5b78e1e8cfac"
+}

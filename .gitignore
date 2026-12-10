@@ -26,8 +26,13 @@ results/serving_dynamic_adapters/
 results/unified_router/dynamic_adapters/
 results/pillar3_pie_v2/ledger_v2.jsonl
 
-# Runtime logs & PIDs
+# Runtime logs, archives, local handoffs & secrets
 *.pid
+*.tar.gz
+*.tgz
+.env
+*.env
+HANDOFF_*.md
 results/serving_server.log
 
 # OS / IDE files

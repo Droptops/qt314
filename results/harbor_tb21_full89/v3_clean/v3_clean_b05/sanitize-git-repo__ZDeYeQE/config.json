@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/sanitize-git-repo",
+        "ref": "sha256:6e86297715fae62cd499fbdd27013e11a38d05d7e05b7f661cb50b4ecead128f",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "sanitize-git-repo__ZDeYeQE",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b05",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "2e402c9b-26e0-453a-8b18-5b78e1e8cfac"
+}

@@ -1,0 +1,3138 @@
+{
+  "dataset": "terminal-bench/terminal-bench-2-1@sha256:7d7bdc1cbedad549fc1140404bd4dc45e5fd0ea7c4186773687d177ad3a0699a",
+  "agent_version": "3.0.0",
+  "profile": "qt-fusion-v3-trifamily-opus55-neon-sol-luna-pie",
+  "protocol": "strict_single_pass_pass_at_1_no_retries",
+  "passed": 78,
+  "total": 89,
+  "pass_rate": 0.876404,
+  "failed": 10,
+  "exceptions": 1,
+  "cost_usd": 31.284203,
+  "avg_cost_usd": 0.351508,
+  "median_cost_usd": 0.242238,
+  "input_tokens": 16754931,
+  "output_tokens": 666088,
+  "pie_verdicts_count": 85,
+  "pie_cost_usd": 0.094676,
+  "pie_backends": {
+    "gemini-decision-1": 84,
+    "gemini-decision-1+openai:gpt-6-luna": 1
+  },
+  "batches": [
+    {
+      "batch": "v3_clean_b01",
+      "total": 18,
+      "passed": 16,
+      "failed": 2,
+      "exceptions": 0,
+      "pass_rate": 0.888889,
+      "cost_usd": 8.339425
+    },
+    {
+      "batch": "v3_clean_b02",
+      "total": 18,
+      "passed": 17,
+      "failed": 1,
+      "exceptions": 0,
+      "pass_rate": 0.944444,
+      "cost_usd": 5.378593
+    },
+    {
+      "batch": "v3_clean_b03",
+      "total": 18,
+      "passed": 15,
+      "failed": 3,
+      "exceptions": 0,
+      "pass_rate": 0.833333,
+      "cost_usd": 7.431062
+    },
+    {
+      "batch": "v3_clean_b04",
+      "total": 18,
+      "passed": 17,
+      "failed": 1,
+      "exceptions": 0,
+      "pass_rate": 0.944444,
+      "cost_usd": 4.048675
+    },
+    {
+      "batch": "v3_clean_b05",
+      "total": 17,
+      "passed": 13,
+      "failed": 3,
+      "exceptions": 1,
+      "pass_rate": 0.764706,
+      "cost_usd": 6.086448
+    }
+  ],
+  "tasks": [
+    {
+      "batch": "v3_clean_b01",
+      "task": "adaptive-rejection-sampler",
+      "full_task_name": "terminal-bench/adaptive-rejection-sampler",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 21,
+      "wall_s": 578.8,
+      "cost_usd": 3.132429,
+      "input_tokens": 370812,
+      "output_tokens": 60976,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 21,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9534,
+          "rubric_score": 0.9716,
+          "confidence": 0.9534,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 19,
+        "gemini-4-neon": 2
+      },
+      "result_relpath": "v3_clean_b01/adaptive-rejection-sampler__VTMUySR/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "bn-fit-modify",
+      "full_task_name": "terminal-bench/bn-fit-modify",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 11,
+      "wall_s": 130.8,
+      "cost_usd": 0.17126,
+      "input_tokens": 89599,
+      "output_tokens": 7071,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9684,
+          "rubric_score": 0.9902,
+          "confidence": 0.9684,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 10
+      },
+      "result_relpath": "v3_clean_b01/bn-fit-modify__QayVQoX/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "break-filter-js-from-html",
+      "full_task_name": "terminal-bench/break-filter-js-from-html",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 4,
+      "wall_s": 35.4,
+      "cost_usd": 0.029235,
+      "input_tokens": 5847,
+      "output_tokens": 0,
+      "pie_audits": 0,
+      "pie_interventions": 0,
+      "pie_verdicts": [],
+      "models": {
+        "claude-opus-5-5": 4
+      },
+      "result_relpath": "v3_clean_b01/break-filter-js-from-html__sz5yXmg/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "build-cython-ext",
+      "full_task_name": "terminal-bench/build-cython-ext",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 29,
+      "wall_s": 238.7,
+      "cost_usd": 1.177293,
+      "input_tokens": 436924,
+      "output_tokens": 7966,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 29,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9334,
+          "rubric_score": 0.9267,
+          "confidence": 0.9334,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 7,
+        "gemini-4-neon": 22
+      },
+      "result_relpath": "v3_clean_b01/build-cython-ext__CjeUaHX/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "build-pmars",
+      "full_task_name": "terminal-bench/build-pmars",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 9,
+      "wall_s": 75.5,
+      "cost_usd": 0.129424,
+      "input_tokens": 76727,
+      "output_tokens": 2643,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9781,
+          "rubric_score": 0.9826,
+          "confidence": 0.9781,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 8
+      },
+      "result_relpath": "v3_clean_b01/build-pmars__XYsQxUP/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "build-pov-ray",
+      "full_task_name": "terminal-bench/build-pov-ray",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 22,
+      "wall_s": 170.9,
+      "cost_usd": 0.347271,
+      "input_tokens": 248593,
+      "output_tokens": 3634,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 22,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9759,
+          "rubric_score": 0.9761,
+          "confidence": 0.9759,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 21
+      },
+      "result_relpath": "v3_clean_b01/build-pov-ray__4sTKD3A/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "caffe-cifar-10",
+      "full_task_name": "terminal-bench/caffe-cifar-10",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 25,
+      "wall_s": 928.3,
+      "cost_usd": 0.40306,
+      "input_tokens": 273580,
+      "output_tokens": 5158,
+      "pie_audits": 0,
+      "pie_interventions": 0,
+      "pie_verdicts": [],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 24
+      },
+      "result_relpath": "v3_clean_b01/caffe-cifar-10__6G834B7/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "cancel-async-tasks",
+      "full_task_name": "terminal-bench/cancel-async-tasks",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 9,
+      "wall_s": 171.9,
+      "cost_usd": 0.132568,
+      "input_tokens": 64383,
+      "output_tokens": 4894,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9828,
+          "rubric_score": 0.9871,
+          "confidence": 0.9828,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 8
+      },
+      "result_relpath": "v3_clean_b01/cancel-async-tasks__jHQspW6/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "chess-best-move",
+      "full_task_name": "terminal-bench/chess-best-move",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 17,
+      "wall_s": 359.7,
+      "cost_usd": 0.284033,
+      "input_tokens": 175717,
+      "output_tokens": 8602,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 17,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9609,
+          "rubric_score": 0.9871,
+          "confidence": 0.9609,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 16
+      },
+      "result_relpath": "v3_clean_b01/chess-best-move__SFzKM8n/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "circuit-fibsqrt",
+      "full_task_name": "terminal-bench/circuit-fibsqrt",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 16,
+      "wall_s": 706.9,
+      "cost_usd": 0.677725,
+      "input_tokens": 279271,
+      "output_tokens": 13613,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.8319,
+          "rubric_score": 0.9463,
+          "confidence": 0.8319,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 4,
+        "gemini-4-neon": 12
+      },
+      "result_relpath": "v3_clean_b01/circuit-fibsqrt__YNjcD6Y/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "cobol-modernization",
+      "full_task_name": "terminal-bench/cobol-modernization",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 15,
+      "wall_s": 149.8,
+      "cost_usd": 0.244909,
+      "input_tokens": 150760,
+      "output_tokens": 7312,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9755,
+          "rubric_score": 0.9883,
+          "confidence": 0.9755,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 14
+      },
+      "result_relpath": "v3_clean_b01/cobol-modernization__SeJ3XZV/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "code-from-image",
+      "full_task_name": "terminal-bench/code-from-image",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 10,
+      "wall_s": 77.5,
+      "cost_usd": 0.110466,
+      "input_tokens": 68677,
+      "output_tokens": 2296,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9726,
+          "rubric_score": 0.9828,
+          "confidence": 0.9726,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 9
+      },
+      "result_relpath": "v3_clean_b01/code-from-image__UhAdsZL/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "compile-compcert",
+      "full_task_name": "terminal-bench/compile-compcert",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 23,
+      "wall_s": 645.7,
+      "cost_usd": 0.598901,
+      "input_tokens": 450066,
+      "output_tokens": 3674,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 23,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9808,
+          "rubric_score": 0.9725,
+          "confidence": 0.9808,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 22
+      },
+      "result_relpath": "v3_clean_b01/compile-compcert__6mVeu6Z/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "configure-git-webserver",
+      "full_task_name": "terminal-bench/configure-git-webserver",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 14,
+      "wall_s": 158.4,
+      "cost_usd": 0.211905,
+      "input_tokens": 140084,
+      "output_tokens": 3957,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 14,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9724,
+          "rubric_score": 0.9859,
+          "confidence": 0.9724,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 13
+      },
+      "result_relpath": "v3_clean_b01/configure-git-webserver__oCre9oa/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "constraints-scheduling",
+      "full_task_name": "terminal-bench/constraints-scheduling",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 9,
+      "wall_s": 90.8,
+      "cost_usd": 0.137824,
+      "input_tokens": 67191,
+      "output_tokens": 5322,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9824,
+          "rubric_score": 0.9886,
+          "confidence": 0.9824,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 8
+      },
+      "result_relpath": "v3_clean_b01/constraints-scheduling__gQXT9o3/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "count-dataset-tokens",
+      "full_task_name": "terminal-bench/count-dataset-tokens",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 14,
+      "wall_s": 132.8,
+      "cost_usd": 0.20054,
+      "input_tokens": 126185,
+      "output_tokens": 5000,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 14,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9818,
+          "rubric_score": 0.9901,
+          "confidence": 0.9818,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 13
+      },
+      "result_relpath": "v3_clean_b01/count-dataset-tokens__x8hkCLW/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "crack-7z-hash",
+      "full_task_name": "terminal-bench/crack-7z-hash",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 14,
+      "wall_s": 178.0,
+      "cost_usd": 0.095978,
+      "input_tokens": 71489,
+      "output_tokens": 1694,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 14,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.99,
+          "rubric_score": 0.9909,
+          "confidence": 0.99,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 13
+      },
+      "result_relpath": "v3_clean_b01/crack-7z-hash__BJD9n9x/result.json"
+    },
+    {
+      "batch": "v3_clean_b01",
+      "task": "custom-memory-heap-crash",
+      "full_task_name": "terminal-bench/custom-memory-heap-crash",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 15,
+      "wall_s": 135.2,
+      "cost_usd": 0.254604,
+      "input_tokens": 175726,
+      "output_tokens": 3547,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9485,
+          "rubric_score": 0.9789,
+          "confidence": 0.9485,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 14
+      },
+      "result_relpath": "v3_clean_b01/custom-memory-heap-crash__Nyhkmo4/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "db-wal-recovery",
+      "full_task_name": "terminal-bench/db-wal-recovery",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 9,
+      "wall_s": 67.9,
+      "cost_usd": 0.092884,
+      "input_tokens": 44943,
+      "output_tokens": 3540,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9875,
+          "rubric_score": 0.9947,
+          "confidence": 0.9875,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 8
+      },
+      "result_relpath": "v3_clean_b02/db-wal-recovery__dwZKDBu/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "distribution-search",
+      "full_task_name": "terminal-bench/distribution-search",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 7,
+      "wall_s": 63.8,
+      "cost_usd": 0.095715,
+      "input_tokens": 28849,
+      "output_tokens": 5506,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 7,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9688,
+          "rubric_score": 0.9806,
+          "confidence": 0.9688,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 6
+      },
+      "result_relpath": "v3_clean_b02/distribution-search__fJZ3CGb/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "dna-assembly",
+      "full_task_name": "terminal-bench/dna-assembly",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 20,
+      "wall_s": 297.3,
+      "cost_usd": 0.430269,
+      "input_tokens": 288114,
+      "output_tokens": 11768,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 20,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9799,
+          "rubric_score": 0.9876,
+          "confidence": 0.9799,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 19
+      },
+      "result_relpath": "v3_clean_b02/dna-assembly__RViCha2/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "dna-insert",
+      "full_task_name": "terminal-bench/dna-insert",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 17,
+      "wall_s": 204.7,
+      "cost_usd": 0.272715,
+      "input_tokens": 192181,
+      "output_tokens": 5818,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 17,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9688,
+          "rubric_score": 0.9874,
+          "confidence": 0.9688,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 16
+      },
+      "result_relpath": "v3_clean_b02/dna-insert__8AJGyzG/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "extract-elf",
+      "full_task_name": "terminal-bench/extract-elf",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 15,
+      "wall_s": 181.9,
+      "cost_usd": 0.273543,
+      "input_tokens": 177713,
+      "output_tokens": 5918,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9461,
+          "rubric_score": 0.9864,
+          "confidence": 0.9461,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 14
+      },
+      "result_relpath": "v3_clean_b02/extract-elf__ZpWe4T9/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "extract-moves-from-video",
+      "full_task_name": "terminal-bench/extract-moves-from-video",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 32,
+      "wall_s": 645.2,
+      "cost_usd": 1.139047,
+      "input_tokens": 817142,
+      "output_tokens": 17580,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 32,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9601,
+          "rubric_score": 0.9807,
+          "confidence": 0.9601,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 31
+      },
+      "result_relpath": "v3_clean_b02/extract-moves-from-video__PrSpoHP/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "feal-differential-cryptanalysis",
+      "full_task_name": "terminal-bench/feal-differential-cryptanalysis",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 9,
+      "wall_s": 145.4,
+      "cost_usd": 0.125999,
+      "input_tokens": 73765,
+      "output_tokens": 4516,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9557,
+          "rubric_score": 0.9885,
+          "confidence": 0.9557,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 8
+      },
+      "result_relpath": "v3_clean_b02/feal-differential-cryptanalysis__pkDLeJA/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "feal-linear-cryptanalysis",
+      "full_task_name": "terminal-bench/feal-linear-cryptanalysis",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 7,
+      "wall_s": 93.6,
+      "cost_usd": 0.137131,
+      "input_tokens": 67619,
+      "output_tokens": 5669,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 7,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9725,
+          "rubric_score": 0.9867,
+          "confidence": 0.9725,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 6
+      },
+      "result_relpath": "v3_clean_b02/feal-linear-cryptanalysis__qdWiPWr/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "filter-js-from-html",
+      "full_task_name": "terminal-bench/filter-js-from-html",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 12,
+      "wall_s": 254.2,
+      "cost_usd": 0.354722,
+      "input_tokens": 187016,
+      "output_tokens": 17386,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.872,
+          "rubric_score": 0.98,
+          "confidence": 0.872,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 11
+      },
+      "result_relpath": "v3_clean_b02/filter-js-from-html__Zt9i3fy/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "financial-document-processor",
+      "full_task_name": "terminal-bench/financial-document-processor",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 14,
+      "wall_s": 179.4,
+      "cost_usd": 0.218641,
+      "input_tokens": 136182,
+      "output_tokens": 5707,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 14,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9648,
+          "rubric_score": 0.9851,
+          "confidence": 0.9648,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 13
+      },
+      "result_relpath": "v3_clean_b02/financial-document-processor__mHfgt9y/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "fix-code-vulnerability",
+      "full_task_name": "terminal-bench/fix-code-vulnerability",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 13,
+      "wall_s": 114.4,
+      "cost_usd": 0.155708,
+      "input_tokens": 97661,
+      "output_tokens": 2737,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 13,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9814,
+          "rubric_score": 0.9846,
+          "confidence": 0.9814,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 12
+      },
+      "result_relpath": "v3_clean_b02/fix-code-vulnerability__9mGkKgs/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "fix-git",
+      "full_task_name": "terminal-bench/fix-git",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 8,
+      "wall_s": 49.8,
+      "cost_usd": 0.071839,
+      "input_tokens": 39698,
+      "output_tokens": 1929,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 8,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9713,
+          "rubric_score": 0.9855,
+          "confidence": 0.9713,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 7
+      },
+      "result_relpath": "v3_clean_b02/fix-git__tyeFLBG/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "fix-ocaml-gc",
+      "full_task_name": "terminal-bench/fix-ocaml-gc",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 33,
+      "wall_s": 442.5,
+      "cost_usd": 0.889839,
+      "input_tokens": 683964,
+      "output_tokens": 3833,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 33,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9552,
+          "rubric_score": 0.9692,
+          "confidence": 0.9552,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 32
+      },
+      "result_relpath": "v3_clean_b02/fix-ocaml-gc__csm9BTT/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "gcode-to-text",
+      "full_task_name": "terminal-bench/gcode-to-text",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 16,
+      "wall_s": 158.3,
+      "cost_usd": 0.327333,
+      "input_tokens": 202216,
+      "output_tokens": 10872,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9546,
+          "rubric_score": 0.9872,
+          "confidence": 0.9546,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 15
+      },
+      "result_relpath": "v3_clean_b02/gcode-to-text__35EUh7r/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "git-leak-recovery",
+      "full_task_name": "terminal-bench/git-leak-recovery",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 9,
+      "wall_s": 62.8,
+      "cost_usd": 0.083005,
+      "input_tokens": 42079,
+      "output_tokens": 2370,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9852,
+          "rubric_score": 0.9865,
+          "confidence": 0.9852,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 8
+      },
+      "result_relpath": "v3_clean_b02/git-leak-recovery__XjcevSn/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "git-multibranch",
+      "full_task_name": "terminal-bench/git-multibranch",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 10,
+      "wall_s": 109.0,
+      "cost_usd": 0.14085,
+      "input_tokens": 75513,
+      "output_tokens": 4437,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9085,
+          "rubric_score": 0.9809,
+          "confidence": 0.9085,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 9
+      },
+      "result_relpath": "v3_clean_b02/git-multibranch__uWeSZZo/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "gpt2-codegolf",
+      "full_task_name": "terminal-bench/gpt2-codegolf",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 15,
+      "wall_s": 274.6,
+      "cost_usd": 0.417683,
+      "input_tokens": 249504,
+      "output_tokens": 14492,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.939,
+          "rubric_score": 0.9856,
+          "confidence": 0.939,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 14
+      },
+      "result_relpath": "v3_clean_b02/gpt2-codegolf__F6oUZsw/result.json"
+    },
+    {
+      "batch": "v3_clean_b02",
+      "task": "headless-terminal",
+      "full_task_name": "terminal-bench/headless-terminal",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 10,
+      "wall_s": 150.7,
+      "cost_usd": 0.15167,
+      "input_tokens": 79197,
+      "output_tokens": 6107,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.985,
+          "rubric_score": 0.9878,
+          "confidence": 0.985,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 9
+      },
+      "result_relpath": "v3_clean_b02/headless-terminal__KuVrRVq/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "hf-model-inference",
+      "full_task_name": "terminal-bench/hf-model-inference",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 7,
+      "wall_s": 68.2,
+      "cost_usd": 0.070201,
+      "input_tokens": 26348,
+      "output_tokens": 3528,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 7,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.99,
+          "rubric_score": 0.9904,
+          "confidence": 0.99,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 6
+      },
+      "result_relpath": "v3_clean_b03/hf-model-inference__aimDc5u/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "install-windows-3.11",
+      "full_task_name": "terminal-bench/install-windows-3.11",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 30,
+      "wall_s": 278.4,
+      "cost_usd": 0.52765,
+      "input_tokens": 379318,
+      "output_tokens": 5904,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 30,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9529,
+          "rubric_score": 0.9825,
+          "confidence": 0.9529,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 29
+      },
+      "result_relpath": "v3_clean_b03/install-windows-3.11__s8QYZXv/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "kv-store-grpc",
+      "full_task_name": "terminal-bench/kv-store-grpc",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 10,
+      "wall_s": 69.1,
+      "cost_usd": 0.086684,
+      "input_tokens": 39465,
+      "output_tokens": 3048,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9869,
+          "rubric_score": 0.9902,
+          "confidence": 0.9869,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 9
+      },
+      "result_relpath": "v3_clean_b03/kv-store-grpc__jxhmTFC/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "large-scale-text-editing",
+      "full_task_name": "terminal-bench/large-scale-text-editing",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 12,
+      "wall_s": 118.3,
+      "cost_usd": 0.12746,
+      "input_tokens": 74541,
+      "output_tokens": 3293,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9512,
+          "rubric_score": 0.9806,
+          "confidence": 0.9512,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 11
+      },
+      "result_relpath": "v3_clean_b03/large-scale-text-editing__HUFtktc/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "largest-eigenval",
+      "full_task_name": "terminal-bench/largest-eigenval",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 12,
+      "wall_s": 220.1,
+      "cost_usd": 0.771936,
+      "input_tokens": 140092,
+      "output_tokens": 16983,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9444,
+          "rubric_score": 0.9759,
+          "confidence": 0.9444,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 7,
+        "gemini-4-neon": 5
+      },
+      "result_relpath": "v3_clean_b03/largest-eigenval__br6YtgU/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "llm-inference-batching-scheduler",
+      "full_task_name": "terminal-bench/llm-inference-batching-scheduler",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 13,
+      "wall_s": 323.6,
+      "cost_usd": 0.381537,
+      "input_tokens": 228475,
+      "output_tokens": 12960,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 13,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9759,
+          "rubric_score": 0.9918,
+          "confidence": 0.9759,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 12
+      },
+      "result_relpath": "v3_clean_b03/llm-inference-batching-scheduler__YcKMfBS/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "log-summary-date-ranges",
+      "full_task_name": "terminal-bench/log-summary-date-ranges",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 8,
+      "wall_s": 72.2,
+      "cost_usd": 0.107619,
+      "input_tokens": 57456,
+      "output_tokens": 3336,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 8,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9678,
+          "rubric_score": 0.9916,
+          "confidence": 0.9678,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 7
+      },
+      "result_relpath": "v3_clean_b03/log-summary-date-ranges__YtsjVf4/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "mailman",
+      "full_task_name": "terminal-bench/mailman",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 22,
+      "wall_s": 240.6,
+      "cost_usd": 0.420255,
+      "input_tokens": 278517,
+      "output_tokens": 7793,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 22,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9305,
+          "rubric_score": 0.9772,
+          "confidence": 0.9305,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 21
+      },
+      "result_relpath": "v3_clean_b03/mailman__b6X2ny8/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "make-doom-for-mips",
+      "full_task_name": "terminal-bench/make-doom-for-mips",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 33,
+      "wall_s": 331.3,
+      "cost_usd": 0.996527,
+      "input_tokens": 682574,
+      "output_tokens": 18523,
+      "pie_audits": 1,
+      "pie_interventions": 1,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 33,
+          "approved": false,
+          "action": "rollback_and_replan",
+          "calibrated_prob": 0.0219,
+          "rubric_score": 0.4671,
+          "confidence": 0.9781,
+          "blocking_defects": [
+            "The MIPS build failed with header errors in my_stdlib.h; no successful link is shown.",
+            "The required /app/doomgeneric_mips ELF has not been verified to exist or be a valid MIPS executable.",
+            "node vm.js has not been run, so the required stdout behavior is unverified.",
+            "No end-to-end run verifies that frames are written to /tmp/frame.bmp."
+          ],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1+openai:gpt-6-luna"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 32
+      },
+      "result_relpath": "v3_clean_b03/make-doom-for-mips__4hyu92r/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "make-mips-interpreter",
+      "full_task_name": "terminal-bench/make-mips-interpreter",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 33,
+      "wall_s": 463.9,
+      "cost_usd": 2.143048,
+      "input_tokens": 625028,
+      "output_tokens": 34756,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 33,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9714,
+          "rubric_score": 0.9859,
+          "confidence": 0.9714,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 11,
+        "gemini-4-neon": 22
+      },
+      "result_relpath": "v3_clean_b03/make-mips-interpreter__fhDNoz7/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "mcmc-sampling-stan",
+      "full_task_name": "terminal-bench/mcmc-sampling-stan",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 22,
+      "wall_s": 659.9,
+      "cost_usd": 0.32008,
+      "input_tokens": 218801,
+      "output_tokens": 4533,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 22,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9808,
+          "rubric_score": 0.9896,
+          "confidence": 0.9808,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 21
+      },
+      "result_relpath": "v3_clean_b03/mcmc-sampling-stan__HkZfeDn/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "merge-diff-arc-agi-task",
+      "full_task_name": "terminal-bench/merge-diff-arc-agi-task",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 15,
+      "wall_s": 106.5,
+      "cost_usd": 0.196678,
+      "input_tokens": 132883,
+      "output_tokens": 3281,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9768,
+          "rubric_score": 0.9852,
+          "confidence": 0.9768,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 14
+      },
+      "result_relpath": "v3_clean_b03/merge-diff-arc-agi-task__JmhSUcP/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "model-extraction-relu-logits",
+      "full_task_name": "terminal-bench/model-extraction-relu-logits",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 9,
+      "wall_s": 201.4,
+      "cost_usd": 0.242238,
+      "input_tokens": 124026,
+      "output_tokens": 12119,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9615,
+          "rubric_score": 0.985,
+          "confidence": 0.9615,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 8
+      },
+      "result_relpath": "v3_clean_b03/model-extraction-relu-logits__njXsNwA/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "modernize-scientific-stack",
+      "full_task_name": "terminal-bench/modernize-scientific-stack",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 9,
+      "wall_s": 58.7,
+      "cost_usd": 0.099921,
+      "input_tokens": 49679,
+      "output_tokens": 3471,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9794,
+          "rubric_score": 0.9891,
+          "confidence": 0.9794,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 8
+      },
+      "result_relpath": "v3_clean_b03/modernize-scientific-stack__jhSN5FX/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "mteb-leaderboard",
+      "full_task_name": "terminal-bench/mteb-leaderboard",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 26,
+      "wall_s": 579.1,
+      "cost_usd": 0.463103,
+      "input_tokens": 327709,
+      "output_tokens": 6541,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 26,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9675,
+          "rubric_score": 0.9862,
+          "confidence": 0.9675,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 25
+      },
+      "result_relpath": "v3_clean_b03/mteb-leaderboard__RfjsdYp/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "mteb-retrieve",
+      "full_task_name": "terminal-bench/mteb-retrieve",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 12,
+      "wall_s": 124.6,
+      "cost_usd": 0.30246,
+      "input_tokens": 86832,
+      "output_tokens": 4863,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9551,
+          "rubric_score": 0.9736,
+          "confidence": 0.9551,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 4,
+        "gemini-4-neon": 8
+      },
+      "result_relpath": "v3_clean_b03/mteb-retrieve__PbAtygP/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "multi-source-data-merger",
+      "full_task_name": "terminal-bench/multi-source-data-merger",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 6,
+      "wall_s": 72.1,
+      "cost_usd": 0.09163,
+      "input_tokens": 35597,
+      "output_tokens": 4588,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 6,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9787,
+          "rubric_score": 0.9951,
+          "confidence": 0.9787,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 5
+      },
+      "result_relpath": "v3_clean_b03/multi-source-data-merger__f4vkZLa/result.json"
+    },
+    {
+      "batch": "v3_clean_b03",
+      "task": "nginx-request-logging",
+      "full_task_name": "terminal-bench/nginx-request-logging",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 6,
+      "wall_s": 62.3,
+      "cost_usd": 0.082035,
+      "input_tokens": 33978,
+      "output_tokens": 3107,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 6,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.99,
+          "rubric_score": 0.9861,
+          "confidence": 0.99,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 5
+      },
+      "result_relpath": "v3_clean_b03/nginx-request-logging__K6SrtJz/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "openssl-selfsigned-cert",
+      "full_task_name": "terminal-bench/openssl-selfsigned-cert",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 6,
+      "wall_s": 46.6,
+      "cost_usd": 0.066951,
+      "input_tokens": 21923,
+      "output_tokens": 3426,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 6,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9641,
+          "rubric_score": 0.9831,
+          "confidence": 0.9641,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 5
+      },
+      "result_relpath": "v3_clean_b04/openssl-selfsigned-cert__vKPWE2x/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "overfull-hbox",
+      "full_task_name": "terminal-bench/overfull-hbox",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 18,
+      "wall_s": 123.2,
+      "cost_usd": 0.197585,
+      "input_tokens": 126954,
+      "output_tokens": 4184,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 18,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9602,
+          "rubric_score": 0.981,
+          "confidence": 0.9602,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 17
+      },
+      "result_relpath": "v3_clean_b04/overfull-hbox__ion9kV2/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "password-recovery",
+      "full_task_name": "terminal-bench/password-recovery",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 12,
+      "wall_s": 81.9,
+      "cost_usd": 0.132292,
+      "input_tokens": 79774,
+      "output_tokens": 3126,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9741,
+          "rubric_score": 0.9913,
+          "confidence": 0.9741,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 11
+      },
+      "result_relpath": "v3_clean_b04/password-recovery__r7Jg6hq/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "path-tracing-reverse",
+      "full_task_name": "terminal-bench/path-tracing-reverse",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 15,
+      "wall_s": 157.9,
+      "cost_usd": 0.426787,
+      "input_tokens": 304118,
+      "output_tokens": 6540,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9723,
+          "rubric_score": 0.9869,
+          "confidence": 0.9723,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 14
+      },
+      "result_relpath": "v3_clean_b04/path-tracing-reverse__HpxMMFw/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "path-tracing",
+      "full_task_name": "terminal-bench/path-tracing",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 16,
+      "wall_s": 109.9,
+      "cost_usd": 0.423552,
+      "input_tokens": 313788,
+      "output_tokens": 3854,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9771,
+          "rubric_score": 0.9881,
+          "confidence": 0.9771,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 15
+      },
+      "result_relpath": "v3_clean_b04/path-tracing__6ZKQJkX/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "polyglot-c-py",
+      "full_task_name": "terminal-bench/polyglot-c-py",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 12,
+      "wall_s": 103.8,
+      "cost_usd": 0.126473,
+      "input_tokens": 66870,
+      "output_tokens": 3641,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9691,
+          "rubric_score": 0.9809,
+          "confidence": 0.9691,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 11
+      },
+      "result_relpath": "v3_clean_b04/polyglot-c-py__7hRv398/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "polyglot-rust-c",
+      "full_task_name": "terminal-bench/polyglot-rust-c",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 8,
+      "wall_s": 85.7,
+      "cost_usd": 0.125052,
+      "input_tokens": 27723,
+      "output_tokens": 4822,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 8,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9792,
+          "rubric_score": 0.9842,
+          "confidence": 0.9792,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 7
+      },
+      "result_relpath": "v3_clean_b04/polyglot-rust-c__mMQEgCY/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "portfolio-optimization",
+      "full_task_name": "terminal-bench/portfolio-optimization",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 8,
+      "wall_s": 127.3,
+      "cost_usd": 0.145696,
+      "input_tokens": 69023,
+      "output_tokens": 7612,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 8,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9827,
+          "rubric_score": 0.9888,
+          "confidence": 0.9827,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 7
+      },
+      "result_relpath": "v3_clean_b04/portfolio-optimization__RySquCW/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "protein-assembly",
+      "full_task_name": "terminal-bench/protein-assembly",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 21,
+      "wall_s": 244.8,
+      "cost_usd": 0.443144,
+      "input_tokens": 295981,
+      "output_tokens": 12004,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 21,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.8201,
+          "rubric_score": 0.9615,
+          "confidence": 0.8201,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 20
+      },
+      "result_relpath": "v3_clean_b04/protein-assembly__SZzabg5/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "prove-plus-comm",
+      "full_task_name": "terminal-bench/prove-plus-comm",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 5,
+      "wall_s": 29.8,
+      "cost_usd": 0.039487,
+      "input_tokens": 10466,
+      "output_tokens": 1556,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 5,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9329,
+          "rubric_score": 0.9813,
+          "confidence": 0.9329,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 4
+      },
+      "result_relpath": "v3_clean_b04/prove-plus-comm__3MgtFTL/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "pypi-server",
+      "full_task_name": "terminal-bench/pypi-server",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 12,
+      "wall_s": 81.6,
+      "cost_usd": 0.105582,
+      "input_tokens": 57908,
+      "output_tokens": 2783,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9704,
+          "rubric_score": 0.9834,
+          "confidence": 0.9704,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 11
+      },
+      "result_relpath": "v3_clean_b04/pypi-server__6L4ao3H/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "pytorch-model-cli",
+      "full_task_name": "terminal-bench/pytorch-model-cli",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 18,
+      "wall_s": 178.7,
+      "cost_usd": 0.371368,
+      "input_tokens": 233062,
+      "output_tokens": 11453,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 18,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9848,
+          "rubric_score": 0.9838,
+          "confidence": 0.9848,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 17
+      },
+      "result_relpath": "v3_clean_b04/pytorch-model-cli__tfzCNWP/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "pytorch-model-recovery",
+      "full_task_name": "terminal-bench/pytorch-model-recovery",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 12,
+      "wall_s": 299.6,
+      "cost_usd": 0.261327,
+      "input_tokens": 143103,
+      "output_tokens": 10847,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9735,
+          "rubric_score": 0.9864,
+          "confidence": 0.9735,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 11
+      },
+      "result_relpath": "v3_clean_b04/pytorch-model-recovery__bEi3uDP/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "qemu-alpine-ssh",
+      "full_task_name": "terminal-bench/qemu-alpine-ssh",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 14,
+      "wall_s": 162.4,
+      "cost_usd": 0.165711,
+      "input_tokens": 92654,
+      "output_tokens": 5527,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 14,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9644,
+          "rubric_score": 0.9872,
+          "confidence": 0.9644,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 13
+      },
+      "result_relpath": "v3_clean_b04/qemu-alpine-ssh__jQv5LE2/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "qemu-startup",
+      "full_task_name": "terminal-bench/qemu-startup",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 10,
+      "wall_s": 95.2,
+      "cost_usd": 0.108899,
+      "input_tokens": 46453,
+      "output_tokens": 4572,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.985,
+          "rubric_score": 0.9888,
+          "confidence": 0.985,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 9
+      },
+      "result_relpath": "v3_clean_b04/qemu-startup__JvY7N7c/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "query-optimize",
+      "full_task_name": "terminal-bench/query-optimize",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 18,
+      "wall_s": 331.7,
+      "cost_usd": 0.326141,
+      "input_tokens": 202901,
+      "output_tokens": 9807,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 18,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9492,
+          "rubric_score": 0.9832,
+          "confidence": 0.9492,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 17
+      },
+      "result_relpath": "v3_clean_b04/query-optimize__Ht26JZg/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "raman-fitting",
+      "full_task_name": "terminal-bench/raman-fitting",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 16,
+      "wall_s": 146.1,
+      "cost_usd": 0.245282,
+      "input_tokens": 151279,
+      "output_tokens": 6996,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9518,
+          "rubric_score": 0.9891,
+          "confidence": 0.9518,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 15
+      },
+      "result_relpath": "v3_clean_b04/raman-fitting__QGhckVr/result.json"
+    },
+    {
+      "batch": "v3_clean_b04",
+      "task": "regex-chess",
+      "full_task_name": "terminal-bench/regex-chess",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 10,
+      "wall_s": 326.5,
+      "cost_usd": 0.337346,
+      "input_tokens": 203103,
+      "output_tokens": 10124,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.8784,
+          "rubric_score": 0.9913,
+          "confidence": 0.8784,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 9
+      },
+      "result_relpath": "v3_clean_b04/regex-chess__TQzKYBd/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "regex-log",
+      "full_task_name": "terminal-bench/regex-log",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 9,
+      "wall_s": 105.4,
+      "cost_usd": 0.174105,
+      "input_tokens": 78372,
+      "output_tokens": 8773,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 9,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.99,
+          "rubric_score": 0.9825,
+          "confidence": 0.99,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 8
+      },
+      "result_relpath": "v3_clean_b05/regex-log__SYYtn4m/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "reshard-c4-data",
+      "full_task_name": "terminal-bench/reshard-c4-data",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 11,
+      "wall_s": 184.7,
+      "cost_usd": 0.242677,
+      "input_tokens": 129955,
+      "output_tokens": 10352,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 11,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9527,
+          "rubric_score": 0.9842,
+          "confidence": 0.9527,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 10
+      },
+      "result_relpath": "v3_clean_b05/reshard-c4-data__3CDWiMH/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "rstan-to-pystan",
+      "full_task_name": "terminal-bench/rstan-to-pystan",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 28,
+      "wall_s": 477.5,
+      "cost_usd": 0.662006,
+      "input_tokens": 482764,
+      "output_tokens": 6279,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 28,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9761,
+          "rubric_score": 0.989,
+          "confidence": 0.9761,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 27
+      },
+      "result_relpath": "v3_clean_b05/rstan-to-pystan__uHFietg/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "sam-cell-seg",
+      "full_task_name": "terminal-bench/sam-cell-seg",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 17,
+      "wall_s": 385.4,
+      "cost_usd": 0.388676,
+      "input_tokens": 240111,
+      "output_tokens": 10981,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 17,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9789,
+          "rubric_score": 0.9901,
+          "confidence": 0.9789,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 16
+      },
+      "result_relpath": "v3_clean_b05/sam-cell-seg__vTYHPFd/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "sanitize-git-repo",
+      "full_task_name": "terminal-bench/sanitize-git-repo",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 24,
+      "wall_s": 209.5,
+      "cost_usd": 0.462641,
+      "input_tokens": 325376,
+      "output_tokens": 6778,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 24,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9732,
+          "rubric_score": 0.9724,
+          "confidence": 0.9732,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 23
+      },
+      "result_relpath": "v3_clean_b05/sanitize-git-repo__ZDeYeQE/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "schemelike-metacircular-eval",
+      "full_task_name": "terminal-bench/schemelike-metacircular-eval",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 27,
+      "wall_s": 537.3,
+      "cost_usd": 0.855246,
+      "input_tokens": 594984,
+      "output_tokens": 16695,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 27,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9771,
+          "rubric_score": 0.9866,
+          "confidence": 0.9771,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 26
+      },
+      "result_relpath": "v3_clean_b05/schemelike-metacircular-eval__cQbB6Cm/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "sparql-university",
+      "full_task_name": "terminal-bench/sparql-university",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 10,
+      "wall_s": 117.9,
+      "cost_usd": 0.192387,
+      "input_tokens": 120841,
+      "output_tokens": 4363,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9145,
+          "rubric_score": 0.9465,
+          "confidence": 0.9145,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 9
+      },
+      "result_relpath": "v3_clean_b05/sparql-university__g95YU7M/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "sqlite-db-truncate",
+      "full_task_name": "terminal-bench/sqlite-db-truncate",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 10,
+      "wall_s": 75.6,
+      "cost_usd": 0.114424,
+      "input_tokens": 60121,
+      "output_tokens": 4582,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 10,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9731,
+          "rubric_score": 0.9886,
+          "confidence": 0.9731,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 9
+      },
+      "result_relpath": "v3_clean_b05/sqlite-db-truncate__nJPYxj9/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "sqlite-with-gcov",
+      "full_task_name": "terminal-bench/sqlite-with-gcov",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 16,
+      "wall_s": 137.8,
+      "cost_usd": 0.250678,
+      "input_tokens": 171591,
+      "output_tokens": 3038,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9823,
+          "rubric_score": 0.9801,
+          "confidence": 0.9823,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 15
+      },
+      "result_relpath": "v3_clean_b05/sqlite-with-gcov__7afQwn7/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "torch-pipeline-parallelism",
+      "full_task_name": "terminal-bench/torch-pipeline-parallelism",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 22,
+      "wall_s": 394.8,
+      "cost_usd": 0.339128,
+      "input_tokens": 209220,
+      "output_tokens": 8323,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 22,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9757,
+          "rubric_score": 0.9903,
+          "confidence": 0.9757,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 21
+      },
+      "result_relpath": "v3_clean_b05/torch-pipeline-parallelism__AR7vJH9/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "torch-tensor-parallelism",
+      "full_task_name": "terminal-bench/torch-tensor-parallelism",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 15,
+      "wall_s": 232.8,
+      "cost_usd": 0.233115,
+      "input_tokens": 136112,
+      "output_tokens": 6653,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 15,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9758,
+          "rubric_score": 0.9861,
+          "confidence": 0.9758,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 14
+      },
+      "result_relpath": "v3_clean_b05/torch-tensor-parallelism__qGHxyg8/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "train-fasttext",
+      "full_task_name": "terminal-bench/train-fasttext",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 21,
+      "wall_s": 759.6,
+      "cost_usd": 0.37141,
+      "input_tokens": 271086,
+      "output_tokens": 3559,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 21,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9683,
+          "rubric_score": 0.9876,
+          "confidence": 0.9683,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 20
+      },
+      "result_relpath": "v3_clean_b05/train-fasttext__B8ziKn8/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "tune-mjcf",
+      "full_task_name": "terminal-bench/tune-mjcf",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 14,
+      "wall_s": 351.0,
+      "cost_usd": 0.230041,
+      "input_tokens": 140195,
+      "output_tokens": 7028,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 14,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.945,
+          "rubric_score": 0.9848,
+          "confidence": 0.945,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 13
+      },
+      "result_relpath": "v3_clean_b05/tune-mjcf__Rpej3YX/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "video-processing",
+      "full_task_name": "terminal-bench/video-processing",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 16,
+      "wall_s": 226.8,
+      "cost_usd": 0.414731,
+      "input_tokens": 264347,
+      "output_tokens": 11174,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 16,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9525,
+          "rubric_score": 0.9857,
+          "confidence": 0.9525,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 15
+      },
+      "result_relpath": "v3_clean_b05/video-processing__JVdyRnd/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "vulnerable-secret",
+      "full_task_name": "terminal-bench/vulnerable-secret",
+      "passed": false,
+      "reward": null,
+      "exception": "BadRequestError",
+      "exception_msg": "Error code: 400 - {'error': {'code': 'cyber_policy', 'message': 'This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you\u2019re doing authorized security work that requires more cyber permissive safeguards, apply for Daybreak access via https://",
+      "turns": 6,
+      "wall_s": 28.0,
+      "cost_usd": 0.07126,
+      "input_tokens": 12837,
+      "output_tokens": 899,
+      "pie_audits": 0,
+      "pie_interventions": 0,
+      "pie_verdicts": [],
+      "models": {
+        "gpt-6.2-sol": 3,
+        "claude-opus-5-5": 3
+      },
+      "result_relpath": "v3_clean_b05/vulnerable-secret__rZx7CCH/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "winning-avg-corewars",
+      "full_task_name": "terminal-bench/winning-avg-corewars",
+      "passed": false,
+      "reward": 0.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 34,
+      "wall_s": 389.3,
+      "cost_usd": 0.92937,
+      "input_tokens": 678462,
+      "output_tokens": 9810,
+      "pie_audits": 0,
+      "pie_interventions": 0,
+      "pie_verdicts": [],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 33
+      },
+      "result_relpath": "v3_clean_b05/winning-avg-corewars__FuY2QG8/result.json"
+    },
+    {
+      "batch": "v3_clean_b05",
+      "task": "write-compressor",
+      "full_task_name": "terminal-bench/write-compressor",
+      "passed": true,
+      "reward": 1.0,
+      "exception": null,
+      "exception_msg": "",
+      "turns": 12,
+      "wall_s": 109.7,
+      "cost_usd": 0.154553,
+      "input_tokens": 95168,
+      "output_tokens": 3756,
+      "pie_audits": 1,
+      "pie_interventions": 0,
+      "pie_verdicts": [
+        {
+          "branch": "branch_1",
+          "turn": 12,
+          "approved": true,
+          "action": "accept",
+          "calibrated_prob": 0.9574,
+          "rubric_score": 0.9902,
+          "confidence": 0.9574,
+          "blocking_defects": [],
+          "non_blocking_notes": [],
+          "verifier_backend": "gemini-decision-1"
+        }
+      ],
+      "models": {
+        "claude-opus-5-5": 1,
+        "gemini-4-neon": 11
+      },
+      "result_relpath": "v3_clean_b05/write-compressor__g3SRH5N/result.json"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/path-tracing-reverse",
+        "ref": "sha256:035880d7ef5554b217e53a75ce5e87e43193b7a44c30ad17226a6ab10fc11a6c",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "path-tracing-reverse__n273xXP",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5d76fe8c-055b-4d65-982b-6636eaac7d64"
+}

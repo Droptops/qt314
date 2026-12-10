@@ -1,0 +1,35 @@
+{
+    "job_name": "v3_clean_b02",
+    "jobs_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean",
+    "agents": [
+        {
+            "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+        }
+    ],
+    "datasets": [
+        {
+            "name": "terminal-bench/terminal-bench-2-1",
+            "ref": "sha256:7d7bdc1cbedad549fc1140404bd4dc45e5fd0ea7c4186773687d177ad3a0699a",
+            "task_names": [
+                "terminal-bench/db-wal-recovery",
+                "terminal-bench/distribution-search",
+                "terminal-bench/dna-assembly",
+                "terminal-bench/dna-insert",
+                "terminal-bench/extract-elf",
+                "terminal-bench/extract-moves-from-video",
+                "terminal-bench/feal-differential-cryptanalysis",
+                "terminal-bench/feal-linear-cryptanalysis",
+                "terminal-bench/filter-js-from-html",
+                "terminal-bench/financial-document-processor",
+                "terminal-bench/fix-code-vulnerability",
+                "terminal-bench/fix-git",
+                "terminal-bench/fix-ocaml-gc",
+                "terminal-bench/gcode-to-text",
+                "terminal-bench/git-leak-recovery",
+                "terminal-bench/git-multibranch",
+                "terminal-bench/gpt2-codegolf",
+                "terminal-bench/headless-terminal"
+            ]
+        }
+    ]
+}

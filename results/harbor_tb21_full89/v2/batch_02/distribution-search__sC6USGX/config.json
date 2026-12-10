@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/distribution-search",
+        "ref": "sha256:8787d3004ac4dd9d78f0c14f5b5ef94a4ad3e69d8828d7d35b9fbd7828a69ed1",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "distribution-search__sC6USGX",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "3a5a2bb5-fe2a-43eb-b8c0-b52f3f63b0f5"
+}

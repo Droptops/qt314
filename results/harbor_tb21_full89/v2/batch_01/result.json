@@ -1,0 +1,62 @@
+{
+    "id": "0a2e11aa-a561-469c-8f2e-cd64596b0e71",
+    "started_at": "2026-12-10T04:20:34.755096",
+    "updated_at": "2026-12-10T04:51:56.607445",
+    "finished_at": "2026-12-10T04:51:56.607445",
+    "n_total_trials": 18,
+    "stats": {
+        "n_completed_trials": 18,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "qt-fusion__terminal-bench/terminal-bench-2-1": {
+                "n_trials": 18,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.8888888888888888
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "caffe-cifar-10__BwnF6aX",
+                            "circuit-fibsqrt__dj7eCAy",
+                            "build-pov-ray__VoBYj2m",
+                            "cobol-modernization__27b9NfY",
+                            "configure-git-webserver__Yu7kq6W",
+                            "build-cython-ext__rRKuh6R",
+                            "compile-compcert__xg6gc2G",
+                            "cancel-async-tasks__FcqQdeY",
+                            "count-dataset-tokens__DisJr7H",
+                            "chess-best-move__iA3y3iE",
+                            "crack-7z-hash__uRu2VPe",
+                            "custom-memory-heap-crash__vZmxQju",
+                            "code-from-image__BzdW93P",
+                            "build-pmars__Yyewort",
+                            "bn-fit-modify__DAPQkJi",
+                            "constraints-scheduling__WUk2VoJ"
+                        ],
+                        "0.0": [
+                            "adaptive-rejection-sampler__3zaXoVr",
+                            "break-filter-js-from-html__qLXHkWv"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "AgentTimeoutError": [
+                        "adaptive-rejection-sampler__3zaXoVr"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 2750809,
+        "n_cache_tokens": null,
+        "n_output_tokens": 80918,
+        "cost_usd": 4.526686
+    }
+}

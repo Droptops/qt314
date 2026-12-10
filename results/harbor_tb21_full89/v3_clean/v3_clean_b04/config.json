@@ -1,0 +1,35 @@
+{
+    "job_name": "v3_clean_b04",
+    "jobs_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean",
+    "agents": [
+        {
+            "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+        }
+    ],
+    "datasets": [
+        {
+            "name": "terminal-bench/terminal-bench-2-1",
+            "ref": "sha256:7d7bdc1cbedad549fc1140404bd4dc45e5fd0ea7c4186773687d177ad3a0699a",
+            "task_names": [
+                "terminal-bench/openssl-selfsigned-cert",
+                "terminal-bench/overfull-hbox",
+                "terminal-bench/password-recovery",
+                "terminal-bench/path-tracing-reverse",
+                "terminal-bench/path-tracing",
+                "terminal-bench/polyglot-c-py",
+                "terminal-bench/polyglot-rust-c",
+                "terminal-bench/portfolio-optimization",
+                "terminal-bench/protein-assembly",
+                "terminal-bench/prove-plus-comm",
+                "terminal-bench/pypi-server",
+                "terminal-bench/pytorch-model-cli",
+                "terminal-bench/pytorch-model-recovery",
+                "terminal-bench/qemu-alpine-ssh",
+                "terminal-bench/qemu-startup",
+                "terminal-bench/query-optimize",
+                "terminal-bench/raman-fitting",
+                "terminal-bench/regex-chess"
+            ]
+        }
+    ]
+}

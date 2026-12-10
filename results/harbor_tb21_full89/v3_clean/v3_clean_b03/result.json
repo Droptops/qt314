@@ -1,0 +1,58 @@
+{
+    "id": "47be253a-8011-4f15-ad02-98d54e193d2f",
+    "started_at": "2026-12-10T19:26:58.938122",
+    "updated_at": "2026-12-10T19:49:22.385604",
+    "finished_at": "2026-12-10T19:49:22.385604",
+    "n_total_trials": 18,
+    "stats": {
+        "n_completed_trials": 18,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "qt-fusion__terminal-bench/terminal-bench-2-1": {
+                "n_trials": 18,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.8333333333333334
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "kv-store-grpc__jxhmTFC",
+                            "log-summary-date-ranges__YtsjVf4",
+                            "model-extraction-relu-logits__njXsNwA",
+                            "mteb-leaderboard__RfjsdYp",
+                            "llm-inference-batching-scheduler__YcKMfBS",
+                            "merge-diff-arc-agi-task__JmhSUcP",
+                            "mcmc-sampling-stan__HkZfeDn",
+                            "mteb-retrieve__PbAtygP",
+                            "nginx-request-logging__K6SrtJz",
+                            "hf-model-inference__aimDc5u",
+                            "largest-eigenval__br6YtgU",
+                            "large-scale-text-editing__HUFtktc",
+                            "multi-source-data-merger__f4vkZLa",
+                            "modernize-scientific-stack__jhSN5FX",
+                            "mailman__b6X2ny8"
+                        ],
+                        "0.0": [
+                            "make-doom-for-mips__4hyu92r",
+                            "make-mips-interpreter__fhDNoz7",
+                            "install-windows-3.11__s8QYZXv"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 3541319,
+        "n_cache_tokens": null,
+        "n_output_tokens": 152627,
+        "cost_usd": 7.431062000000001
+    }
+}

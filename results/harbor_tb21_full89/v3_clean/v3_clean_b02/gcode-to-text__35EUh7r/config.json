@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/gcode-to-text",
+        "ref": "sha256:7dd2af04820e71ecaba96bc493cbffa16317e96816c6c8003385c034adf6c23b",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "gcode-to-text__35EUh7r",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b02",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "52bcff6c-3c37-4e9c-977f-dc5db9c16dae"
+}

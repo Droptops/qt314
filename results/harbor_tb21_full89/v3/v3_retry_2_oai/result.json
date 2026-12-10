@@ -1,0 +1,42 @@
+{
+    "id": "9465166e-ef56-4e90-a501-0808dc872b8f",
+    "started_at": "2026-12-10T16:12:27.450245",
+    "updated_at": "2026-12-10T16:14:40.403770",
+    "finished_at": "2026-12-10T16:14:40.403770",
+    "n_total_trials": 2,
+    "stats": {
+        "n_completed_trials": 2,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "qt-fusion__terminal-bench/terminal-bench-2-1": {
+                "n_trials": 2,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.5
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "vulnerable-secret__MGR4S37"
+                        ],
+                        "0.0": [
+                            "break-filter-js-from-html__xtXUniN"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 56236,
+        "n_cache_tokens": null,
+        "n_output_tokens": 1642,
+        "cost_usd": 0.258369
+    }
+}

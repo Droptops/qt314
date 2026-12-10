@@ -1,0 +1,55 @@
+{
+    "id": "8b29ff48-e46e-40d7-bbe8-84fda60976c6",
+    "started_at": "2026-12-10T12:51:30.931960",
+    "updated_at": "2026-12-10T13:20:29.474566",
+    "finished_at": "2026-12-10T13:20:29.474566",
+    "n_total_trials": 15,
+    "stats": {
+        "n_completed_trials": 15,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "qt-fusion__terminal-bench/terminal-bench-2-1": {
+                "n_trials": 15,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.8
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "gpt2-codegolf__5vP2HJX",
+                            "fix-ocaml-gc__dfUHyGc",
+                            "feal-differential-cryptanalysis__CyfGPjj",
+                            "financial-document-processor__MyhCZuR",
+                            "db-wal-recovery__wSUsSsz",
+                            "extract-moves-from-video__uH5gnT3",
+                            "git-multibranch__WbLKBM5",
+                            "feal-linear-cryptanalysis__GrZen7N",
+                            "fix-git__JCMnXGT",
+                            "git-leak-recovery__5XYRnNn",
+                            "distribution-search__ZgKELfc",
+                            "headless-terminal__GZaBurK"
+                        ],
+                        "0.0": [
+                            "gcode-to-text__kMZjUaH",
+                            "dna-insert__TSfwHSQ",
+                            "fix-code-vulnerability__tSX4heu"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 2054680,
+        "n_cache_tokens": null,
+        "n_output_tokens": 103866,
+        "cost_usd": 6.3608530000000005
+    }
+}

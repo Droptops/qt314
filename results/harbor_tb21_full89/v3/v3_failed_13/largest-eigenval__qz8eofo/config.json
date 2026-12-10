@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/largest-eigenval",
+        "ref": "sha256:1b6f17c344d23e97435ba3fa93400d141f6bb7763ed2014fab418830983791b3",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "largest-eigenval__qz8eofo",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3/v3_failed_13",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "3f12c9e6-ffc3-463d-b832-23951bc26cc9"
+}

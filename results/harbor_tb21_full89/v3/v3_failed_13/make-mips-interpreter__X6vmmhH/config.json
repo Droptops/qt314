@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/make-mips-interpreter",
+        "ref": "sha256:41a55da0abec5d7b32a0c2321f8b18e84000ca8074ae62c6874d6ed4a3a1cd3c",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "make-mips-interpreter__X6vmmhH",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3/v3_failed_13",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "3f12c9e6-ffc3-463d-b832-23951bc26cc9"
+}

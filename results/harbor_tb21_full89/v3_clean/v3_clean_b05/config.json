@@ -1,0 +1,34 @@
+{
+    "job_name": "v3_clean_b05",
+    "jobs_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean",
+    "agents": [
+        {
+            "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+        }
+    ],
+    "datasets": [
+        {
+            "name": "terminal-bench/terminal-bench-2-1",
+            "ref": "sha256:7d7bdc1cbedad549fc1140404bd4dc45e5fd0ea7c4186773687d177ad3a0699a",
+            "task_names": [
+                "terminal-bench/regex-log",
+                "terminal-bench/reshard-c4-data",
+                "terminal-bench/rstan-to-pystan",
+                "terminal-bench/sam-cell-seg",
+                "terminal-bench/sanitize-git-repo",
+                "terminal-bench/schemelike-metacircular-eval",
+                "terminal-bench/sparql-university",
+                "terminal-bench/sqlite-db-truncate",
+                "terminal-bench/sqlite-with-gcov",
+                "terminal-bench/torch-pipeline-parallelism",
+                "terminal-bench/torch-tensor-parallelism",
+                "terminal-bench/train-fasttext",
+                "terminal-bench/tune-mjcf",
+                "terminal-bench/video-processing",
+                "terminal-bench/vulnerable-secret",
+                "terminal-bench/winning-avg-corewars",
+                "terminal-bench/write-compressor"
+            ]
+        }
+    ]
+}

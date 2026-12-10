@@ -1,0 +1,110 @@
+{
+    "id": "66404366-06a0-41a2-a3ed-fe049c538682",
+    "task_name": "terminal-bench/distribution-search",
+    "trial_name": "distribution-search__sC6USGX",
+    "trial_uri": "file:///home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02/distribution-search__sC6USGX",
+    "task_id": {
+        "org": "terminal-bench",
+        "name": "distribution-search",
+        "ref": "sha256:8787d3004ac4dd9d78f0c14f5b5ef94a4ad3e69d8828d7d35b9fbd7828a69ed1"
+    },
+    "source": "terminal-bench/terminal-bench-2-1",
+    "task_checksum": "b92a6ca622e24a97dce2720f090562d729f8423aa03b8e77875c1a217c71ea4c",
+    "config": {
+        "task": {
+            "path": null,
+            "git_url": null,
+            "git_commit_id": null,
+            "name": "terminal-bench/distribution-search",
+            "ref": "sha256:8787d3004ac4dd9d78f0c14f5b5ef94a4ad3e69d8828d7d35b9fbd7828a69ed1",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench/terminal-bench-2-1"
+        },
+        "trial_name": "distribution-search__sC6USGX",
+        "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "qt_fusion.harbor_agent:QTFusionHarborAgent",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "3a5a2bb5-fe2a-43eb-b8c0-b52f3f63b0f5"
+    },
+    "agent_info": {
+        "name": "qt-fusion",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": null,
+    "exception_info": {
+        "exception_type": "APIStatusError",
+        "exception_message": "Error code: 402 - {'error': {'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'code': 'payment_required'}}",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.12/site-packages/google/genai/_gaos/interactions.py\", line 689, in create\n    return _speakeasy_parse_response(http_res)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/google/genai/_gaos/interactions.py\", line 605, in _speakeasy_parse_response\n    raise errors.CreateInteractionClientError(\ngoogle.genai._gaos.errors.createinteraction.CreateInteractionClientError: Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/usr/local/lib/python3.12/site-packages/harbor/trial/trial.py\", line 354, in run\n    await self._run()\n  File \"/usr/local/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 41, in _run\n    await self._run_agent()\n  File \"/usr/local/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/usr/local/lib/python3.12/site-packages/harbor/trial/trial.py\", line 450, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/usr/local/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/home/droptops/qt314/qt_fusion/harbor_agent.py\", line 141, in run\n    result = await asyncio.to_thread(agent.run, instruction, sandbox, mode)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/asyncio/threads.py\", line 25, in to_thread\n    return await loop.run_in_executor(None, func_call)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/concurrent/futures/thread.py\", line 59, in run\n    result = self.fn(*self.args, **self.kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/droptops/qt314/qt_fusion/agent.py\", line 658, in run\n    resp = self._chat_with_failover(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/droptops/qt314/qt_fusion/agent.py\", line 515, in _chat_with_failover\n    return self.client.chat(cand, messages, system=system, tools=tools, role=use_role)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/droptops/qt314/qt_fusion/providers.py\", line 206, in chat\n    return self._chat_gemini_interactions(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/droptops/qt314/qt_fusion/providers.py\", line 318, in _chat_gemini_interactions\n    interaction = client.interactions.create(**kwargs)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/google/genai/_gaos/google_genai.py\", line 586, in create\n    response = send_once()\n               ^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/google/genai/_gaos/google_genai.py\", line 641, in _send_create_once\n    return wrap_sdk_call(\n           ^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/google/genai/_gaos/lib/compat_errors.py\", line 202, in wrap_sdk_call\n    return fn(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/google/genai/_gaos/interactions.py\", line 691, in create\n    response_helpers.raise_parse_error(\n  File \"/usr/local/lib/python3.12/site-packages/google/genai/_gaos/utils/response_helpers.py\", line 97, in raise_parse_error\n    raise parse_error from exc\ngoogle.genai._interactions_errors.APIStatusError: Error code: 402 - {'error': {'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'code': 'payment_required'}}\n",
+        "occurred_at": "2026-12-10T05:09:17.380957"
+    },
+    "started_at": "2026-12-10T05:09:04.052147Z",
+    "finished_at": "2026-12-10T05:09:28.356647Z",
+    "environment_setup": {
+        "started_at": "2026-12-10T05:09:04.054275Z",
+        "finished_at": "2026-12-10T05:09:05.086415Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-10T05:09:05.086435Z",
+        "finished_at": "2026-12-10T05:09:05.086463Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-10T05:09:05.086499Z",
+        "finished_at": "2026-12-10T05:09:17.076686Z"
+    },
+    "verifier": null,
+    "step_results": null
+}

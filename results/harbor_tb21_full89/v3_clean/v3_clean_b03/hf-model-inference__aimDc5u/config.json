@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/hf-model-inference",
+        "ref": "sha256:01370f37e61286f920dfca1e471496640ebcc8d06e1cc48d874c790715dbd4ad",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "hf-model-inference__aimDc5u",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "47be253a-8011-4f15-ad02-98d54e193d2f"
+}

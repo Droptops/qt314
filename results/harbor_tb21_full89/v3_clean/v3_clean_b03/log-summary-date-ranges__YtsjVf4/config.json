@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/log-summary-date-ranges",
+        "ref": "sha256:27b074a2f10fff7606e096f3abd8dced418ad8fda0f53d88acbe477f2d9ceaf6",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "log-summary-date-ranges__YtsjVf4",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "47be253a-8011-4f15-ad02-98d54e193d2f"
+}

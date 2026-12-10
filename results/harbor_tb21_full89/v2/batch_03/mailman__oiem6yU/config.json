@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/mailman",
+        "ref": "sha256:831b3ed00807153963c05f91599443e4839099521d1d56db811c5547ab280dbe",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "mailman__oiem6yU",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "45841da5-856a-4816-84cb-826233aae235"
+}

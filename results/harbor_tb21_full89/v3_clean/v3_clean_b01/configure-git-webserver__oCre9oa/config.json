@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/configure-git-webserver",
+        "ref": "sha256:e3dc712acfecdb1338a889f86c97b37422c3778351253f9aca4236e895fdb36e",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "configure-git-webserver__oCre9oa",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b01",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5084cc3f-5db5-4067-b1e0-fae5bc1a668e"
+}

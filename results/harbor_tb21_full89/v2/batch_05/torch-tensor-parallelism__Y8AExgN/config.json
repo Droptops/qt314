@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/torch-tensor-parallelism",
+        "ref": "sha256:f32ce74a5aeb6638480247ab799fe46127bbee631acdd0921b0f394ec49b3684",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "torch-tensor-parallelism__Y8AExgN",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "dc676897-0fdf-4f74-8a0d-9297a61f208f"
+}

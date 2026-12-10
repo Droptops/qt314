@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/mcmc-sampling-stan",
+        "ref": "sha256:443cd2b94ed797944793e97a56527a5dc0f8ad40f78ed418fe1b2e367cf22546",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "mcmc-sampling-stan__XyoLjom",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "45841da5-856a-4816-84cb-826233aae235"
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/model-extraction-relu-logits",
+        "ref": "sha256:1ae5045ad68b5d34c3398b612066a07c4a08b6dc330d28868ec4021e17c94b17",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "model-extraction-relu-logits__pbgodY6",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "45841da5-856a-4816-84cb-826233aae235"
+}

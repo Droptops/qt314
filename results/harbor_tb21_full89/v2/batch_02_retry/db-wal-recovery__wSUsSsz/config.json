@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/db-wal-recovery",
+        "ref": "sha256:07e9193513bfce038b9f9d84962ecc85683eee0a642d14ee6fb7104b086ddab4",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "db-wal-recovery__wSUsSsz",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "8b29ff48-e46e-40d7-bbe8-84fda60976c6"
+}

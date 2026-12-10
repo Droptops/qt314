@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/dna-insert",
+        "ref": "sha256:37fc023970e3464c1acc31f43e04a0b4b94758130d340788f261f00764d9e530",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "dna-insert__TSfwHSQ",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "8b29ff48-e46e-40d7-bbe8-84fda60976c6"
+}

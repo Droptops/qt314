@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/path-tracing",
+        "ref": "sha256:cf56094c881a488b27e9f204a638a7e78ed7d55e12dc3064108c93357190314c",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "path-tracing__D5vkFQV",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5d76fe8c-055b-4d65-982b-6636eaac7d64"
+}

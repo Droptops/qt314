@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/modernize-scientific-stack",
+        "ref": "sha256:67a9952aca67df9c70510acf62faea336644a0e9d379f3aaf9df79f14c8fcb12",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "modernize-scientific-stack__gzZ9suj",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "45841da5-856a-4816-84cb-826233aae235"
+}

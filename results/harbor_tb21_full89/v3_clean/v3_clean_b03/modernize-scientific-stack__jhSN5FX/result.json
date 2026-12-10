@@ -1,0 +1,112 @@
+{
+    "id": "869c8466-b12e-4984-b3b0-6483f1279f8d",
+    "task_name": "terminal-bench/modernize-scientific-stack",
+    "trial_name": "modernize-scientific-stack__jhSN5FX",
+    "trial_uri": "file:///home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b03/modernize-scientific-stack__jhSN5FX",
+    "task_id": {
+        "org": "terminal-bench",
+        "name": "modernize-scientific-stack",
+        "ref": "sha256:67a9952aca67df9c70510acf62faea336644a0e9d379f3aaf9df79f14c8fcb12"
+    },
+    "source": "terminal-bench/terminal-bench-2-1",
+    "task_checksum": "8b7ed959204af91e65a1c364773fce48530405fa42083e2e77037ecf028cddf7",
+    "config": {
+        "task": {
+            "path": null,
+            "git_url": null,
+            "git_commit_id": null,
+            "name": "terminal-bench/modernize-scientific-stack",
+            "ref": "sha256:67a9952aca67df9c70510acf62faea336644a0e9d379f3aaf9df79f14c8fcb12",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench/terminal-bench-2-1"
+        },
+        "trial_name": "modernize-scientific-stack__jhSN5FX",
+        "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b03",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "qt_fusion.harbor_agent:QTFusionHarborAgent",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "47be253a-8011-4f15-ad02-98d54e193d2f"
+    },
+    "agent_info": {
+        "name": "qt-fusion",
+        "version": "3.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": 49679,
+        "n_cache_tokens": null,
+        "n_output_tokens": 3471,
+        "cost_usd": 0.099921,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-10T19:44:21.076428Z",
+    "finished_at": "2026-12-10T19:45:38.075055Z",
+    "environment_setup": {
+        "started_at": "2026-12-10T19:44:21.077811Z",
+        "finished_at": "2026-12-10T19:44:22.081037Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-10T19:44:22.081062Z",
+        "finished_at": "2026-12-10T19:44:22.081102Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-10T19:44:22.081154Z",
+        "finished_at": "2026-12-10T19:45:20.824220Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-10T19:45:21.132288Z",
+        "finished_at": "2026-12-10T19:45:26.978455Z"
+    },
+    "step_results": null
+}

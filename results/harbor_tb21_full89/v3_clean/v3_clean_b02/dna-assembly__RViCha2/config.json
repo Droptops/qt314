@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/dna-assembly",
+        "ref": "sha256:e41a8e94d86019949b08d3b5f88a85f6d943ba0fd85d5e1d5ebb95cb8f66223f",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "dna-assembly__RViCha2",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b02",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "52bcff6c-3c37-4e9c-977f-dc5db9c16dae"
+}

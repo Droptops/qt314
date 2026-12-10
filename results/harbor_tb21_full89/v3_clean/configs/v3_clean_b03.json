@@ -1,0 +1,36 @@
+{
+  "job_name": "v3_clean_b03",
+  "jobs_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean",
+  "n_concurrent_trials": 4,
+  "agents": [
+    {
+      "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    }
+  ],
+  "datasets": [
+    {
+      "name": "terminal-bench/terminal-bench-2-1",
+      "ref": "sha256:7d7bdc1cbedad549fc1140404bd4dc45e5fd0ea7c4186773687d177ad3a0699a",
+      "task_names": [
+        "terminal-bench/hf-model-inference",
+        "terminal-bench/install-windows-3.11",
+        "terminal-bench/kv-store-grpc",
+        "terminal-bench/large-scale-text-editing",
+        "terminal-bench/largest-eigenval",
+        "terminal-bench/llm-inference-batching-scheduler",
+        "terminal-bench/log-summary-date-ranges",
+        "terminal-bench/mailman",
+        "terminal-bench/make-doom-for-mips",
+        "terminal-bench/make-mips-interpreter",
+        "terminal-bench/mcmc-sampling-stan",
+        "terminal-bench/merge-diff-arc-agi-task",
+        "terminal-bench/model-extraction-relu-logits",
+        "terminal-bench/modernize-scientific-stack",
+        "terminal-bench/mteb-leaderboard",
+        "terminal-bench/mteb-retrieve",
+        "terminal-bench/multi-source-data-merger",
+        "terminal-bench/nginx-request-logging"
+      ]
+    }
+  ]
+}

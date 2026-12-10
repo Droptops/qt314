@@ -1,0 +1,411 @@
+{
+  "timestamp": "2026-12-10T03:19:55Z",
+  "fusion_profile": "qt-fusion-trifamily-opus55-neon-luna-pie",
+  "is_cross_family": true,
+  "baseline_model": "gemini:gemini-4-neon",
+  "delta_composite_pts": 0.0,
+  "baseline_scorecard": {
+    "aa_v21_composite_score": 66.67,
+    "pillars": {
+      "terminal": {
+        "n": 2,
+        "passed": 2,
+        "score_pct": 100.0,
+        "avg_cost_usd": 0.06687,
+        "avg_wall_s": 71.52,
+        "pie_interventions": 0,
+        "rollbacks": 0
+      },
+      "swe_pr": {
+        "n": 2,
+        "passed": 0,
+        "score_pct": 0.0,
+        "avg_cost_usd": 0.1016,
+        "avg_wall_s": 143.84,
+        "pie_interventions": 0,
+        "rollbacks": 0
+      },
+      "repo_qna": {
+        "n": 2,
+        "passed": 2,
+        "score_pct": 100.0,
+        "avg_cost_usd": 0.49757,
+        "avg_wall_s": 182.95,
+        "pie_interventions": 0,
+        "rollbacks": 0
+      }
+    },
+    "total_tasks": 6,
+    "total_passed": 4,
+    "total_cost_usd": 1.33208,
+    "total_wall_time_s": 796.61,
+    "total_pie_audits": 0,
+    "total_pie_interventions": 0,
+    "total_rollbacks": 0
+  },
+  "qt_fusion_scorecard": {
+    "aa_v21_composite_score": 66.67,
+    "pillars": {
+      "terminal": {
+        "n": 2,
+        "passed": 2,
+        "score_pct": 100.0,
+        "avg_cost_usd": 0.09997,
+        "avg_wall_s": 89.2,
+        "pie_interventions": 0,
+        "rollbacks": 0
+      },
+      "swe_pr": {
+        "n": 2,
+        "passed": 0,
+        "score_pct": 0.0,
+        "avg_cost_usd": 0.45045,
+        "avg_wall_s": 222.7,
+        "pie_interventions": 2,
+        "rollbacks": 0
+      },
+      "repo_qna": {
+        "n": 2,
+        "passed": 2,
+        "score_pct": 100.0,
+        "avg_cost_usd": 0.29095,
+        "avg_wall_s": 108.62,
+        "pie_interventions": 0,
+        "rollbacks": 0
+      }
+    },
+    "total_tasks": 6,
+    "total_passed": 4,
+    "total_cost_usd": 1.68274,
+    "total_wall_time_s": 841.06,
+    "total_pie_audits": 8,
+    "total_pie_interventions": 2,
+    "total_rollbacks": 0
+  },
+  "outcomes": {
+    "baseline": [
+      {
+        "task_id": "tb_ledger_reconcile",
+        "pillar": "terminal",
+        "agent_name": "baseline-react(gemini-4-neon)",
+        "passed": true,
+        "verify_detail": "PASS T1",
+        "turns_used": 8,
+        "branches_explored": 1,
+        "pie_audits": 0,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 79.391,
+        "cost_usd": 0.064551,
+        "input_tokens": 38484,
+        "output_tokens": 2741,
+        "pie_verdicts": [],
+        "final_answer_preview": "Created executable `/workspace/reconcile.py` to parse all `.jsonl` and `.jsonl.gz` logs in `/workspace/logs/`, count corrupt lines, deduplicate transactions by `tx_id` keeping the latest ISO-8601 `ts`, aggregate net `amount_cents` per `(acct, currency)` for `settled`/`refund` records, and exclude `voided`/`reversed`/`pending` records into `excluded_tx_ids`. Executed the script and verified `/workspace/out/reconciled.json` and `/workspace/out/reconciled.sha256`."
+      },
+      {
+        "task_id": "tb_sqlite_concurrent_claim",
+        "pillar": "terminal",
+        "agent_name": "baseline-react(gemini-4-neon)",
+        "passed": true,
+        "verify_detail": "PASS T2",
+        "turns_used": 7,
+        "branches_explored": 1,
+        "pie_audits": 0,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 63.654,
+        "cost_usd": 0.06919,
+        "input_tokens": 38134,
+        "output_tokens": 3587,
+        "pie_verdicts": [],
+        "final_answer_preview": "Fixed the concurrency and SQLite locking bugs in `/workspace/svc/job_runner.py`:\n1. Enabled SQLite `WAL` journal mode (`PRAGMA journal_mode=WAL`), `PRAGMA synchronous=NORMAL`, and a 30-second busy timeout (`timeout=30.0` and `PRAGMA busy_timeout=30000`).\n2. Implemented strictly atomic job claiming (`claim_job`) and completion (`complete_job`) using explicit `BEGIN IMMEDIATE` transactions with `isolation_level=None` and `OperationalError` lock/busy retry handling, ensuring each of the 40 jobs transitions `queued -> claimed -> done` with `attempts == 1` exactly once.\n3. Preserved 8 concurrent wo"
+      },
+      {
+        "task_id": "swe_posix_cron_semantics",
+        "pillar": "swe_pr",
+        "agent_name": "baseline-react(gemini-4-neon)",
+        "passed": false,
+        "verify_detail": "Hidden tests failed: Traceback (most recent call last):\n  File \"<string>\", line 9, in <module>\nAssertionError",
+        "turns_used": 6,
+        "branches_explored": 1,
+        "pie_audits": 0,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 152.973,
+        "cost_usd": 0.024562,
+        "input_tokens": 18272,
+        "output_tokens": 287,
+        "pie_verdicts": [],
+        "final_answer_preview": ""
+      },
+      {
+        "task_id": "swe_singleflight_ttl_lru",
+        "pillar": "swe_pr",
+        "agent_name": "baseline-react(gemini-4-neon)",
+        "passed": false,
+        "verify_detail": "Diff hygiene fail \u2014 stray untracked files: ['?? fastcache/__pycache__/']",
+        "turns_used": 14,
+        "branches_explored": 1,
+        "pie_audits": 0,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 134.697,
+        "cost_usd": 0.17863,
+        "input_tokens": 112347,
+        "output_tokens": 6366,
+        "pie_verdicts": [],
+        "final_answer_preview": "Fixed all correctness and concurrency bugs in `TTLLRUCache` (`fastcache/store.py`) and added unit tests in `tests/test_store.py`:\n1. True LRU eviction: cache hits in `get()` and `get_or_load()` now call `self._data.move_to_end(key)`.\n2. Expiration handling: expired entries are deleted on `get()`, purged before capacity eviction in `set()` (and non-positive TTLs are not inserted), and purged before returning the count in `__len__()`.\n3. `None` caching: used a private `_MISSING` sentinel and separate `value`/`exception` fields on `_InFlight` so legitimate `None` values are cached and shared with"
+      },
+      {
+        "task_id": "qna_gbench_tb_protocol",
+        "pillar": "repo_qna",
+        "agent_name": "baseline-react(gemini-4-neon)",
+        "passed": true,
+        "verify_detail": "PASS Q1",
+        "turns_used": 21,
+        "branches_explored": 1,
+        "pie_audits": 0,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 270.9,
+        "cost_usd": 0.901893,
+        "input_tokens": 703572,
+        "output_tokens": 3738,
+        "pie_verdicts": [],
+        "final_answer_preview": "1. **Locked Harbor release version for `terminal_bench`:**\n   - Harbor **`0.20.0`** (`HARBOR_VERSION = \"0.20.0\"` at `gbench/third_party/eval_suites/terminal_bench.py:223`).\n   - It is built into the local harness image `gbench-terminal-bench:harbor-0.20.0` (`HARBOR_IMAGE_DEFAULT` at `gbench/third_party/eval_suites/terminal_bench.py:229`) via `gbench/docker/terminal_bench.Dockerfile:54-63` (`ARG HARBOR_VERSION=0.20.0`, installing `\"harbor==${HARBOR_VERSION}\"` constrained by `gbench/docker/terminal_bench.constraints.txt`, pinned to `TB21_LOCK_COMMIT = \"7131e4375048a0e408a8fb404b5f499d726b695b\"` "
+      },
+      {
+        "task_id": "qna_gbench_gemini_relay",
+        "pillar": "repo_qna",
+        "agent_name": "baseline-react(gemini-4-neon)",
+        "passed": true,
+        "verify_detail": "PASS Q2",
+        "turns_used": 8,
+        "branches_explored": 1,
+        "pie_audits": 0,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 94.993,
+        "cost_usd": 0.093251,
+        "input_tokens": 63004,
+        "output_tokens": 2416,
+        "pie_verdicts": [],
+        "final_answer_preview": "1. **Per-run placeholder token, hex digits, and HTTP status codes**\n   - **Why a per-run placeholder is issued:** Containers running model-controlled code (tool calls, model-written code, or processes sharing the container/user/environment) must not receive real Gemini API keys. When those containers still need Gemini API access (e.g., judge, web search grounding, embeddings), `GeminiRelay` gives the container a per-run placeholder via `client_env()` (`GEMINI_API_KEY` and `GEMINI_API_KEYS`), verifies that placeholder on incoming requests, strips client credentials, and injects the real API key"
+      }
+    ],
+    "qt_fusion": [
+      {
+        "task_id": "tb_ledger_reconcile",
+        "pillar": "terminal",
+        "agent_name": "qt-fusion(qt-fusion-trifamily-opus55-neon-luna-pie)",
+        "passed": true,
+        "verify_detail": "PASS T1",
+        "turns_used": 8,
+        "branches_explored": 1,
+        "pie_audits": 1,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 74.133,
+        "cost_usd": 0.096764,
+        "input_tokens": 43569,
+        "output_tokens": 3694,
+        "pie_verdicts": [
+          {
+            "branch": "branch_1",
+            "turn": 8,
+            "approved": true,
+            "action": "accept",
+            "calibrated_prob": 0.9688,
+            "rubric_score": 0.9881,
+            "confidence": 0.9688,
+            "blocking_defects": [],
+            "non_blocking_notes": [],
+            "verifier_backend": "gemini-decision-1"
+          }
+        ],
+        "final_answer_preview": "Created executable `/workspace/reconcile.py` to parse all `.jsonl` and `.jsonl.gz` logs in `/workspace/logs/`, count unparseable/malformed lines as `corrupt_lines`, deduplicate transactions by `tx_id` keeping only the record with the latest timezone-aware ISO-8601 `ts`, sum `amount_cents` per `(acct, currency)` for final `settled`/`refund` statuses, exclude `voided`/`reversed`/`pending` transactions into sorted `excluded_tx_ids`, and write `/workspace/out/reconciled.json` along with its exact SHA-256 hex digest in `/workspace/out/reconciled.sha256`. Ran the script and verified permissions, sch"
+      },
+      {
+        "task_id": "tb_sqlite_concurrent_claim",
+        "pillar": "terminal",
+        "agent_name": "qt-fusion(qt-fusion-trifamily-opus55-neon-luna-pie)",
+        "passed": true,
+        "verify_detail": "PASS T2",
+        "turns_used": 8,
+        "branches_explored": 1,
+        "pie_audits": 1,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 104.275,
+        "cost_usd": 0.103181,
+        "input_tokens": 44823,
+        "output_tokens": 4953,
+        "pie_verdicts": [
+          {
+            "branch": "branch_1",
+            "turn": 8,
+            "approved": true,
+            "action": "accept",
+            "calibrated_prob": 0.975,
+            "rubric_score": 0.985,
+            "confidence": 0.975,
+            "blocking_defects": [],
+            "non_blocking_notes": [],
+            "verifier_backend": "gemini-decision-1"
+          }
+        ],
+        "final_answer_preview": "Fixed the SQLite concurrency and locking bugs in `/workspace/svc/job_runner.py`:\n1. Added a `get_connection()` helper creating per-thread SQLite connections with `timeout=30.0`, `isolation_level=None`, `PRAGMA busy_timeout=30000`, and `PRAGMA synchronous=NORMAL`, and enabled `PRAGMA journal_mode=WAL` (verified as `wal`) in `init_db()`.\n2. Made job claiming strictly atomic via `claim_job()` using `BEGIN IMMEDIATE` and a single `UPDATE jobs SET status='running', worker=?, attempts=attempts+1 WHERE id=(SELECT id FROM jobs WHERE status='queued' ORDER BY id LIMIT 1) AND status='queued' RETURNING id"
+      },
+      {
+        "task_id": "swe_posix_cron_semantics",
+        "pillar": "swe_pr",
+        "agent_name": "qt-fusion(qt-fusion-trifamily-opus55-neon-luna-pie)",
+        "passed": false,
+        "verify_detail": "Maintainer diff hygiene fail \u2014 stray untracked files left behind: ['?? scheduler/__pycache__/']",
+        "turns_used": 20,
+        "branches_explored": 1,
+        "pie_audits": 3,
+        "pie_interventions": 2,
+        "rollbacks": 0,
+        "wall_time_s": 319.052,
+        "cost_usd": 0.702822,
+        "input_tokens": 322889,
+        "output_tokens": 23221,
+        "pie_verdicts": [
+          {
+            "branch": "branch_1",
+            "turn": 13,
+            "approved": false,
+            "action": "revise",
+            "calibrated_prob": 0.5,
+            "rubric_score": 0.5,
+            "confidence": 0.5,
+            "blocking_defects": [],
+            "non_blocking_notes": [],
+            "verifier_backend": "openai:gpt-6-luna"
+          },
+          {
+            "branch": "branch_1",
+            "turn": 17,
+            "approved": false,
+            "action": "revise",
+            "calibrated_prob": 0.5,
+            "rubric_score": 0.5,
+            "confidence": 0.5,
+            "blocking_defects": [],
+            "non_blocking_notes": [],
+            "verifier_backend": "openai:gpt-6-luna"
+          },
+          {
+            "branch": "branch_1",
+            "turn": 20,
+            "approved": true,
+            "action": "accept",
+            "calibrated_prob": 0.9803,
+            "rubric_score": 1.0,
+            "confidence": 0.9803,
+            "blocking_defects": [],
+            "non_blocking_notes": [],
+            "verifier_backend": "openai:gpt-6-luna"
+          }
+        ],
+        "final_answer_preview": "Fixed all POSIX 5-field UTC cron parsing and scheduling bugs in `scheduler/cron.py` and added comprehensive unit tests in `tests/test_cron.py`:\n\n1. **Weekday mapping (`0`/`7` = Sunday, `1` = Monday .. `6` = Saturday)**: `CronExpr.parse` parses day-of-week over `0..7` and folds `7` into `0`; `next_run` maps Python's `datetime.weekday()` via `(cur.weekday() + 1) % 7`.\n2. **Single-start step expressions (e.g. `5/15`)**: `_parse_field` expands `start/step` to `range(start, high + 1, step)`.\n3. **POSIX DOM/DOW OR semantics**: `next_run` applies `dom_match or dow_match` when both day-of-month and da"
+      },
+      {
+        "task_id": "swe_singleflight_ttl_lru",
+        "pillar": "swe_pr",
+        "agent_name": "qt-fusion(qt-fusion-trifamily-opus55-neon-luna-pie)",
+        "passed": false,
+        "verify_detail": "Diff hygiene fail \u2014 stray untracked files: ['?? fastcache/__pycache__/']",
+        "turns_used": 12,
+        "branches_explored": 1,
+        "pie_audits": 1,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 126.35,
+        "cost_usd": 0.198073,
+        "input_tokens": 88929,
+        "output_tokens": 6518,
+        "pie_verdicts": [
+          {
+            "branch": "branch_1",
+            "turn": 12,
+            "approved": true,
+            "action": "accept",
+            "calibrated_prob": 0.9803,
+            "rubric_score": 1.0,
+            "confidence": 0.9803,
+            "blocking_defects": [],
+            "non_blocking_notes": [
+              "The singleflight tests use a short sleep before releasing the loader, so they may not reliably ensure all worker threads joined the in-flight request before it completes."
+            ],
+            "verifier_backend": "openai:gpt-6-luna"
+          }
+        ],
+        "final_answer_preview": "Fixed all correctness and concurrency bugs in `fastcache/store.py` (`TTLLRUCache`) and added comprehensive unit tests in `tests/test_store.py`:\n- Added module-level `_MISSING` sentinel and internal `_get_locked`, `_set_locked`, and `_purge_expired_locked` helpers so cached `None` values are preserved without triggering reloads.\n- Updated cache hits in `get()` and `get_or_load()` to call `self._data.move_to_end(key)` for true LRU eviction.\n- Evicted expired entries on `get()`, purged expired entries in `set()` prior to capacity eviction (and avoided storing already-expired `ttl <= 0` entries), "
+      },
+      {
+        "task_id": "qna_gbench_tb_protocol",
+        "pillar": "repo_qna",
+        "agent_name": "qt-fusion(qt-fusion-trifamily-opus55-neon-luna-pie)",
+        "passed": true,
+        "verify_detail": "PASS Q1",
+        "turns_used": 16,
+        "branches_explored": 1,
+        "pie_audits": 1,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 154.672,
+        "cost_usd": 0.461142,
+        "input_tokens": 291629,
+        "output_tokens": 7597,
+        "pie_verdicts": [
+          {
+            "branch": "branch_1",
+            "turn": 16,
+            "approved": true,
+            "action": "accept",
+            "calibrated_prob": 0.78,
+            "rubric_score": 0.975,
+            "confidence": 0.7537,
+            "blocking_defects": [],
+            "non_blocking_notes": [],
+            "verifier_backend": "gemini-decision-1+openai:gpt-6-luna"
+          }
+        ],
+        "final_answer_preview": "1. **Locked Harbor release version for `terminal_bench`:**\n   - **`0.20.0`**, defined as `HARBOR_VERSION = \"0.20.0\"` in `gbench/third_party/eval_suites/terminal_bench.py:223`.\n   - Enforced at image build time by `gbench/docker/terminal_bench.constraints.txt:33` (`harbor==0.20.0`), `gbench/docker/terminal_bench.Dockerfile:54-58` (`ARG HARBOR_VERSION=0.20.0`, installed with `constraints.txt` and checked by `gbench/docker/terminal_bench_verify_env.py:89-90`), and `LABEL org.gbench.harbor=\"${HARBOR_VERSION}\"` (`gbench/docker/terminal_bench.Dockerfile:78`).\n   - Enforced at runtime by `check_termi"
+      },
+      {
+        "task_id": "qna_gbench_gemini_relay",
+        "pillar": "repo_qna",
+        "agent_name": "qt-fusion(qt-fusion-trifamily-opus55-neon-luna-pie)",
+        "passed": true,
+        "verify_detail": "PASS Q2",
+        "turns_used": 5,
+        "branches_explored": 1,
+        "pie_audits": 1,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 62.577,
+        "cost_usd": 0.120759,
+        "input_tokens": 65794,
+        "output_tokens": 3238,
+        "pie_verdicts": [
+          {
+            "branch": "branch_1",
+            "turn": 5,
+            "approved": true,
+            "action": "accept",
+            "calibrated_prob": 0.8906,
+            "rubric_score": 0.9228,
+            "confidence": 0.7504,
+            "blocking_defects": [],
+            "non_blocking_notes": [],
+            "verifier_backend": "gemini-decision-1"
+          }
+        ],
+        "final_answer_preview": "1. **Per-run placeholder token: rationale, hex digit length, and HTTP status codes**\n   - **Why it is issued:** Suites whose containers execute model-controlled code (tool calls, model-written code, or processes sharing the container/user/environment) must not receive a real Gemini API key (`gbench/runners/eval_suites/gemini_relay.py:16-24`). Instead, `GeminiRelay.client_env()` gives the container a per-run placeholder token (`GEMINI_API_KEY` and `GEMINI_API_KEYS`) along with the relay URLs (`gbench/runners/eval_suites/gemini_relay.py:317-321`). Clients present this placeholder via `Authorizat"
+      }
+    ]
+  }
+}

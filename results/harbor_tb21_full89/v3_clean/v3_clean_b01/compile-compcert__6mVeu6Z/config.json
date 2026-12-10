@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/compile-compcert",
+        "ref": "sha256:22bde2a73d62fa46f5ab96f710561a72e8d1aa4266f008605a17f174622ad785",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "compile-compcert__6mVeu6Z",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b01",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5084cc3f-5db5-4067-b1e0-fae5bc1a668e"
+}

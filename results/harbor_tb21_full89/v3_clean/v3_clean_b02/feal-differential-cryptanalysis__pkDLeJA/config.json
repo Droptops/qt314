@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/feal-differential-cryptanalysis",
+        "ref": "sha256:8ea56995fcc43fb94f0e4e15adb12dd28836bf3e9c766b2cc7ae78a7ce90341f",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "feal-differential-cryptanalysis__pkDLeJA",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b02",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "52bcff6c-3c37-4e9c-977f-dc5db9c16dae"
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/qemu-startup",
+        "ref": "sha256:8e58263747da7dc688ad470688fb72825c4ba2c1c40443fa0f52963645bbd999",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "qemu-startup__JvY7N7c",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b04",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "16ca1829-3c1d-488c-a994-a5abd786a7f9"
+}

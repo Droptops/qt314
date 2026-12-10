@@ -1,0 +1,62 @@
+{
+    "id": "45841da5-856a-4816-84cb-826233aae235",
+    "started_at": "2026-12-10T13:20:49.424659",
+    "updated_at": "2026-12-10T13:52:09.173066",
+    "finished_at": "2026-12-10T13:52:09.173066",
+    "n_total_trials": 18,
+    "stats": {
+        "n_completed_trials": 18,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "qt-fusion__terminal-bench/terminal-bench-2-1": {
+                "n_trials": 18,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.7777777777777778
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "kv-store-grpc__PjZWPnb",
+                            "log-summary-date-ranges__HEjNYnG",
+                            "model-extraction-relu-logits__pbgodY6",
+                            "mteb-leaderboard__tHMJ8mW",
+                            "llm-inference-batching-scheduler__mjxvjV9",
+                            "merge-diff-arc-agi-task__wmeqGXR",
+                            "mcmc-sampling-stan__XyoLjom",
+                            "mteb-retrieve__FhAAb62",
+                            "nginx-request-logging__rxPAxXD",
+                            "hf-model-inference__kRpqu2e",
+                            "large-scale-text-editing__d7Gbnr5",
+                            "multi-source-data-merger__GNmN493",
+                            "modernize-scientific-stack__gzZ9suj",
+                            "mailman__oiem6yU"
+                        ],
+                        "0.0": [
+                            "make-doom-for-mips__HcHRQzq",
+                            "make-mips-interpreter__TNS6GR6",
+                            "install-windows-3.11__aB3PvNe",
+                            "largest-eigenval__d3QwbgX"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "AgentTimeoutError": [
+                        "largest-eigenval__d3QwbgX"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 3477715,
+        "n_cache_tokens": null,
+        "n_output_tokens": 211350,
+        "cost_usd": 6.553406999999999
+    }
+}

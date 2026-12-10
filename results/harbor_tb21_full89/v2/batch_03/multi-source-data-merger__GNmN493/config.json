@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/multi-source-data-merger",
+        "ref": "sha256:70367c38732e1beda7b229968a48d60242277c2fa4db91339c3f064c4c230d49",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "multi-source-data-merger__GNmN493",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "45841da5-856a-4816-84cb-826233aae235"
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/git-multibranch",
+        "ref": "sha256:7759a92a373c967dd31535975bad8659410644025673fe62385444fd2605c5fa",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "git-multibranch__WbLKBM5",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "8b29ff48-e46e-40d7-bbe8-84fda60976c6"
+}

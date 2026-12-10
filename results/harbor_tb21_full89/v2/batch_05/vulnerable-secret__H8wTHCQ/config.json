@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/vulnerable-secret",
+        "ref": "sha256:d76dfa9e256487c5542905b892156f694137aeef784e1abf3f41e15a8c946eac",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "vulnerable-secret__H8wTHCQ",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "dc676897-0fdf-4f74-8a0d-9297a61f208f"
+}

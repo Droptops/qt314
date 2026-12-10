@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/cobol-modernization",
+        "ref": "sha256:e03aa03965eee48c9f772d566ff9bcd741fceeac9693123f82a13fdd46be0d88",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "cobol-modernization__SeJ3XZV",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b01",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5084cc3f-5db5-4067-b1e0-fae5bc1a668e"
+}

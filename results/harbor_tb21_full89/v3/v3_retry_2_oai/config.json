@@ -1,0 +1,20 @@
+{
+    "job_name": "v3_retry_2_oai",
+    "jobs_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3",
+    "n_concurrent_trials": 2,
+    "agents": [
+        {
+            "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+        }
+    ],
+    "datasets": [
+        {
+            "name": "terminal-bench/terminal-bench-2-1",
+            "ref": "sha256:7d7bdc1cbedad549fc1140404bd4dc45e5fd0ea7c4186773687d177ad3a0699a",
+            "task_names": [
+                "terminal-bench/break-filter-js-from-html",
+                "terminal-bench/vulnerable-secret"
+            ]
+        }
+    ]
+}

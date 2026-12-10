@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/count-dataset-tokens",
+        "ref": "sha256:cd0574ec8281f53854256acc93702ed1441407c0428849e1dd4f27e863c6b08a",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "count-dataset-tokens__x8hkCLW",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b01",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5084cc3f-5db5-4067-b1e0-fae5bc1a668e"
+}

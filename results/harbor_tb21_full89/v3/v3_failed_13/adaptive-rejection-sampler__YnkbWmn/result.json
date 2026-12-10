@@ -1,0 +1,112 @@
+{
+    "id": "014e75d9-c37e-4738-8ee4-5b170bbe3e9e",
+    "task_name": "terminal-bench/adaptive-rejection-sampler",
+    "trial_name": "adaptive-rejection-sampler__YnkbWmn",
+    "trial_uri": "file:///home/droptops/qt314/results/harbor_tb21_full89_v3/v3_failed_13/adaptive-rejection-sampler__YnkbWmn",
+    "task_id": {
+        "org": "terminal-bench",
+        "name": "adaptive-rejection-sampler",
+        "ref": "sha256:bcaa2399985cd57666018025846289ab25e193ae0dd8fb7f0ffab2410c24d4de"
+    },
+    "source": "terminal-bench/terminal-bench-2-1",
+    "task_checksum": "a4726253ad23c3fc46b5cb9c3d21025874e367b18643a3920f636a1fa89e1207",
+    "config": {
+        "task": {
+            "path": null,
+            "git_url": null,
+            "git_commit_id": null,
+            "name": "terminal-bench/adaptive-rejection-sampler",
+            "ref": "sha256:bcaa2399985cd57666018025846289ab25e193ae0dd8fb7f0ffab2410c24d4de",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench/terminal-bench-2-1"
+        },
+        "trial_name": "adaptive-rejection-sampler__YnkbWmn",
+        "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3/v3_failed_13",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "qt_fusion.harbor_agent:QTFusionHarborAgent",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "3f12c9e6-ffc3-463d-b832-23951bc26cc9"
+    },
+    "agent_info": {
+        "name": "qt-fusion",
+        "version": "3.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": 103275,
+        "n_cache_tokens": null,
+        "n_output_tokens": 80349,
+        "cost_usd": 2.042796,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-10T15:48:10.625148Z",
+    "finished_at": "2026-12-10T16:01:50.819958Z",
+    "environment_setup": {
+        "started_at": "2026-12-10T15:48:10.658750Z",
+        "finished_at": "2026-12-10T15:48:11.718911Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-10T15:48:11.718945Z",
+        "finished_at": "2026-12-10T15:48:11.718978Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-10T15:48:11.719020Z",
+        "finished_at": "2026-12-10T16:01:30.774568Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-10T16:01:31.090990Z",
+        "finished_at": "2026-12-10T16:01:39.452344Z"
+    },
+    "step_results": null
+}

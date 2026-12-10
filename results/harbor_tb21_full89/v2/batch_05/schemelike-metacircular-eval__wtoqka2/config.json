@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/schemelike-metacircular-eval",
+        "ref": "sha256:58130c2166c3115276dc8592f358e326ff2d81ea852e3d88636c82fd1dff57e6",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "schemelike-metacircular-eval__wtoqka2",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "dc676897-0fdf-4f74-8a0d-9297a61f208f"
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/mteb-retrieve",
+        "ref": "sha256:fa7c777df6ed8987a2bb144b4b73a1200935bbea69da03a2aaa1dc8aa9bd9dc9",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "mteb-retrieve__FhAAb62",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "45841da5-856a-4816-84cb-826233aae235"
+}

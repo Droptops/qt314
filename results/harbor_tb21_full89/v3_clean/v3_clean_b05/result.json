@@ -1,0 +1,60 @@
+{
+    "id": "2e402c9b-26e0-453a-8b18-5b78e1e8cfac",
+    "started_at": "2026-12-10T20:09:42.983318",
+    "updated_at": "2026-12-10T20:35:25.821399",
+    "finished_at": "2026-12-10T20:35:25.821399",
+    "n_total_trials": 17,
+    "stats": {
+        "n_completed_trials": 17,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "qt-fusion__terminal-bench/terminal-bench-2-1": {
+                "n_trials": 16,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.7647058823529411
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "write-compressor__g3SRH5N",
+                            "torch-tensor-parallelism__qGHxyg8",
+                            "schemelike-metacircular-eval__cQbB6Cm",
+                            "torch-pipeline-parallelism__AR7vJH9",
+                            "regex-log__SYYtn4m",
+                            "sam-cell-seg__vTYHPFd",
+                            "train-fasttext__B8ziKn8",
+                            "sanitize-git-repo__ZDeYeQE",
+                            "reshard-c4-data__3CDWiMH",
+                            "sqlite-db-truncate__nJPYxj9",
+                            "sqlite-with-gcov__7afQwn7",
+                            "sparql-university__g95YU7M",
+                            "tune-mjcf__Rpej3YX"
+                        ],
+                        "0.0": [
+                            "video-processing__JVdyRnd",
+                            "rstan-to-pystan__uHFietg",
+                            "winning-avg-corewars__FuY2QG8"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "BadRequestError": [
+                        "vulnerable-secret__rZx7CCH"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 4011542,
+        "n_cache_tokens": null,
+        "n_output_tokens": 123043,
+        "cost_usd": 6.086447999999999
+    }
+}

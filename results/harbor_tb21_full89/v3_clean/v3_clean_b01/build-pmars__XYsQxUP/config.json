@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/build-pmars",
+        "ref": "sha256:63f0449b276f081986740c941ea9372068b310a02b062c1e5e3400f575241893",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "build-pmars__XYsQxUP",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b01",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5084cc3f-5db5-4067-b1e0-fae5bc1a668e"
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/portfolio-optimization",
+        "ref": "sha256:d112f8945600f18ec47bbbe76935dc05953173cc3d0a375a7aa2712b091584e4",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "portfolio-optimization__RySquCW",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b04",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "16ca1829-3c1d-488c-a994-a5abd786a7f9"
+}

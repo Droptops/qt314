@@ -1,0 +1,451 @@
+{
+  "total": 89,
+  "non_arm64": [],
+  "tasks": [
+    {
+      "name": "adaptive-rejection-sampler",
+      "docker_image": "alexgshaw/adaptive-rejection-sampler:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "bn-fit-modify",
+      "docker_image": "alexgshaw/bn-fit-modify:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "break-filter-js-from-html",
+      "docker_image": "alexgshaw/break-filter-js-from-html:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "build-cython-ext",
+      "docker_image": "alexgshaw/build-cython-ext:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "build-pmars",
+      "docker_image": "alexgshaw/build-pmars:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "build-pov-ray",
+      "docker_image": "alexgshaw/build-pov-ray:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "caffe-cifar-10",
+      "docker_image": "alexgshaw/caffe-cifar-10:20260403",
+      "arch": "arm64"
+    },
+    {
+      "name": "cancel-async-tasks",
+      "docker_image": "alexgshaw/cancel-async-tasks:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "chess-best-move",
+      "docker_image": "alexgshaw/chess-best-move:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "circuit-fibsqrt",
+      "docker_image": "alexgshaw/circuit-fibsqrt:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "cobol-modernization",
+      "docker_image": "alexgshaw/cobol-modernization:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "code-from-image",
+      "docker_image": "alexgshaw/code-from-image:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "compile-compcert",
+      "docker_image": "alexgshaw/compile-compcert:20260403",
+      "arch": "arm64"
+    },
+    {
+      "name": "configure-git-webserver",
+      "docker_image": "alexgshaw/configure-git-webserver:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "constraints-scheduling",
+      "docker_image": "alexgshaw/constraints-scheduling:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "count-dataset-tokens",
+      "docker_image": "alexgshaw/count-dataset-tokens:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "crack-7z-hash",
+      "docker_image": "alexgshaw/crack-7z-hash:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "custom-memory-heap-crash",
+      "docker_image": "alexgshaw/custom-memory-heap-crash:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "db-wal-recovery",
+      "docker_image": "alexgshaw/db-wal-recovery:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "distribution-search",
+      "docker_image": "alexgshaw/distribution-search:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "dna-assembly",
+      "docker_image": "alexgshaw/dna-assembly:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "dna-insert",
+      "docker_image": "alexgshaw/dna-insert:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "extract-elf",
+      "docker_image": "alexgshaw/extract-elf:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "extract-moves-from-video",
+      "docker_image": "alexgshaw/extract-moves-from-video:20260403",
+      "arch": "arm64"
+    },
+    {
+      "name": "feal-differential-cryptanalysis",
+      "docker_image": "alexgshaw/feal-differential-cryptanalysis:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "feal-linear-cryptanalysis",
+      "docker_image": "alexgshaw/feal-linear-cryptanalysis:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "filter-js-from-html",
+      "docker_image": "alexgshaw/filter-js-from-html:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "financial-document-processor",
+      "docker_image": "alexgshaw/financial-document-processor:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "fix-code-vulnerability",
+      "docker_image": "alexgshaw/fix-code-vulnerability:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "fix-git",
+      "docker_image": "alexgshaw/fix-git:20260403",
+      "arch": "arm64"
+    },
+    {
+      "name": "fix-ocaml-gc",
+      "docker_image": "alexgshaw/fix-ocaml-gc:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "gcode-to-text",
+      "docker_image": "alexgshaw/gcode-to-text:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "git-leak-recovery",
+      "docker_image": "alexgshaw/git-leak-recovery:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "git-multibranch",
+      "docker_image": "alexgshaw/git-multibranch:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "gpt2-codegolf",
+      "docker_image": "alexgshaw/gpt2-codegolf:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "headless-terminal",
+      "docker_image": "alexgshaw/headless-terminal:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "hf-model-inference",
+      "docker_image": "alexgshaw/hf-model-inference:20260430",
+      "arch": "arm64"
+    },
+    {
+      "name": "install-windows-3.11",
+      "docker_image": "alexgshaw/install-windows-3.11:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "kv-store-grpc",
+      "docker_image": "alexgshaw/kv-store-grpc:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "large-scale-text-editing",
+      "docker_image": "alexgshaw/large-scale-text-editing:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "largest-eigenval",
+      "docker_image": "alexgshaw/largest-eigenval:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "llm-inference-batching-scheduler",
+      "docker_image": "alexgshaw/llm-inference-batching-scheduler:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "log-summary-date-ranges",
+      "docker_image": "alexgshaw/log-summary-date-ranges:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "mailman",
+      "docker_image": "alexgshaw/mailman:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "make-doom-for-mips",
+      "docker_image": "alexgshaw/make-doom-for-mips:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "make-mips-interpreter",
+      "docker_image": "alexgshaw/make-mips-interpreter:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "mcmc-sampling-stan",
+      "docker_image": "alexgshaw/mcmc-sampling-stan:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "merge-diff-arc-agi-task",
+      "docker_image": "alexgshaw/merge-diff-arc-agi-task:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "model-extraction-relu-logits",
+      "docker_image": "alexgshaw/model-extraction-relu-logits:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "modernize-scientific-stack",
+      "docker_image": "alexgshaw/modernize-scientific-stack:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "mteb-leaderboard",
+      "docker_image": "alexgshaw/mteb-leaderboard:20260430",
+      "arch": "arm64"
+    },
+    {
+      "name": "mteb-retrieve",
+      "docker_image": "alexgshaw/mteb-retrieve:20260430",
+      "arch": "arm64"
+    },
+    {
+      "name": "multi-source-data-merger",
+      "docker_image": "alexgshaw/multi-source-data-merger:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "nginx-request-logging",
+      "docker_image": "alexgshaw/nginx-request-logging:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "openssl-selfsigned-cert",
+      "docker_image": "alexgshaw/openssl-selfsigned-cert:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "overfull-hbox",
+      "docker_image": "alexgshaw/overfull-hbox:20260403",
+      "arch": "arm64"
+    },
+    {
+      "name": "password-recovery",
+      "docker_image": "alexgshaw/password-recovery:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "path-tracing-reverse",
+      "docker_image": "alexgshaw/path-tracing-reverse:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "path-tracing",
+      "docker_image": "alexgshaw/path-tracing:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "polyglot-c-py",
+      "docker_image": "alexgshaw/polyglot-c-py:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "polyglot-rust-c",
+      "docker_image": "alexgshaw/polyglot-rust-c:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "portfolio-optimization",
+      "docker_image": "alexgshaw/portfolio-optimization:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "protein-assembly",
+      "docker_image": "alexgshaw/protein-assembly:20260403",
+      "arch": "arm64"
+    },
+    {
+      "name": "prove-plus-comm",
+      "docker_image": "alexgshaw/prove-plus-comm:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "pypi-server",
+      "docker_image": "alexgshaw/pypi-server:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "pytorch-model-cli",
+      "docker_image": "alexgshaw/pytorch-model-cli:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "pytorch-model-recovery",
+      "docker_image": "alexgshaw/pytorch-model-recovery:20260430",
+      "arch": "arm64"
+    },
+    {
+      "name": "qemu-alpine-ssh",
+      "docker_image": "alexgshaw/qemu-alpine-ssh:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "qemu-startup",
+      "docker_image": "alexgshaw/qemu-startup:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "query-optimize",
+      "docker_image": "alexgshaw/query-optimize:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "raman-fitting",
+      "docker_image": "alexgshaw/raman-fitting:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "regex-chess",
+      "docker_image": "alexgshaw/regex-chess:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "regex-log",
+      "docker_image": "alexgshaw/regex-log:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "reshard-c4-data",
+      "docker_image": "alexgshaw/reshard-c4-data:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "rstan-to-pystan",
+      "docker_image": "alexgshaw/rstan-to-pystan:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "sam-cell-seg",
+      "docker_image": "alexgshaw/sam-cell-seg:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "sanitize-git-repo",
+      "docker_image": "alexgshaw/sanitize-git-repo:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "schemelike-metacircular-eval",
+      "docker_image": "alexgshaw/schemelike-metacircular-eval:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "sparql-university",
+      "docker_image": "alexgshaw/sparql-university:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "sqlite-db-truncate",
+      "docker_image": "alexgshaw/sqlite-db-truncate:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "sqlite-with-gcov",
+      "docker_image": "alexgshaw/sqlite-with-gcov:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "torch-pipeline-parallelism",
+      "docker_image": "alexgshaw/torch-pipeline-parallelism:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "torch-tensor-parallelism",
+      "docker_image": "alexgshaw/torch-tensor-parallelism:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "train-fasttext",
+      "docker_image": "alexgshaw/train-fasttext:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "tune-mjcf",
+      "docker_image": "alexgshaw/tune-mjcf:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "video-processing",
+      "docker_image": "alexgshaw/video-processing:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "vulnerable-secret",
+      "docker_image": "alexgshaw/vulnerable-secret:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "winning-avg-corewars",
+      "docker_image": "alexgshaw/winning-avg-corewars:20251031",
+      "arch": "arm64"
+    },
+    {
+      "name": "write-compressor",
+      "docker_image": "alexgshaw/write-compressor:20251031",
+      "arch": "arm64"
+    }
+  ]
+}

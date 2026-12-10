@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/password-recovery",
+        "ref": "sha256:9b5c6bdce0cf03f075b21f6a7af5030b825ce07d7b16b37610f3964217ab84a4",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "password-recovery__r7Jg6hq",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b04",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "16ca1829-3c1d-488c-a994-a5abd786a7f9"
+}

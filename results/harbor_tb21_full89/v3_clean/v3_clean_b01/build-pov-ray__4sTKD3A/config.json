@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/build-pov-ray",
+        "ref": "sha256:4f08dab602fe2e9e2f42051cc6aef684a88cf2822e8b499b3ca19e670759fddb",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "build-pov-ray__4sTKD3A",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b01",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5084cc3f-5db5-4067-b1e0-fae5bc1a668e"
+}

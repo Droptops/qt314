@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/git-leak-recovery",
+        "ref": "sha256:22a9ec10dbd4cd8b99477b70e1944103775ca41de9b9e0025ec4898cd17bd334",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "git-leak-recovery__XjcevSn",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b02",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "52bcff6c-3c37-4e9c-977f-dc5db9c16dae"
+}

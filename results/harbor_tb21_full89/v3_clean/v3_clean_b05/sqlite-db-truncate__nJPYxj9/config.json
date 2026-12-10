@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/sqlite-db-truncate",
+        "ref": "sha256:956f038b479cc3b9b493553b57a60a8ff4154526386c3914c0b99e93e1ab6e87",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "sqlite-db-truncate__nJPYxj9",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b05",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "2e402c9b-26e0-453a-8b18-5b78e1e8cfac"
+}

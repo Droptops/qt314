@@ -20,6 +20,7 @@ pipeline_tag: feature-extraction
 **`Qwen4-Theta-1.5B-v2.1`** is a `1.52B`-parameter (`462.5M` active per token, `30.3%` active) sparse Mixture-of-Experts weight-space variational autoencoder trained to compress, reconstruct, refine, and embed neural network checkpoints across heterogeneous architectures (`ResNet-18`, `ViT`, `GPT-2`) and low-rank adapters (`LoRA`).
 
 - **Codebase & Technical Paper:** [github.com/Droptops/qt314](https://github.com/Droptops/qt314)
+- **Sibling Cross-Family Coding Agent Card (QT-Fusion v3):** [AGENT_CARD.md](https://github.com/Droptops/qt314/blob/main/AGENT_CARD.md) (`78/89 = 87.64%` clean single-pass `pass@1` on Official Terminal-Bench 2.1)
 - **Format:** `bfloat16` `safetensors` (`3.05 GB`, verified `0.0000` `R²` delta vs FP32 master weights on the 16-model held-out 4-zoo eval)
 - **License:** Apache-2.0
 
@@ -75,11 +76,22 @@ pipeline_tag: feature-extraction
 - Global pairwise similarity correlation vs official `theta-1B`: **`ρ = +0.6181`** (higher than `theta-200M` vs `theta-1B` at `+0.5260`).
 - Cross-family `ResNet18 → ViT-S` detection AUC: **`1.0000`** (up from `0.9613` in v1).
 
+### 4. Downstream Weight-Space Utility Suite (`benchmarks/utility_bench_qwen4_theta.py`, GB10)
+
+| Utility Benchmark (`64` checkpoints, `results/qwen4_theta_v21_utility_bench.json`) | `Qwen4-Theta 1.5B v2.1` | `theta-200M` | `theta-1B` | Analytical 18D Stats |
+|---|---:|---:|---:|---:|
+| Backbone Task Fingerprinting (`40` models, LOTO AUC / 1-NN) | **`0.9714` / `90.0%`** | `0.9766` / `95.0%` | — | `0.9271` / `87.5%` |
+| Trajectory Lineage Retrieval (`60` queries, Overall R@1 / MRR) | **`26.67%` / `0.3501`** | `25.00%` / `0.3191` | `16.67%` / `0.2405` | `8.33%` / `0.1653` |
+| Trajectory Lineage Retrieval (`vit-cifar10` R@1 / MRR) | **`66.67%` / `0.7207`** | `62.50%` / `0.6729` | `41.67%` / `0.4622` | `20.83%` / `0.2971` |
+| Zero-Data Epoch Regression (`resnet18-cifar10` Spearman `ρ` / `R²`) | **`0.9671` / `0.9560`** | `0.9928` / `0.9831` | `0.9959` / `0.9953` | `0.9902` / `0.9558` |
+| Paired Tampering Detection (Gauss `0.005`/`0.02`, Rank-1 Trojan, `1.05×` Scale) | **`100.0%`** | `100.0%` | — | — |
+| Long-Context Scaling (`8192` tokens, GB10 throughput / peak VRAM) | `5,794 tok/s` / `6.36 GB` | `38,640 tok/s` / `1.12 GB` | `12,527 tok/s` / `3.96 GB` | — |
+
 ---
 
 ## Honest Limitations & Usage Notes
 
-1. **Pretraining Scale:** Trained for `6,000` steps across 4 public eval zoos (~`$63` total cloud budget), not a 50k-model web-scale pretraining corpus — reconstruction `R²` (`0.465` ref20 on vision, `0.084` on GPT-2) is an intermediate research checkpoint, not yet parity with Weight Space Labs' fully pretrained `theta-200M`/`theta-1B`.
+1. **Pretraining Scale & Functional Reconstruction:** Trained for `6,000` steps across 4 public eval zoos (~`$63` total cloud budget), not a 50k-model web-scale pretraining corpus — reconstruction `R²` (`0.465` ref20 on vision, `0.084` on GPT-2) is an intermediate research checkpoint. Full end-to-end CIFAR-10 ResNet-18 checkpoint reconstruction (`R² = 0.42` ref20) and latent midpoint merging currently remain at chance accuracy (`10.26%`, similar to `theta-200M` raw `12.94%` / midpoint `9.76%`), confirming this checkpoint is best suited for **weight-space embedding, fingerprinting, lineage retrieval, and paired tampering detection** rather than zero-shot functional checkpoint synthesis.
 2. **LoRA Library Indexing:** Procedural LoRA co-training improved `Qwen4-Theta`'s second-order `encode_delta` modes substantially (`delta_gram: -0.275 → +0.350`, `delta_energy: -0.525 → +0.318` `vs_ΔW`), but exact analytical `O(r^2 d)` Grassmann similarity (`ρ = +0.9179` vs behavioral cones) remains far stronger for production LoRA library indexing.
 3. **Within-ViT Residual Ranking:** Random weight sign-flip augmentation (`--weight-aug`) improved reconstruction `R²` and `ResNet18→ViT` family AUC (`1.0000`), but compressed intra-ViT residual rank ordering (`swap_spearman_rho = -0.0626` vs `v1 2k`'s `+0.7991`). If your downstream application requires strict within-ViT residual ranking, use `v1` or fine-tune without sign-flip augmentation.
 

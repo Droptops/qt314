@@ -1,0 +1,112 @@
+{
+    "id": "ac59ff57-74d8-48e3-ad5d-fa25c4e03fe8",
+    "task_name": "terminal-bench/regex-chess",
+    "trial_name": "regex-chess__vcqBE9Q",
+    "trial_uri": "file:///home/droptops/qt314/results/harbor_tb21_full89_v3/v3_failed_13/regex-chess__vcqBE9Q",
+    "task_id": {
+        "org": "terminal-bench",
+        "name": "regex-chess",
+        "ref": "sha256:e763e0ac1c9759081af0a4a82ba51b8cf9ae5485a93de3bbe42d7d344597bd78"
+    },
+    "source": "terminal-bench/terminal-bench-2-1",
+    "task_checksum": "64993ab339d437cea9397a033e825663a77d5527a42ef3c2fb2ad25133dcbd4e",
+    "config": {
+        "task": {
+            "path": null,
+            "git_url": null,
+            "git_commit_id": null,
+            "name": "terminal-bench/regex-chess",
+            "ref": "sha256:e763e0ac1c9759081af0a4a82ba51b8cf9ae5485a93de3bbe42d7d344597bd78",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench/terminal-bench-2-1"
+        },
+        "trial_name": "regex-chess__vcqBE9Q",
+        "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3/v3_failed_13",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "qt_fusion.harbor_agent:QTFusionHarborAgent",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "3f12c9e6-ffc3-463d-b832-23951bc26cc9"
+    },
+    "agent_info": {
+        "name": "qt-fusion",
+        "version": "3.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": 233718,
+        "n_cache_tokens": null,
+        "n_output_tokens": 12252,
+        "cost_usd": 0.382393,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-10T15:48:10.569541Z",
+    "finished_at": "2026-12-10T15:54:03.940213Z",
+    "environment_setup": {
+        "started_at": "2026-12-10T15:48:10.596740Z",
+        "finished_at": "2026-12-10T15:48:11.675062Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-10T15:48:11.675108Z",
+        "finished_at": "2026-12-10T15:48:11.675147Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-10T15:48:11.675196Z",
+        "finished_at": "2026-12-10T15:53:35.826177Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-10T15:53:36.121642Z",
+        "finished_at": "2026-12-10T15:53:52.878415Z"
+    },
+    "step_results": null
+}

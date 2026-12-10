@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/financial-document-processor",
+        "ref": "sha256:63dc43a15d9ec401613016e9114d1a93ec860eea63b2db02abfe8060deea30fb",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "financial-document-processor__MyhCZuR",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_02_retry",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "8b29ff48-e46e-40d7-bbe8-84fda60976c6"
+}

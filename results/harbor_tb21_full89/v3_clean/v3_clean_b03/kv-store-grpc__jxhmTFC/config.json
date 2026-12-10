@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/kv-store-grpc",
+        "ref": "sha256:973c5d4c111fb61a344457936f1c36400acd2d9e44389e7b319586fe23a7a307",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "kv-store-grpc__jxhmTFC",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "47be253a-8011-4f15-ad02-98d54e193d2f"
+}

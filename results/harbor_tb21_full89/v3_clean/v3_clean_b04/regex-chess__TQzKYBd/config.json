@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/regex-chess",
+        "ref": "sha256:e763e0ac1c9759081af0a4a82ba51b8cf9ae5485a93de3bbe42d7d344597bd78",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "regex-chess__TQzKYBd",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b04",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "16ca1829-3c1d-488c-a994-a5abd786a7f9"
+}

@@ -1,0 +1,58 @@
+{
+    "id": "52bcff6c-3c37-4e9c-977f-dc5db9c16dae",
+    "started_at": "2026-12-10T19:07:00.387608",
+    "updated_at": "2026-12-10T19:26:46.979025",
+    "finished_at": "2026-12-10T19:26:46.979025",
+    "n_total_trials": 18,
+    "stats": {
+        "n_completed_trials": 18,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "qt-fusion__terminal-bench/terminal-bench-2-1": {
+                "n_trials": 18,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.9444444444444444
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "dna-assembly__RViCha2",
+                            "gpt2-codegolf__F6oUZsw",
+                            "extract-elf__ZpWe4T9",
+                            "fix-ocaml-gc__csm9BTT",
+                            "gcode-to-text__35EUh7r",
+                            "dna-insert__8AJGyzG",
+                            "feal-differential-cryptanalysis__pkDLeJA",
+                            "financial-document-processor__mHfgt9y",
+                            "db-wal-recovery__dwZKDBu",
+                            "extract-moves-from-video__PrSpoHP",
+                            "git-multibranch__uWeSZZo",
+                            "feal-linear-cryptanalysis__qdWiPWr",
+                            "fix-git__tyeFLBG",
+                            "git-leak-recovery__XjcevSn",
+                            "distribution-search__fJZ3CGb",
+                            "headless-terminal__KuVrRVq",
+                            "fix-code-vulnerability__9mGkKgs"
+                        ],
+                        "0.0": [
+                            "filter-js-from-html__Zt9i3fy"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 3483356,
+        "n_cache_tokens": null,
+        "n_output_tokens": 130185,
+        "cost_usd": 5.378593
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/sqlite-with-gcov",
+        "ref": "sha256:9f9bd57fbf9f4831e9031755e83aea6b9d60d2b2d54e8a12d48cff4dca3c231d",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "sqlite-with-gcov__vPVkwY4",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3/v3_regress_8",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "77911caa-9d3f-467e-8c2d-ab3099071f0c"
+}

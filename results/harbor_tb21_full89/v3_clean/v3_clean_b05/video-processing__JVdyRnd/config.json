@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/video-processing",
+        "ref": "sha256:d3f02e177b49e5768b6ce6709fc4ae3ef2ce0cdecb63b09fc9b07f9d3ddb7203",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "video-processing__JVdyRnd",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b05",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "2e402c9b-26e0-453a-8b18-5b78e1e8cfac"
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/circuit-fibsqrt",
+        "ref": "sha256:9bcffe1054bb33249aa578a9a2a74f3c8cca66b0cb7aa1328233f1d31822aae3",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "circuit-fibsqrt__v4x3jaG",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3/v3_regress_8",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "77911caa-9d3f-467e-8c2d-ab3099071f0c"
+}

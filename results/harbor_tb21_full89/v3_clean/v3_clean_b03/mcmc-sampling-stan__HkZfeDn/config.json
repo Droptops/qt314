@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/mcmc-sampling-stan",
+        "ref": "sha256:443cd2b94ed797944793e97a56527a5dc0f8ad40f78ed418fe1b2e367cf22546",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "mcmc-sampling-stan__HkZfeDn",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b03",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "47be253a-8011-4f15-ad02-98d54e193d2f"
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/build-cython-ext",
+        "ref": "sha256:35dc561790e73f13e59837828ac0863c0893edc6b71d42cf7d58656c843adf12",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "build-cython-ext__CjeUaHX",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b01",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5084cc3f-5db5-4067-b1e0-fae5bc1a668e"
+}

@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/pytorch-model-recovery",
+        "ref": "sha256:2e628841cff93290919172398e573e794f34c95d9382b7425adde4364022decc",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "pytorch-model-recovery__TxnktUW",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_04",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "5d76fe8c-055b-4d65-982b-6636eaac7d64"
+}

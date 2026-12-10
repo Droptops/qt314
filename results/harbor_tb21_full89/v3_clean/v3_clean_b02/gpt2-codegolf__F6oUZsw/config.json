@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/gpt2-codegolf",
+        "ref": "sha256:fe42af8e9c5aa927c3b680acd08e43032c84088fa9d770b03ce63dbc66fea4e7",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "gpt2-codegolf__F6oUZsw",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v3_clean/v3_clean_b02",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "52bcff6c-3c37-4e9c-977f-dc5db9c16dae"
+}

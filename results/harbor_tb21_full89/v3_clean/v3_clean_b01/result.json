@@ -1,0 +1,58 @@
+{
+    "id": "5084cc3f-5db5-4067-b1e0-fae5bc1a668e",
+    "started_at": "2026-12-10T18:43:07.572871",
+    "updated_at": "2026-12-10T19:06:46.566054",
+    "finished_at": "2026-12-10T19:06:46.566054",
+    "n_total_trials": 18,
+    "stats": {
+        "n_completed_trials": 18,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "qt-fusion__terminal-bench/terminal-bench-2-1": {
+                "n_trials": 18,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.8888888888888888
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "caffe-cifar-10__6G834B7",
+                            "circuit-fibsqrt__YNjcD6Y",
+                            "build-pov-ray__4sTKD3A",
+                            "cobol-modernization__SeJ3XZV",
+                            "adaptive-rejection-sampler__VTMUySR",
+                            "build-cython-ext__CjeUaHX",
+                            "compile-compcert__6mVeu6Z",
+                            "cancel-async-tasks__jHQspW6",
+                            "count-dataset-tokens__x8hkCLW",
+                            "chess-best-move__SFzKM8n",
+                            "crack-7z-hash__BJD9n9x",
+                            "custom-memory-heap-crash__Nyhkmo4",
+                            "code-from-image__UhAdsZL",
+                            "build-pmars__XYsQxUP",
+                            "bn-fit-modify__QayVQoX",
+                            "constraints-scheduling__gQXT9o3"
+                        ],
+                        "0.0": [
+                            "configure-git-webserver__oCre9oa",
+                            "break-filter-js-from-html__sz5yXmg"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 3271631,
+        "n_cache_tokens": null,
+        "n_output_tokens": 147359,
+        "cost_usd": 8.339424999999999
+    }
+}

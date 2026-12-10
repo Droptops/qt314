@@ -1,0 +1,187 @@
+{
+  "timestamp": "2026-12-10T03:33:11Z",
+  "fusion_profile": "qt-fusion-trifamily-opus55-neon-luna-pie",
+  "is_cross_family": true,
+  "baseline_model": "gemini:gemini-4-neon",
+  "delta_composite_pts": 100.0,
+  "baseline_scorecard": {
+    "aa_v21_composite_score": 0.0,
+    "pillars": {
+      "terminal": {
+        "n": 0,
+        "passed": 0,
+        "score_pct": null
+      },
+      "swe_pr": {
+        "n": 2,
+        "passed": 0,
+        "score_pct": 0.0,
+        "avg_cost_usd": 0.03696,
+        "avg_wall_s": 112.14,
+        "pie_interventions": 0,
+        "rollbacks": 0
+      },
+      "repo_qna": {
+        "n": 0,
+        "passed": 0,
+        "score_pct": null
+      }
+    },
+    "total_tasks": 2,
+    "total_passed": 0,
+    "total_cost_usd": 0.07393,
+    "total_wall_time_s": 224.28,
+    "total_pie_audits": 0,
+    "total_pie_interventions": 0,
+    "total_rollbacks": 0
+  },
+  "qt_fusion_scorecard": {
+    "aa_v21_composite_score": 100.0,
+    "pillars": {
+      "terminal": {
+        "n": 0,
+        "passed": 0,
+        "score_pct": null
+      },
+      "swe_pr": {
+        "n": 2,
+        "passed": 2,
+        "score_pct": 100.0,
+        "avg_cost_usd": 0.60144,
+        "avg_wall_s": 253.93,
+        "pie_interventions": 1,
+        "rollbacks": 0
+      },
+      "repo_qna": {
+        "n": 0,
+        "passed": 0,
+        "score_pct": null
+      }
+    },
+    "total_tasks": 2,
+    "total_passed": 2,
+    "total_cost_usd": 1.20287,
+    "total_wall_time_s": 507.86,
+    "total_pie_audits": 3,
+    "total_pie_interventions": 1,
+    "total_rollbacks": 0
+  },
+  "outcomes": {
+    "baseline": [
+      {
+        "task_id": "swe_posix_cron_semantics",
+        "pillar": "swe_pr",
+        "agent_name": "baseline-react(gemini-4-neon)",
+        "passed": false,
+        "verify_detail": "Hidden tests failed: Traceback (most recent call last):\n  File \"<string>\", line 9, in <module>\nAssertionError",
+        "turns_used": 7,
+        "branches_explored": 1,
+        "pie_audits": 0,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 105.353,
+        "cost_usd": 0.030204,
+        "input_tokens": 22526,
+        "output_tokens": 341,
+        "pie_verdicts": [],
+        "final_answer_preview": ""
+      },
+      {
+        "task_id": "swe_singleflight_ttl_lru",
+        "pillar": "swe_pr",
+        "agent_name": "baseline-react(gemini-4-neon)",
+        "passed": false,
+        "verify_detail": "Hidden tests failed: Traceback (most recent call last):\n  File \"<string>\", line 13, in <module>\nAssertionError",
+        "turns_used": 9,
+        "branches_explored": 1,
+        "pie_audits": 0,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 118.925,
+        "cost_usd": 0.043723,
+        "input_tokens": 25633,
+        "output_tokens": 1947,
+        "pie_verdicts": [],
+        "final_answer_preview": ""
+      }
+    ],
+    "qt_fusion": [
+      {
+        "task_id": "swe_posix_cron_semantics",
+        "pillar": "swe_pr",
+        "agent_name": "qt-fusion(qt-fusion-trifamily-opus55-neon-luna-pie)",
+        "passed": true,
+        "verify_detail": "PASS S1 (all hidden POSIX cron + leap-year + validation + hygiene checks passed)",
+        "turns_used": 17,
+        "branches_explored": 1,
+        "pie_audits": 2,
+        "pie_interventions": 1,
+        "rollbacks": 0,
+        "wall_time_s": 363.95,
+        "cost_usd": 0.462725,
+        "input_tokens": 203484,
+        "output_tokens": 18546,
+        "pie_verdicts": [
+          {
+            "branch": "branch_1",
+            "turn": 13,
+            "approved": false,
+            "action": "revise",
+            "calibrated_prob": 0.45,
+            "rubric_score": 0.8,
+            "confidence": 0.8662,
+            "blocking_defects": [
+              "A stepped single-value weekday field omits Sunday when its range should extend through 7. For example, `5/1` currently expands only to `{5, 6}` instead of `{0, 5, 6}`, so Sunday runs are missed. Extend weekday steps through 7 and add a parsing/scheduling regression test."
+            ],
+            "non_blocking_notes": [],
+            "verifier_backend": "openai:gpt-6-luna"
+          },
+          {
+            "branch": "branch_1",
+            "turn": 17,
+            "approved": true,
+            "action": "accept",
+            "calibrated_prob": 0.9647,
+            "rubric_score": 1.0,
+            "confidence": 0.9647,
+            "blocking_defects": [],
+            "non_blocking_notes": [],
+            "verifier_backend": "openai:gpt-6-luna"
+          }
+        ],
+        "final_answer_preview": "Fixed all POSIX 5-field UTC cron parsing and scheduling bugs in `scheduler/cron.py` and added comprehensive unit tests in `tests/test_cron.py`:\n1. Weekday mapping: normalized weekday `7` to Sunday (`0`) during parsing (`0`..`7` allowed in DOW field, including ranges like `5-7` and stepped single-value fields like `5/1` which now expand through `7` -> `{0, 5, 6}`) and converted Python's `datetime.weekday()` via `(cur.weekday() + 1) % 7` so `0`/`7` = Sunday and `1`..`6` = Monday..Saturday.\n2. Step expressions with single start values: `a/s` (e.g. `5/15`, `5/1`) now steps from `a` through `high` "
+      },
+      {
+        "task_id": "swe_singleflight_ttl_lru",
+        "pillar": "swe_pr",
+        "agent_name": "qt-fusion(qt-fusion-trifamily-opus55-neon-luna-pie)",
+        "passed": true,
+        "verify_detail": "PASS S2 (LRU + TTL + None-caching + singleflight + cross-key parallelism + error recovery)",
+        "turns_used": 15,
+        "branches_explored": 1,
+        "pie_audits": 1,
+        "pie_interventions": 0,
+        "rollbacks": 0,
+        "wall_time_s": 143.909,
+        "cost_usd": 0.74015,
+        "input_tokens": 132785,
+        "output_tokens": 12054,
+        "pie_verdicts": [
+          {
+            "branch": "branch_1",
+            "turn": 15,
+            "approved": true,
+            "action": "accept",
+            "calibrated_prob": 0.9803,
+            "rubric_score": 1.0,
+            "confidence": 0.9803,
+            "blocking_defects": [],
+            "non_blocking_notes": [],
+            "verifier_backend": "openai:gpt-6-luna"
+          }
+        ],
+        "final_answer_preview": "Fixed the cache bugs in `fastcache/store.py` and added tests in `tests/test_store.py`. All 9 tests passed in each of 20 back-to-back runs. pytest isn't installed in this sandbox, so I ran the test functions directly with `python3` instead of the planned pytest command.\n\nWhat changed in `TTLLRUCache`:\n1. **LRU order:** a cache hit now moves the key to the most-recently-used position, so eviction removes the least recently used entry.\n2. **Expiry:** expired entries are removed on `get()`, not counted by `__len__()`, and cleared before `set()` evicts anything for space. A live entry is no longer "
+      }
+    ]
+  }
+}

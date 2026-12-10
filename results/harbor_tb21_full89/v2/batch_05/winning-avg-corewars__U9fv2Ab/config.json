@@ -1,0 +1,13 @@
+{
+    "task": {
+        "name": "terminal-bench/winning-avg-corewars",
+        "ref": "sha256:a9f2c630fb7d656e96f3a42ade600a8abcb500631d153d62d5ceb2df073bc256",
+        "source": "terminal-bench/terminal-bench-2-1"
+    },
+    "trial_name": "winning-avg-corewars__U9fv2Ab",
+    "trials_dir": "/home/droptops/qt314/results/harbor_tb21_full89_v2/batch_05",
+    "agent": {
+        "name": "qt_fusion.harbor_agent:QTFusionHarborAgent"
+    },
+    "job_id": "dc676897-0fdf-4f74-8a0d-9297a61f208f"
+}
