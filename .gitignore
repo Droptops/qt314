@@ -1,0 +1,37 @@
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+.venv/
+venv/
+
+# Large model weights & binary checkpoints (hosted on Hugging Face Hub)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+results/h100_run/final/
+results/h100_v2_run/final_bf16/
+results/pillar3_routing/adapters/
+results/serving_dynamic_adapters/
+results/unified_router/dynamic_adapters/
+results/pillar3_pie_v2/ledger_v2.jsonl
+
+# Runtime logs & PIDs
+*.pid
+results/serving_server.log
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,127 @@
+W1209 07:53:05.423000 530793 torch/distributed/run.py:851] 
+W1209 07:53:05.423000 530793 torch/distributed/run.py:851] *****************************************
+W1209 07:53:05.423000 530793 torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1209 07:53:05.423000 530793 torch/distributed/run.py:851] *****************************************
+/home/nvidia/.venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[rank0]:[W1209 07:53:10.313264004 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()
+[LAPE] Using store at /home/nvidia/qt314_brev/data/theta_200m/preprocessing (exists=True, lazy=False)
+[Data] 320 train checkpoints, 80 val checkpoints from /home/nvidia/qt314_brev/data/eval_zoo
+[Model] preset=spark-1.5b | total=1524.2M | active=462.52M (30.3%) | device=cuda:0 | world_size=2
+step    1/2000 | loss=1165.3202 | std_mse=1164.5675 | R2=-414.0257 | kl=0.0197 | aux=0.7527 | 3751 tok/s | peak=30.24 GB
+step   20/2000 | loss=208.8615 | std_mse=208.1000 | R2=-89.7043 | kl=0.1250 | aux=0.7614 | 7497 tok/s | peak=36.13 GB
+step   40/2000 | loss=10.9204 | std_mse=10.3288 | R2=-2.5012 | kl=1.3658 | aux=0.5916 | 8543 tok/s | peak=36.13 GB
+step   60/2000 | loss=4.4564 | std_mse=4.1219 | R2=-1.1654 | kl=7.0442 | aux=0.3343 | 9078 tok/s | peak=36.13 GB
+step   80/2000 | loss=2.8697 | std_mse=2.5868 | R2=-0.5203 | kl=13.8161 | aux=0.2824 | 9454 tok/s | peak=36.13 GB
+step  100/2000 | loss=2.6338 | std_mse=2.3686 | R2=-0.1708 | kl=18.6531 | aux=0.2642 | 9683 tok/s | peak=36.13 GB
+step  120/2000 | loss=2.8452 | std_mse=2.5792 | R2=-0.2760 | kl=22.4787 | aux=0.2646 | 9888 tok/s | peak=36.13 GB
+step  140/2000 | loss=2.2846 | std_mse=2.0222 | R2=-0.2873 | kl=26.7305 | aux=0.2605 | 10036 tok/s | peak=36.13 GB
+step  160/2000 | loss=3.1764 | std_mse=2.9130 | R2=-0.9587 | kl=32.1674 | aux=0.2608 | 10157 tok/s | peak=36.13 GB
+step  180/2000 | loss=2.1059 | std_mse=1.8390 | R2=-0.1601 | kl=37.8998 | aux=0.2635 | 10226 tok/s | peak=36.13 GB
+step  200/2000 | loss=1.7630 | std_mse=1.4947 | R2=-0.1981 | kl=44.1418 | aux=0.2639 | 10304 tok/s | peak=36.13 GB
+  [val @ 200] std_mse=1.3508 | raw_mse=0.009601 | R2=-0.2728 | kl=44.4273
+step  220/2000 | loss=2.4149 | std_mse=2.1487 | R2=-0.3069 | kl=51.1118 | aux=0.2610 | 10288 tok/s | peak=36.13 GB
+step  240/2000 | loss=2.0229 | std_mse=1.7564 | R2=-0.2410 | kl=58.6059 | aux=0.2607 | 10349 tok/s | peak=36.13 GB
+step  260/2000 | loss=1.7836 | std_mse=1.5176 | R2=+0.0426 | kl=66.0522 | aux=0.2594 | 10402 tok/s | peak=36.13 GB
+step  280/2000 | loss=1.9619 | std_mse=1.6934 | R2=-0.0451 | kl=73.9221 | aux=0.2611 | 10447 tok/s | peak=36.13 GB
+step  300/2000 | loss=1.4100 | std_mse=1.1428 | R2=+0.2151 | kl=81.9683 | aux=0.2589 | 10483 tok/s | peak=36.13 GB
+step  320/2000 | loss=1.7049 | std_mse=1.4387 | R2=-0.0072 | kl=89.3883 | aux=0.2573 | 10504 tok/s | peak=36.13 GB
+step  340/2000 | loss=2.0976 | std_mse=1.8317 | R2=+0.0814 | kl=96.6938 | aux=0.2563 | 10523 tok/s | peak=36.13 GB
+step  360/2000 | loss=2.0766 | std_mse=1.8081 | R2=-0.1113 | kl=103.2449 | aux=0.2582 | 10551 tok/s | peak=36.13 GB
+step  380/2000 | loss=1.2899 | std_mse=1.0208 | R2=+0.1645 | kl=109.6036 | aux=0.2582 | 10578 tok/s | peak=36.13 GB
+step  400/2000 | loss=1.4557 | std_mse=1.1850 | R2=+0.1080 | kl=115.4633 | aux=0.2591 | 10603 tok/s | peak=36.13 GB
+  [val @ 400] std_mse=0.9926 | raw_mse=0.008559 | R2=+0.0663 | kl=114.3612
+step  420/2000 | loss=1.4310 | std_mse=1.1625 | R2=+0.2164 | kl=120.8510 | aux=0.2563 | 10600 tok/s | peak=36.13 GB
+step  440/2000 | loss=1.6283 | std_mse=1.3579 | R2=-0.1773 | kl=125.5455 | aux=0.2579 | 10609 tok/s | peak=36.13 GB
+step  460/2000 | loss=1.1964 | std_mse=0.9280 | R2=+0.1033 | kl=128.7289 | aux=0.2555 | 10626 tok/s | peak=36.13 GB
+step  480/2000 | loss=1.4143 | std_mse=1.1447 | R2=-0.0493 | kl=130.7448 | aux=0.2566 | 10639 tok/s | peak=36.13 GB
+step  500/2000 | loss=1.2465 | std_mse=0.9796 | R2=+0.2819 | kl=130.2285 | aux=0.2539 | 10656 tok/s | peak=36.13 GB
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.90s/it]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.90s/it]
+step  520/2000 | loss=1.4566 | std_mse=1.1866 | R2=+0.1422 | kl=127.7296 | aux=0.2572 | 10656 tok/s | peak=36.13 GB
+step  540/2000 | loss=1.3271 | std_mse=1.0604 | R2=+0.0817 | kl=123.2246 | aux=0.2543 | 10670 tok/s | peak=36.13 GB
+step  560/2000 | loss=1.3448 | std_mse=1.0745 | R2=+0.2466 | kl=111.9420 | aux=0.2591 | 10686 tok/s | peak=36.13 GB
+step  580/2000 | loss=1.1894 | std_mse=0.9265 | R2=+0.3043 | kl=96.9123 | aux=0.2532 | 10699 tok/s | peak=36.13 GB
+step  600/2000 | loss=1.1747 | std_mse=0.9083 | R2=+0.1886 | kl=76.4702 | aux=0.2588 | 10711 tok/s | peak=36.13 GB
+  [val @ 600] std_mse=0.8320 | raw_mse=0.008343 | R2=+0.2046 | kl=69.7096
+step  620/2000 | loss=1.3400 | std_mse=1.0713 | R2=+0.0573 | kl=63.6228 | aux=0.2624 | 10711 tok/s | peak=36.13 GB
+step  640/2000 | loss=1.1758 | std_mse=0.9162 | R2=+0.3653 | kl=44.3485 | aux=0.2551 | 10724 tok/s | peak=36.13 GB
+step  660/2000 | loss=1.3599 | std_mse=1.1020 | R2=+0.0168 | kl=41.7060 | aux=0.2537 | 10734 tok/s | peak=36.13 GB
+step  680/2000 | loss=1.2513 | std_mse=0.9896 | R2=+0.2003 | kl=27.7491 | aux=0.2590 | 10743 tok/s | peak=36.13 GB
+step  700/2000 | loss=1.1254 | std_mse=0.8705 | R2=+0.4299 | kl=24.2744 | aux=0.2525 | 10752 tok/s | peak=36.13 GB
+step  720/2000 | loss=1.1625 | std_mse=0.9119 | R2=+0.3501 | kl=18.7465 | aux=0.2488 | 10757 tok/s | peak=36.13 GB
+step  740/2000 | loss=1.1997 | std_mse=0.9493 | R2=+0.1115 | kl=15.1734 | aux=0.2489 | 10762 tok/s | peak=36.13 GB
+step  760/2000 | loss=1.1608 | std_mse=0.9132 | R2=+0.0942 | kl=10.3181 | aux=0.2465 | 10762 tok/s | peak=36.13 GB
+step  780/2000 | loss=1.1010 | std_mse=0.8521 | R2=+0.1688 | kl=9.4278 | aux=0.2480 | 10763 tok/s | peak=36.13 GB
+step  800/2000 | loss=1.1657 | std_mse=0.9165 | R2=+0.0978 | kl=10.3449 | aux=0.2482 | 10766 tok/s | peak=36.13 GB
+  [val @ 800] std_mse=0.7874 | raw_mse=0.008167 | R2=+0.2490 | kl=6.4405
+step  820/2000 | loss=1.1026 | std_mse=0.8533 | R2=+0.1607 | kl=16.4771 | aux=0.2476 | 10759 tok/s | peak=36.13 GB
+step  840/2000 | loss=1.1508 | std_mse=0.9037 | R2=+0.2048 | kl=10.3856 | aux=0.2461 | 10762 tok/s | peak=36.13 GB
+step  860/2000 | loss=1.1309 | std_mse=0.8824 | R2=+0.2785 | kl=6.7415 | aux=0.2478 | 10760 tok/s | peak=36.13 GB
+step  880/2000 | loss=1.1535 | std_mse=0.9084 | R2=+0.2727 | kl=6.6706 | aux=0.2444 | 10758 tok/s | peak=36.13 GB
+step  900/2000 | loss=1.1408 | std_mse=0.8953 | R2=+0.1885 | kl=6.2759 | aux=0.2449 | 10760 tok/s | peak=36.13 GB
+step  920/2000 | loss=1.1850 | std_mse=0.9401 | R2=+0.0847 | kl=4.6547 | aux=0.2444 | 10762 tok/s | peak=36.13 GB
+step  940/2000 | loss=1.2006 | std_mse=0.9554 | R2=+0.1138 | kl=7.2421 | aux=0.2445 | 10763 tok/s | peak=36.13 GB
+step  960/2000 | loss=1.0938 | std_mse=0.8493 | R2=+0.2956 | kl=4.5110 | aux=0.2440 | 10765 tok/s | peak=36.13 GB
+step  980/2000 | loss=0.9323 | std_mse=0.6862 | R2=+0.4535 | kl=2.3078 | aux=0.2459 | 10766 tok/s | peak=36.13 GB
+step 1000/2000 | loss=1.1241 | std_mse=0.8790 | R2=+0.2338 | kl=2.4508 | aux=0.2449 | 10765 tok/s | peak=36.13 GB
+  [val @ 1000] std_mse=0.7757 | raw_mse=0.008091 | R2=+0.2645 | kl=2.3716
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.75s/it]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.75s/it]
+step 1020/2000 | loss=1.1935 | std_mse=0.9476 | R2=+0.0670 | kl=3.6271 | aux=0.2455 | 10748 tok/s | peak=36.13 GB
+step 1040/2000 | loss=1.1352 | std_mse=0.8902 | R2=+0.1346 | kl=2.4806 | aux=0.2447 | 10752 tok/s | peak=36.13 GB
+step 1060/2000 | loss=1.1310 | std_mse=0.8862 | R2=+0.2322 | kl=4.2288 | aux=0.2444 | 10752 tok/s | peak=36.13 GB
+step 1080/2000 | loss=1.0842 | std_mse=0.8395 | R2=+0.4610 | kl=2.6898 | aux=0.2444 | 10754 tok/s | peak=36.13 GB
+step 1100/2000 | loss=1.0706 | std_mse=0.8266 | R2=+0.3270 | kl=3.7446 | aux=0.2436 | 10756 tok/s | peak=36.13 GB
+step 1120/2000 | loss=1.1289 | std_mse=0.8852 | R2=+0.1526 | kl=2.3624 | aux=0.2434 | 10759 tok/s | peak=36.13 GB
+step 1140/2000 | loss=1.0587 | std_mse=0.8132 | R2=+0.3342 | kl=3.1879 | aux=0.2451 | 10762 tok/s | peak=36.13 GB
+step 1160/2000 | loss=1.1426 | std_mse=0.8975 | R2=+0.2449 | kl=4.0229 | aux=0.2447 | 10765 tok/s | peak=36.13 GB
+step 1180/2000 | loss=1.0883 | std_mse=0.8444 | R2=+0.2302 | kl=3.0184 | aux=0.2436 | 10768 tok/s | peak=36.13 GB
+step 1200/2000 | loss=1.0368 | std_mse=0.7930 | R2=+0.2535 | kl=2.5641 | aux=0.2435 | 10772 tok/s | peak=36.13 GB
+  [val @ 1200] std_mse=0.7713 | raw_mse=0.008067 | R2=+0.2692 | kl=2.1515
+step 1220/2000 | loss=1.1327 | std_mse=0.8895 | R2=+0.1788 | kl=2.6609 | aux=0.2429 | 10768 tok/s | peak=36.13 GB
+step 1240/2000 | loss=1.0424 | std_mse=0.7966 | R2=+0.3363 | kl=5.7932 | aux=0.2453 | 10771 tok/s | peak=36.13 GB
+step 1260/2000 | loss=1.1277 | std_mse=0.8837 | R2=+0.2105 | kl=2.5237 | aux=0.2437 | 10773 tok/s | peak=36.13 GB
+step 1280/2000 | loss=1.0377 | std_mse=0.7937 | R2=+0.1958 | kl=3.6517 | aux=0.2436 | 10775 tok/s | peak=36.13 GB
+step 1300/2000 | loss=1.0062 | std_mse=0.7634 | R2=+0.4100 | kl=2.6224 | aux=0.2425 | 10778 tok/s | peak=36.13 GB
+step 1320/2000 | loss=1.0612 | std_mse=0.8188 | R2=+0.2451 | kl=2.4126 | aux=0.2422 | 10780 tok/s | peak=36.13 GB
+step 1340/2000 | loss=1.1104 | std_mse=0.8669 | R2=+0.1974 | kl=2.2860 | aux=0.2433 | 10784 tok/s | peak=36.13 GB
+step 1360/2000 | loss=0.9531 | std_mse=0.7100 | R2=+0.4369 | kl=3.0265 | aux=0.2427 | 10785 tok/s | peak=36.13 GB
+step 1380/2000 | loss=1.1651 | std_mse=0.9226 | R2=+0.1300 | kl=2.9216 | aux=0.2422 | 10788 tok/s | peak=36.13 GB
+step 1400/2000 | loss=0.9752 | std_mse=0.7321 | R2=+0.4442 | kl=4.3452 | aux=0.2427 | 10790 tok/s | peak=36.13 GB
+  [val @ 1400] std_mse=0.7699 | raw_mse=0.008046 | R2=+0.2711 | kl=2.2204
+step 1420/2000 | loss=1.1439 | std_mse=0.9020 | R2=+0.2135 | kl=2.4276 | aux=0.2416 | 10787 tok/s | peak=36.13 GB
+step 1440/2000 | loss=1.0211 | std_mse=0.7788 | R2=+0.3050 | kl=3.1073 | aux=0.2419 | 10791 tok/s | peak=36.13 GB
+step 1460/2000 | loss=0.9987 | std_mse=0.7559 | R2=+0.3042 | kl=2.7360 | aux=0.2425 | 10794 tok/s | peak=36.13 GB
+step 1480/2000 | loss=0.9860 | std_mse=0.7439 | R2=+0.2948 | kl=2.5194 | aux=0.2419 | 10798 tok/s | peak=36.13 GB
+step 1500/2000 | loss=0.9373 | std_mse=0.6956 | R2=+0.3950 | kl=2.7373 | aux=0.2414 | 10802 tok/s | peak=36.13 GB
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.65s/it]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.65s/it]
+step 1520/2000 | loss=1.0536 | std_mse=0.8122 | R2=+0.3564 | kl=2.1796 | aux=0.2412 | 10801 tok/s | peak=36.13 GB
+step 1540/2000 | loss=1.1425 | std_mse=0.9010 | R2=+0.2009 | kl=2.2037 | aux=0.2413 | 10802 tok/s | peak=36.13 GB
+step 1560/2000 | loss=0.9170 | std_mse=0.6754 | R2=+0.2468 | kl=2.7220 | aux=0.2413 | 10806 tok/s | peak=36.13 GB
+step 1580/2000 | loss=1.1109 | std_mse=0.8694 | R2=+0.3258 | kl=2.3536 | aux=0.2412 | 10809 tok/s | peak=36.13 GB
+step 1600/2000 | loss=1.0771 | std_mse=0.8355 | R2=+0.3690 | kl=4.1392 | aux=0.2412 | 10813 tok/s | peak=36.13 GB
+  [val @ 1600] std_mse=0.7642 | raw_mse=0.007998 | R2=+0.2765 | kl=2.1865
+step 1620/2000 | loss=1.0402 | std_mse=0.7988 | R2=+0.3541 | kl=3.2783 | aux=0.2411 | 10811 tok/s | peak=36.13 GB
+step 1640/2000 | loss=0.9084 | std_mse=0.6671 | R2=+0.4550 | kl=3.0255 | aux=0.2411 | 10816 tok/s | peak=36.13 GB
+step 1660/2000 | loss=1.0075 | std_mse=0.7665 | R2=+0.3952 | kl=2.6963 | aux=0.2407 | 10821 tok/s | peak=36.13 GB
+step 1680/2000 | loss=1.0463 | std_mse=0.8050 | R2=+0.4347 | kl=2.7483 | aux=0.2410 | 10826 tok/s | peak=36.13 GB
+step 1700/2000 | loss=1.0221 | std_mse=0.7809 | R2=+0.3190 | kl=2.5523 | aux=0.2410 | 10830 tok/s | peak=36.13 GB
+step 1720/2000 | loss=1.0213 | std_mse=0.7804 | R2=+0.4816 | kl=2.0907 | aux=0.2407 | 10834 tok/s | peak=36.13 GB
+step 1740/2000 | loss=1.0800 | std_mse=0.8391 | R2=+0.2933 | kl=2.2955 | aux=0.2407 | 10839 tok/s | peak=36.13 GB
+step 1760/2000 | loss=1.0601 | std_mse=0.8186 | R2=+0.2279 | kl=2.7731 | aux=0.2412 | 10843 tok/s | peak=36.13 GB
+step 1780/2000 | loss=1.1014 | std_mse=0.8607 | R2=+0.4099 | kl=2.3100 | aux=0.2405 | 10848 tok/s | peak=36.13 GB
+step 1800/2000 | loss=0.9572 | std_mse=0.7163 | R2=+0.2281 | kl=2.7938 | aux=0.2406 | 10851 tok/s | peak=36.13 GB
+  [val @ 1800] std_mse=0.7629 | raw_mse=0.007969 | R2=+0.2782 | kl=2.1736
+step 1820/2000 | loss=0.9844 | std_mse=0.7434 | R2=+0.1873 | kl=2.9886 | aux=0.2407 | 10851 tok/s | peak=36.13 GB
+step 1840/2000 | loss=1.1349 | std_mse=0.8941 | R2=+0.2143 | kl=1.9715 | aux=0.2406 | 10855 tok/s | peak=36.13 GB
+step 1860/2000 | loss=0.8402 | std_mse=0.5990 | R2=+0.5245 | kl=2.7148 | aux=0.2409 | 10858 tok/s | peak=36.13 GB
+step 1880/2000 | loss=1.0216 | std_mse=0.7810 | R2=+0.3927 | kl=2.0746 | aux=0.2404 | 10863 tok/s | peak=36.13 GB
+step 1900/2000 | loss=1.0155 | std_mse=0.7748 | R2=+0.3696 | kl=2.3719 | aux=0.2405 | 10868 tok/s | peak=36.13 GB
+step 1920/2000 | loss=1.1409 | std_mse=0.9002 | R2=+0.1778 | kl=2.3698 | aux=0.2404 | 10872 tok/s | peak=36.13 GB
+step 1940/2000 | loss=1.0543 | std_mse=0.8137 | R2=+0.2970 | kl=2.2082 | aux=0.2404 | 10876 tok/s | peak=36.13 GB
+step 1960/2000 | loss=1.0669 | std_mse=0.8262 | R2=+0.2439 | kl=2.5793 | aux=0.2405 | 10881 tok/s | peak=36.13 GB
+step 1980/2000 | loss=0.9644 | std_mse=0.7235 | R2=+0.3146 | kl=2.7175 | aux=0.2406 | 10886 tok/s | peak=36.13 GB
+step 2000/2000 | loss=1.1100 | std_mse=0.8692 | R2=+0.0505 | kl=2.4746 | aux=0.2406 | 10889 tok/s | peak=36.13 GB
+  [val @ 2000] std_mse=0.7608 | raw_mse=0.007942 | R2=+0.2802 | kl=2.2252
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.66s/it]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.66s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.53s/it]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.53s/it]
+[Done] Saved final Qwen4-Theta checkpoint to /home/nvidia/qt314_brev/runs/qwen4_theta_1.5b_h100/final

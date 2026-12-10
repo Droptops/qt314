@@ -1,0 +1,56 @@
+{
+  "gsm8k": {
+    "radius_90": 0.8144,
+    "radius_75": 0.8402,
+    "origin": "train_split_peft_r16",
+    "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "train_samples": 160,
+    "lora_steps": 45,
+    "license": "Apache-2.0 (derived from Mistral-7B-Instruct-v0.2)"
+  },
+  "arc_c": {
+    "radius_90": 0.7603,
+    "radius_75": 0.7791,
+    "origin": "train_split_peft_r16",
+    "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "train_samples": 160,
+    "lora_steps": 45,
+    "license": "Apache-2.0 (derived from Mistral-7B-Instruct-v0.2)"
+  },
+  "boolq": {
+    "radius_90": 0.8247,
+    "radius_75": 0.8386,
+    "origin": "train_split_peft_r16",
+    "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "train_samples": 160,
+    "lora_steps": 45,
+    "license": "Apache-2.0 (derived from Mistral-7B-Instruct-v0.2)"
+  },
+  "hellaswag": {
+    "radius_90": 0.8619,
+    "radius_75": 0.8766,
+    "origin": "train_split_peft_r16",
+    "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "train_samples": 160,
+    "lora_steps": 45,
+    "license": "Apache-2.0 (derived from Mistral-7B-Instruct-v0.2)"
+  },
+  "csqa": {
+    "radius_90": 0.801,
+    "radius_75": 0.8192,
+    "origin": "train_split_peft_r16",
+    "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "train_samples": 160,
+    "lora_steps": 45,
+    "license": "Apache-2.0 (derived from Mistral-7B-Instruct-v0.2)"
+  },
+  "mmlu": {
+    "radius_90": 0.7093,
+    "radius_75": 0.7596,
+    "origin": "train_split_peft_r16",
+    "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "train_samples": 160,
+    "lora_steps": 45,
+    "license": "Apache-2.0 (derived from Mistral-7B-Instruct-v0.2)"
+  }
+}

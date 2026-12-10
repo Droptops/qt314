@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>QT 3.14 — Unified Multi-LoRA Serving Mission Control</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --panel: #121826;
+    --panel2: #182133;
+    --border: #26324a;
+    --text: #e6edf7;
+    --muted: #8ea0bc;
+    --accent: #38bdf8;
+    --green: #22c55e;
+    --amber: #f59e0b;
+    --purple: #a855f7;
+    --rose: #f43f5e;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: Inter, system-ui, -apple-system, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.45;
+  }
+  header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 24px; background: var(--panel); border-bottom: 1px solid var(--border);
+  }
+  header h1 { margin: 0; font-size: 18px; letter-spacing: 0.3px; display: flex; align-items: center; gap: 10px; }
+  .pill {
+    display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px;
+    font-weight: 600; font-family: var(--mono); border: 1px solid transparent;
+  }
+  .pill-ok { background: rgba(34,197,94,.14); color: var(--green); border-color: rgba(34,197,94,.35); }
+  .pill-blue { background: rgba(56,189,248,.14); color: var(--accent); border-color: rgba(56,189,248,.35); }
+  .pill-purple { background: rgba(168,85,247,.16); color: #c084fc; border-color: rgba(168,85,247,.38); }
+  .pill-amber { background: rgba(245,158,11,.14); color: var(--amber); border-color: rgba(245,158,11,.35); }
+  .pill-rose { background: rgba(244,63,94,.14); color: var(--rose); border-color: rgba(244,63,94,.35); }
+  .kpis {
+    display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; padding: 16px 24px 0;
+  }
+  .kpi {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+  }
+  .kpi .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+  .kpi .val { font-size: 20px; font-weight: 700; font-family: var(--mono); margin-top: 4px; }
+  main {
+    display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; padding: 16px 24px 28px;
+  }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .card h2 { margin: 0; font-size: 14px; color: var(--accent); text-transform: uppercase; letter-spacing: 0.6px; }
+  .presets { display: flex; flex-wrap: wrap; gap: 6px; }
+  button {
+    background: var(--panel2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 11px; font-size: 12px; cursor: pointer; transition: .15s;
+  }
+  button:hover { border-color: var(--accent); color: #fff; }
+  button.primary { background: #0284c7; border-color: #38bdf8; font-weight: 600; }
+  button.primary:hover { background: #0369a1; }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  textarea, input[type="text"], select {
+    width: 100%; background: #0d1320; color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 10px; font-family: inherit; font-size: 13px;
+  }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-size: 12px; color: var(--muted); }
+  .controls label { display: flex; align-items: center; gap: 5px; cursor: pointer; }
+  #chatLog {
+    min-height: 240px; max-height: 390px; overflow-y: auto; background: #0a0e16;
+    border: 1px solid var(--border); border-radius: 10px; padding: 12px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .msg { padding: 10px 12px; border-radius: 8px; font-size: 13px; white-space: pre-wrap; }
+  .msg.user { background: #172554; align-self: flex-end; max-width: 88%; }
+  .msg.assistant { background: var(--panel2); border: 1px solid var(--border); align-self: flex-start; max-width: 96%; }
+  .tel-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; font-family: var(--mono); font-size: 12px;
+  }
+  .tel-box { background: #0d1320; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+  .tel-box .k { color: var(--muted); font-size: 10px; text-transform: uppercase; }
+  .tel-box .v { margin-top: 3px; font-weight: 600; }
+  .bar-bg { height: 8px; background: #1e293b; border-radius: 4px; overflow: hidden; margin-top: 5px; }
+  .bar-fill { height: 100%; background: linear-gradient(90deg, var(--rose), var(--amber), var(--green)); transition: width .3s; }
+  table.heatmap { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: 11px; }
+  table.heatmap th, table.heatmap td { border: 1px solid #1f2a3f; padding: 5px; text-align: center; }
+  table.heatmap th { color: var(--muted); font-weight: 600; background: #0d1320; }
+  .trace-list { max-height: 200px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; font-size: 11px; font-family: var(--mono); }
+  .trace-row { background: #0d1320; border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px; display: flex; justify-content: space-between; gap: 8px; }
+  @media (max-width: 1050px) {
+    .kpis { grid-template-columns: repeat(3, 1fr); }
+    main { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>
+    <span>QT 3.14</span>
+    <span class="pill pill-blue">Unified Multi-LoRA Serving Engine</span>
+    <span id="healthBadge" class="pill pill-amber">CONNECTING...</span>
+  </h1>
+  <div style="font-family:var(--mono);font-size:12px;color:var(--muted);">
+    OpenAI API: <code>/v1/chat/completions</code> · <a href="/docs" style="color:var(--accent);">OpenAPI Docs</a>
+  </div>
+</header>
+
+<section class="kpis">
+  <div class="kpi"><div class="label">Total Requests</div><div class="val" id="kpiReqs">0</div></div>
+  <div class="kpi"><div class="label">KV Prefix Hit Rate</div><div class="val" id="kpiKv">0.0%</div></div>
+  <div class="kpi"><div class="label">Median Route</div><div class="val" id="kpiRoute">0.00 ms</div></div>
+  <div class="kpi"><div class="label">Median TTFT</div><div class="val" id="kpiTtft">0.0 ms</div></div>
+  <div class="kpi"><div class="label">Loaded Adapters</div><div class="val" id="kpiAdapters">0</div></div>
+  <div class="kpi"><div class="label">Live T2L Forges</div><div class="val" id="kpiT2l">0</div></div>
+</section>
+
+<main>
+  <section class="card">
+    <h2>Live OpenAI Router Playground</h2>
+    <div class="presets">
+      <button onclick="setPreset('math')">Math (CONE_SINGLE)</button>
+      <button onclick="setPreset('science')">Science Boundary (TOP2_MERGE)</button>
+      <button onclick="setPreset('factual')">World Fact (BASE_FALLBACK)</button>
+      <button onclick="setPreset('code')">Python Code (T2L_HOT_INSERT)</button>
+    </div>
+    <div id="chatLog">
+      <div class="msg assistant">Ready. Pick a preset or enter any prompt to inspect live Grassmann routing, PIE confidence tiers, T2L synthesis, and Adapter-Keyed KV Prefix Cache hits.</div>
+    </div>
+    <textarea id="promptInput" rows="3" placeholder="Ask a math, science, trivia, or Python coding prompt..."></textarea>
+    <div class="controls">
+      <label><input type="checkbox" id="optStream" checked /> Stream SSE</label>
+      <label><input type="checkbox" id="optPrefix" checked /> Shared System Prefix (KV Cache)</label>
+      <label><input type="checkbox" id="optMerge" checked /> Top-2 Grassmann Merge</label>
+      <label><input type="checkbox" id="optT2l" checked /> Live Text-to-LoRA</label>
+      <label>Max Tokens: <input type="text" id="optMaxTok" value="160" style="width:60px;padding:4px 6px;" /></label>
+      <button id="sendBtn" class="primary" onclick="sendPrompt()" style="margin-left:auto;">Send Request</button>
+    </div>
+
+    <h2 style="margin-top:6px;">Latest Route &amp; PIE Telemetry</h2>
+    <div class="tel-grid" id="latestTel">
+      <div class="tel-box"><div class="k">Route Mode</div><div class="v" id="telMode">—</div></div>
+      <div class="tel-box"><div class="k">Adapter / Merge Signature</div><div class="v" id="telSig">—</div></div>
+      <div class="tel-box">
+        <div class="k">PIE Confidence &amp; Tier</div>
+        <div class="v" id="telPie">—</div>
+        <div class="bar-bg"><div class="bar-fill" id="telPieBar" style="width:0%;"></div></div>
+      </div>
+      <div class="tel-box"><div class="k">KV Prefix Cache &amp; Latency</div><div class="v" id="telPerf">—</div></div>
+    </div>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:16px;">
+    <div class="card">
+      <h2>Live Grassmann Weight-Space Index</h2>
+      <div style="font-size:12px;color:var(--muted);">
+        Exact <code>O(r² d)</code> gauge-invariant subspace overlap across loaded + hot-inserted LoRAs (<code>ρ = +0.918</code> vs behavioral cones).
+      </div>
+      <div style="overflow-x:auto;"><table class="heatmap" id="grassmannTable"></table></div>
+    </div>
+
+    <div class="card">
+      <h2>On-Demand Text-to-LoRA Forge</h2>
+      <input type="text" id="synthDesc" placeholder="Task description, e.g. Write concise SQL window-function queries for analytics..." />
+      <div style="display:flex;gap:8px;">
+        <input type="text" id="synthName" placeholder="Optional name (e.g. sql_expert)" style="flex:1;" />
+        <button id="synthBtn" class="primary" onclick="forgeAdapter()">Synthesize &amp; Hot-Insert</button>
+      </div>
+      <div id="synthOut" style="font-family:var(--mono);font-size:11px;color:var(--muted);"></div>
+    </div>
+
+    <div class="card">
+      <h2>Recent Request Traces</h2>
+      <div class="trace-list" id="traceList"><div style="color:var(--muted);">No requests yet.</div></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const SHARED_SYSTEM = "You are QT 3.14, a precision multi-LoRA reasoning assistant. Follow strict logical verification, provide exact answers concisely, and clearly structure code or mathematical derivations without unnecessary filler. Always verify boundary conditions and edge cases before finalizing your output.";
+
+const PRESETS = {
+  math: "Janet's ducks lay 16 eggs per day. She eats 3 for breakfast every morning and bakes muffins with 4 every day. She sells the remainder at $2 per egg. How much does she make every day?",
+  science: "Which process allows green plants to convert sunlight, carbon dioxide, and water into glucose and oxygen? (A) Cellular respiration (B) Photosynthesis (C) Fermentation (D) Osmosis",
+  factual: "Who won the Nobel Prize in Physics in 1921 for explaining the photoelectric effect?",
+  code: "Write a clean Python function `longest_palindromic_substring(s: str) -> str` that returns the longest palindromic substring in O(n^2) time and O(1) extra space, with edge-case checks."
+};
+
+function setPreset(k) { document.getElementById('promptInput').value = PRESETS[k]; }
+
+function modeBadge(mode) {
+  let cls = 'pill-blue';
+  if (mode.includes('MERGE')) cls = 'pill-purple';
+  else if (mode.includes('T2L')) cls = 'pill-ok';
+  else if (mode.includes('FALLBACK') || mode.includes('BASE')) cls = 'pill-amber';
+  return `<span class="pill ${cls}">${mode}</span>`;
+}
+
+function tierBadge(tier) {
+  let cls = 'pill-blue';
+  if (tier === 'HIGH_CONF_SERVE') cls = 'pill-ok';
+  else if (tier === 'ABSTAIN_OR_ESCALATE') cls = 'pill-rose';
+  return `<span class="pill ${cls}">${tier}</span>`;
+}
+
+function renderTelemetry(t) {
+  if (!t) return;
+  document.getElementById('telMode').innerHTML = modeBadge(t.route_mode);
+  document.getElementById('telSig').textContent = `${t.route_signature} (G=${t.grassmann_pair_sim})`;
+  document.getElementById('telPie').innerHTML = `${(t.p_correct * 100).toFixed(1)}% ${tierBadge(t.authority_tier)}`;
+  document.getElementById('telPieBar').style.width = `${Math.min(100, Math.max(2, t.p_correct * 100))}%`;
+  const kv = t.kv_cache_hit ? `HIT (${t.cached_prefix_tokens} tok)` : 'MISS';
+  const synth = t.t2l_synthesis_s > 0 ? ` · T2L ${t.t2l_synthesis_s}s` : '';
+  document.getElementById('telPerf').textContent = `KV ${kv} · route ${t.route_latency_ms}ms · TTFT ${t.ttft_ms}ms · ${t.decode_tok_per_s} tok/s${synth}`;
+}
+
+async function sendPrompt() {
+  const prompt = document.getElementById('promptInput').value.trim();
+  if (!prompt) return;
+  const btn = document.getElementById('sendBtn');
+  btn.disabled = true;
+
+  const log = document.getElementById('chatLog');
+  const uDiv = document.createElement('div');
+  uDiv.className = 'msg user';
+  uDiv.textContent = prompt;
+  log.appendChild(uDiv);
+
+  const aDiv = document.createElement('div');
+  aDiv.className = 'msg assistant';
+  aDiv.textContent = '...';
+  log.appendChild(aDiv);
+  log.scrollTop = log.scrollHeight;
+
+  const messages = [];
+  if (document.getElementById('optPrefix').checked) {
+    messages.push({ role: 'system', content: SHARED_SYSTEM });
+  }
+  messages.push({ role: 'user', content: prompt });
+
+  const stream = document.getElementById('optStream').checked;
+  const payload = {
+    model: 'qt314-router',
+    messages,
+    max_tokens: parseInt(document.getElementById('optMaxTok').value || '160', 10),
+    temperature: 0.2,
+    stream,
+    qt314: {
+      allow_merge: document.getElementById('optMerge').checked,
+      allow_t2l: document.getElementById('optT2l').checked,
+      enable_prefix_cache: document.getElementById('optPrefix').checked
+    }
+  };
+
+  try {
+    const resp = await fetch('/v1/chat/completions', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    if (!stream) {
+      const data = await resp.json();
+      aDiv.textContent = data.choices?.[0]?.message?.content || JSON.stringify(data);
+      renderTelemetry(data.qt314_telemetry);
+    } else {
+      aDiv.textContent = '';
+      const reader = resp.body.getReader();
+      const dec = new TextDecoder();
+      let buf = '';
+      while (true) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buf += dec.decode(value, { stream: true });
+        const lines = buf.split('\n\n');
+        buf = lines.pop() || '';
+        for (const line of lines) {
+          if (!line.startsWith('data: ')) continue;
+          const raw = line.slice(6).trim();
+          if (raw === '[DONE]') continue;
+          const ev = JSON.parse(raw);
+          const tok = ev.choices?.[0]?.delta?.content;
+          if (tok) { aDiv.textContent += tok; log.scrollTop = log.scrollHeight; }
+          if (ev.qt314_telemetry) renderTelemetry(ev.qt314_telemetry);
+        }
+      }
+    }
+  } catch (err) {
+    aDiv.textContent = 'Error: ' + err;
+  } finally {
+    btn.disabled = false;
+    refreshAll();
+  }
+}
+
+async function forgeAdapter() {
+  const desc = document.getElementById('synthDesc').value.trim();
+  const name = document.getElementById('synthName').value.trim() || null;
+  if (!desc) return;
+  const btn = document.getElementById('synthBtn');
+  btn.disabled = true;
+  document.getElementById('synthOut').textContent = 'Synthesizing rank-8 LoRA via SakanaAI/text-to-lora...';
+  try {
+    const r = await fetch('/v1/qt314/synthesize', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ task_description: desc, adapter_name: name })
+    });
+    const d = await r.json();
+    document.getElementById('synthOut').textContent = r.ok
+      ? `Forged ${d.adapter_name} (r=${d.rank}) in ${d.synthesis_time_s}s! Nearest: ${JSON.stringify(d.weight_space_neighbors)}`
+      : `Error: ${d.detail || JSON.stringify(d)}`;
+  } finally {
+    btn.disabled = false;
+    refreshAll();
+  }
+}
+
+async function refreshAll() {
+  try {
+    const [h, m, a] = await Promise.all([
+      fetch('/health').then(r => r.json()),
+      fetch('/v1/qt314/metrics').then(r => r.json()),
+      fetch('/v1/qt314/adapters').then(r => r.json())
+    ]);
+    const hb = document.getElementById('healthBadge');
+    hb.className = 'pill ' + (h.status === 'ok' ? 'pill-ok' : 'pill-amber');
+    const gpuTxt = h.gpu?.device_name ? `${h.gpu.device_name} · ${h.gpu.allocated_gb}GB` : (h.gpu?.mode || 'CPU');
+    hb.textContent = `${h.status.toUpperCase()} · ${gpuTxt}`;
+
+    document.getElementById('kpiReqs').textContent = m.total_requests;
+    document.getElementById('kpiKv').textContent = `${(m.kv_prefix_cache.hit_rate * 100).toFixed(1)}%`;
+    document.getElementById('kpiRoute').textContent = `${m.median_route_ms} ms`;
+    document.getElementById('kpiTtft').textContent = `${m.median_ttft_ms} ms`;
+    document.getElementById('kpiAdapters').textContent = a.adapters.length;
+    document.getElementById('kpiT2l').textContent = m.t2l_syntheses;
+
+    // Render Grassmann heatmap
+    const tbl = document.getElementById('grassmannTable');
+    const names = a.adapters;
+    const mat = a.grassmann_matrix;
+    let html = '<tr><th></th>' + names.map(n => `<th>${n}</th>`).join('') + '</tr>';
+    for (let i = 0; i < names.length; i++) {
+      html += `<tr><th>${names[i]} (r${a.ranks[names[i]]})</th>`;
+      for (let j = 0; j < names.length; j++) {
+        const v = mat[i][j];
+        const alpha = i === j ? 0.25 : Math.min(0.85, Math.max(0.06, v * 14));
+        const bg = i === j ? `rgba(56,189,248,${alpha})` : `rgba(34,197,94,${alpha})`;
+        html += `<td style="background:${bg};">${v.toFixed(4)}</td>`;
+      }
+      html += '</tr>';
+    }
+    tbl.innerHTML = html;
+
+    // Render traces
+    const tl = document.getElementById('traceList');
+    if (m.recent_traces.length) {
+      tl.innerHTML = m.recent_traces.slice(0, 12).map(tr => `
+        <div class="trace-row">
+          <div style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">
+            ${modeBadge(tr.route_mode)} <b>${tr.route_signature}</b> · ${tr.prompt_preview}
+          </div>
+          <div style="white-space:nowrap;color:var(--muted);">
+            ${tr.kv_cache_hit ? '⚡KV ' : ''}${tr.ttft_ms}ms · PIE ${(tr.p_correct*100).toFixed(0)}%
+          </div>
+        </div>
+      `).join('');
+    }
+  } catch (e) { console.error(e); }
+}
+
+refreshAll();
+setInterval(refreshAll, 5000);
+</script>
+</body>
+</html>

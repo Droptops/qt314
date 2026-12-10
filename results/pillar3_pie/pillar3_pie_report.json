@@ -1,0 +1,146 @@
+{
+  "preregistration_sha256": "b48802635158ecc45f1614872ad7c4eb951199ff722fd1afd664b005cab107b7",
+  "calibration_fit": {
+    "temperature": 5.8533,
+    "bias": 2.1985
+  },
+  "frozen_kill_threshold_C": 0.4,
+  "table_8_1_shadow_runs": {
+    "game24": {
+      "self_judge": {
+        "decisions": 1150,
+        "would_be_kill_share_k": 0.0661,
+        "false_kill_rate_branch_f": 0.0,
+        "fatal_kill_rate_state_f_fatal": 0.0,
+        "calibration_error_ece": 0.8867,
+        "mean_subtree_tokens_T": 57.3,
+        "expected_saving_S_tokens": -20.22
+      },
+      "calibrated_pruner": {
+        "decisions": 1150,
+        "would_be_kill_share_k": 1.0,
+        "false_kill_rate_branch_f": 0.047,
+        "fatal_kill_rate_state_f_fatal": 1.0,
+        "calibration_error_ece": 0.0223,
+        "mean_subtree_tokens_T": 80.8,
+        "expected_saving_S_tokens": 74.1
+      }
+    },
+    "mini_crosswords": {
+      "self_judge": {
+        "decisions": 142,
+        "would_be_kill_share_k": 0.0,
+        "false_kill_rate_branch_f": 0.0,
+        "fatal_kill_rate_state_f_fatal": 0.0,
+        "calibration_error_ece": 0.9577,
+        "mean_subtree_tokens_T": 0.0,
+        "expected_saving_S_tokens": -24.0
+      },
+      "calibrated_pruner": {
+        "decisions": 142,
+        "would_be_kill_share_k": 1.0,
+        "false_kill_rate_branch_f": 0.0423,
+        "fatal_kill_rate_state_f_fatal": 1.0,
+        "calibration_error_ece": 0.2071,
+        "mean_subtree_tokens_T": 50.4,
+        "expected_saving_S_tokens": 46.17
+      }
+    }
+  },
+  "table_8_2_scored_runs": {
+    "game24": {
+      "A": {
+        "condition": "A",
+        "n_puzzles": 30,
+        "solved": 6,
+        "solve_rate": 0.2,
+        "total_tokens": 508,
+        "tokens_per_solve": 84.7,
+        "tokens_per_puzzle": 16.9,
+        "wall_s_per_puzzle": 1.49
+      },
+      "U": {
+        "condition": "U",
+        "n_puzzles": 30,
+        "solved": 2,
+        "solve_rate": 0.0667,
+        "total_tokens": 14905,
+        "tokens_per_solve": 7452.5,
+        "tokens_per_puzzle": 496.8,
+        "wall_s_per_puzzle": 52.07
+      },
+      "B": {
+        "condition": "B",
+        "n_puzzles": 30,
+        "solved": 4,
+        "solve_rate": 0.1333,
+        "total_tokens": 21829,
+        "tokens_per_solve": 5457.2,
+        "tokens_per_puzzle": 727.6,
+        "wall_s_per_puzzle": 51.64
+      },
+      "C": {
+        "condition": "C",
+        "n_puzzles": 30,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "total_tokens": 1355,
+        "tokens_per_solve": -1.0,
+        "tokens_per_puzzle": 45.2,
+        "wall_s_per_puzzle": 4.03
+      }
+    },
+    "mini_crosswords": {
+      "A": {
+        "condition": "A",
+        "n_puzzles": 12,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "mean_row_acc": 0.0,
+        "total_tokens": 768,
+        "tokens_per_puzzle": 64.0,
+        "wall_s_per_puzzle": 5.66
+      },
+      "U": {
+        "condition": "U",
+        "n_puzzles": 12,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "mean_row_acc": 0.0167,
+        "total_tokens": 1881,
+        "tokens_per_puzzle": 156.8,
+        "wall_s_per_puzzle": 16.44
+      },
+      "B": {
+        "condition": "B",
+        "n_puzzles": 12,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "mean_row_acc": 0.05,
+        "total_tokens": 2772,
+        "tokens_per_puzzle": 231.0,
+        "wall_s_per_puzzle": 16.56
+      },
+      "C": {
+        "condition": "C",
+        "n_puzzles": 12,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "mean_row_acc": 0.0667,
+        "total_tokens": 1742,
+        "tokens_per_puzzle": 145.2,
+        "wall_s_per_puzzle": 13.76
+      }
+    }
+  },
+  "table_8_3_hypotheses": {
+    "H1_token_reduction_pct_vs_U_game24": 90.9,
+    "H1_verdict": "PASS",
+    "H2_solve_rate_drop_pts_game24": 6.67,
+    "H2_verdict": "KILLED",
+    "H3_pruner_ece": 0.0223,
+    "H3_self_judge_ece": 0.8867,
+    "H3_verdict": "PASS"
+  },
+  "ledger_entries": 3687
+}

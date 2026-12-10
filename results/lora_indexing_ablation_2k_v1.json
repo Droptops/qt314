@@ -1,0 +1,25 @@
+{
+  "checkpoint": "/home/droptops/qt314/runs/qwen4_theta_1.5b_h100/final",
+  "n_adapters": 6,
+  "n_pairs": 15,
+  "baselines": {
+    "grassmann_vs_cone_rho": 0.9179,
+    "deltaW_cos_vs_cone_rho": 0.9143
+  },
+  "qwen4_theta_raw_encode": {
+    "sim_min": 0.999987,
+    "sim_max": 0.999999,
+    "sim_spread": 1.3e-05,
+    "vs_grassmann_rho": 0.1071,
+    "vs_deltaW_rho": -0.1464,
+    "vs_cone_rho": 0.0179
+  },
+  "qwen4_theta_glr_encode_delta": {
+    "sim_min": -0.764938,
+    "sim_max": 0.791466,
+    "sim_spread": 1.556403,
+    "vs_grassmann_rho": 0.1214,
+    "vs_deltaW_rho": 0.1643,
+    "vs_cone_rho": 0.1643
+  }
+}

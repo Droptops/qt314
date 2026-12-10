@@ -1,0 +1,643 @@
+{
+  "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+  "macro_summary": {
+    "base_8eval_mean": 0.4812,
+    "unified_8eval_mean": 0.5979,
+    "base_6inlib_mean": 0.4861,
+    "unified_6inlib_mean": 0.6139,
+    "base_2unseen_mean": 0.4667,
+    "unified_2unseen_mean": 0.55
+  },
+  "per_eval_results": [
+    {
+      "eval": "gsm8k",
+      "in_library": true,
+      "n_test": 60,
+      "base_acc": 0.0667,
+      "unified_router_acc": 0.3,
+      "delta_vs_base": 0.2333,
+      "dominant_mode": "CONE_SINGLE",
+      "mode_breakdown": {
+        "CONE_SINGLE": 55,
+        "T2L_SYNTHESIZED_HOT_INSERT": 3,
+        "BASE_FACTUAL_FALLBACK": 1,
+        "T2L_CACHE_HIT": 1
+      },
+      "median_route_ms": 0.319
+    },
+    {
+      "eval": "arc_c",
+      "in_library": true,
+      "n_test": 60,
+      "base_acc": 0.6,
+      "unified_router_acc": 0.7667,
+      "delta_vs_base": 0.1667,
+      "dominant_mode": "CONE_TOP2_MERGE",
+      "mode_breakdown": {
+        "CONE_TOP2_MERGE": 51,
+        "BASE_FACTUAL_FALLBACK": 8,
+        "CONE_SINGLE": 1
+      },
+      "median_route_ms": 0.301
+    },
+    {
+      "eval": "boolq",
+      "in_library": true,
+      "n_test": 60,
+      "base_acc": 0.7833,
+      "unified_router_acc": 0.8167,
+      "delta_vs_base": 0.0333,
+      "dominant_mode": "CONE_SINGLE",
+      "mode_breakdown": {
+        "CONE_SINGLE": 42,
+        "BASE_FACTUAL_FALLBACK": 7,
+        "CONE_TOP2_MERGE": 11
+      },
+      "median_route_ms": 0.299
+    },
+    {
+      "eval": "hellaswag",
+      "in_library": true,
+      "n_test": 60,
+      "base_acc": 0.4333,
+      "unified_router_acc": 0.6,
+      "delta_vs_base": 0.1667,
+      "dominant_mode": "CONE_SINGLE",
+      "mode_breakdown": {
+        "CONE_SINGLE": 41,
+        "BASE_FACTUAL_FALLBACK": 5,
+        "CONE_TOP2_MERGE": 14
+      },
+      "median_route_ms": 0.306
+    },
+    {
+      "eval": "csqa",
+      "in_library": true,
+      "n_test": 60,
+      "base_acc": 0.55,
+      "unified_router_acc": 0.7,
+      "delta_vs_base": 0.15,
+      "dominant_mode": "CONE_TOP2_MERGE",
+      "mode_breakdown": {
+        "BASE_FACTUAL_FALLBACK": 5,
+        "CONE_TOP2_MERGE": 39,
+        "CONE_SINGLE": 16
+      },
+      "median_route_ms": 0.305
+    },
+    {
+      "eval": "mmlu",
+      "in_library": true,
+      "n_test": 60,
+      "base_acc": 0.4833,
+      "unified_router_acc": 0.5,
+      "delta_vs_base": 0.0167,
+      "dominant_mode": "BASE_FACTUAL_FALLBACK",
+      "mode_breakdown": {
+        "CONE_TOP2_MERGE": 22,
+        "BASE_FACTUAL_FALLBACK": 33,
+        "T2L_SYNTHESIZED_HOT_INSERT": 1,
+        "T2L_CACHE_HIT": 3,
+        "CONE_SINGLE": 1
+      },
+      "median_route_ms": 0.066
+    },
+    {
+      "eval": "triviaqa",
+      "in_library": false,
+      "n_test": 60,
+      "base_acc": 0.65,
+      "unified_router_acc": 0.65,
+      "delta_vs_base": 0.0,
+      "dominant_mode": "BASE_FACTUAL_FALLBACK",
+      "mode_breakdown": {
+        "BASE_FACTUAL_FALLBACK": 60
+      },
+      "median_route_ms": 0.058
+    },
+    {
+      "eval": "mbpp",
+      "in_library": false,
+      "n_test": 60,
+      "base_acc": 0.2833,
+      "unified_router_acc": 0.45,
+      "delta_vs_base": 0.1667,
+      "dominant_mode": "T2L_CACHE_HIT",
+      "mode_breakdown": {
+        "T2L_SYNTHESIZED_HOT_INSERT": 1,
+        "T2L_CACHE_HIT": 59
+      },
+      "median_route_ms": 0.069
+    }
+  ],
+  "route_mode_counts": {
+    "CONE_SINGLE": 156,
+    "T2L_SYNTHESIZED_HOT_INSERT": 5,
+    "BASE_FACTUAL_FALLBACK": 119,
+    "T2L_CACHE_HIT": 63,
+    "CONE_TOP2_MERGE": 137
+  },
+  "procedural_gate_accuracy": {
+    "mbpp_procedural_rate": 1.0,
+    "triviaqa_factual_rate": 1.0
+  },
+  "t2l_hot_insert_telemetry": [
+    {
+      "trigger_eval": "gsm8k",
+      "trigger_idx": 13,
+      "adapter_name": "t2l_proc_1",
+      "synthesis_time_s": 8.82,
+      "weight_space_neighbors": [
+        {
+          "adapter": "arc_c",
+          "grassmann": 0.00785,
+          "deltaW_cos": 1e-05
+        },
+        {
+          "adapter": "gsm8k",
+          "grassmann": 0.00778,
+          "deltaW_cos": 0.00011
+        },
+        {
+          "adapter": "hellaswag",
+          "grassmann": 0.00776,
+          "deltaW_cos": 0.00012
+        }
+      ]
+    },
+    {
+      "trigger_eval": "gsm8k",
+      "trigger_idx": 30,
+      "adapter_name": "t2l_proc_2",
+      "synthesis_time_s": 9.22,
+      "weight_space_neighbors": [
+        {
+          "adapter": "t2l_proc_1",
+          "grassmann": 1.0,
+          "deltaW_cos": 1.0
+        },
+        {
+          "adapter": "arc_c",
+          "grassmann": 0.00785,
+          "deltaW_cos": 1e-05
+        },
+        {
+          "adapter": "gsm8k",
+          "grassmann": 0.00778,
+          "deltaW_cos": 0.00011
+        }
+      ]
+    },
+    {
+      "trigger_eval": "gsm8k",
+      "trigger_idx": 38,
+      "adapter_name": "t2l_proc_3",
+      "synthesis_time_s": 9.22,
+      "weight_space_neighbors": [
+        {
+          "adapter": "t2l_proc_1",
+          "grassmann": 1.0,
+          "deltaW_cos": 1.0
+        },
+        {
+          "adapter": "t2l_proc_2",
+          "grassmann": 1.0,
+          "deltaW_cos": 1.0
+        },
+        {
+          "adapter": "arc_c",
+          "grassmann": 0.00785,
+          "deltaW_cos": 1e-05
+        }
+      ]
+    },
+    {
+      "trigger_eval": "mmlu",
+      "trigger_idx": 2,
+      "adapter_name": "t2l_proc_4",
+      "synthesis_time_s": 8.04,
+      "weight_space_neighbors": [
+        {
+          "adapter": "t2l_proc_1",
+          "grassmann": 1.0,
+          "deltaW_cos": 1.0
+        },
+        {
+          "adapter": "t2l_proc_2",
+          "grassmann": 1.0,
+          "deltaW_cos": 1.0
+        },
+        {
+          "adapter": "t2l_proc_3",
+          "grassmann": 1.0,
+          "deltaW_cos": 1.0
+        }
+      ]
+    },
+    {
+      "trigger_eval": "mbpp",
+      "trigger_idx": 0,
+      "adapter_name": "t2l_proc_5",
+      "synthesis_time_s": 7.88,
+      "weight_space_neighbors": [
+        {
+          "adapter": "t2l_proc_1",
+          "grassmann": 1.0,
+          "deltaW_cos": 1.0
+        },
+        {
+          "adapter": "t2l_proc_2",
+          "grassmann": 1.0,
+          "deltaW_cos": 1.0
+        },
+        {
+          "adapter": "t2l_proc_3",
+          "grassmann": 1.0,
+          "deltaW_cos": 1.0
+        }
+      ]
+    }
+  ],
+  "pie_verifier_fit": {
+    "weights": {
+      "centroid_cos": 0.4136,
+      "knn_cos": 0.2599,
+      "contrastive_margin": 6.0963,
+      "grassmann_compat": -0.0022,
+      "base_entropy": -0.9565
+    },
+    "tau_high_conf": 0.6907,
+    "tau_abstain": 0.5042
+  },
+  "pie_selective_tiers": {
+    "HIGH_CONF_SERVE": {
+      "count": 46,
+      "coverage": 0.0958,
+      "accuracy": 0.8261
+    },
+    "STANDARD_SERVE": {
+      "count": 365,
+      "coverage": 0.7604,
+      "accuracy": 0.5973
+    },
+    "ABSTAIN_OR_ESCALATE": {
+      "count": 69,
+      "coverage": 0.1437,
+      "accuracy": 0.4493
+    }
+  },
+  "pie_verifier_auc_on_unified": 0.6508,
+  "coverage_accuracy_curve": [
+    {
+      "coverage": 0.1,
+      "unified_verifier_acc": 0.6875
+    },
+    {
+      "coverage": 0.25,
+      "unified_verifier_acc": 0.6833
+    },
+    {
+      "coverage": 0.5,
+      "unified_verifier_acc": 0.7375
+    },
+    {
+      "coverage": 0.75,
+      "unified_verifier_acc": 0.6528
+    },
+    {
+      "coverage": 1.0,
+      "unified_verifier_acc": 0.5979
+    }
+  ],
+  "kv_prefix_cache_grouped_benchmark": {
+    "n_requests": 24,
+    "n_adapters": 6,
+    "prefix_tokens": 777,
+    "uncached_base_ttft_ms": 201.58,
+    "cached_base_ttft_ms": 87.42,
+    "naive_interleaved_6lora_ttft_ms": 313.45,
+    "naive_interleaved_hit_rate": 0.0,
+    "adapter_grouped_6lora_ttft_ms": 142.21,
+    "adapter_grouped_hit_rate": 0.75,
+    "grouped_vs_interleaved_speedup_x": 2.2,
+    "grouped_vs_uncached_speedup_x": 1.42
+  },
+  "final_weight_space_index": {
+    "adapters": [
+      "gsm8k",
+      "arc_c",
+      "boolq",
+      "hellaswag",
+      "csqa",
+      "mmlu",
+      "t2l_proc_1",
+      "t2l_proc_2",
+      "t2l_proc_3",
+      "t2l_proc_4",
+      "t2l_proc_5"
+    ],
+    "ranks": {
+      "gsm8k": 16,
+      "arc_c": 16,
+      "boolq": 16,
+      "hellaswag": 16,
+      "csqa": 16,
+      "mmlu": 16,
+      "t2l_proc_1": 8,
+      "t2l_proc_2": 8,
+      "t2l_proc_3": 8,
+      "t2l_proc_4": 8,
+      "t2l_proc_5": 8
+    },
+    "grassmann_matrix": [
+      [
+        1.0,
+        0.01917,
+        0.019,
+        0.01929,
+        0.0186,
+        0.01868,
+        0.00778,
+        0.00778,
+        0.00778,
+        0.00778,
+        0.00778
+      ],
+      [
+        0.01917,
+        1.0,
+        0.02985,
+        0.04424,
+        0.04607,
+        0.04534,
+        0.00785,
+        0.00785,
+        0.00785,
+        0.00785,
+        0.00785
+      ],
+      [
+        0.019,
+        0.02985,
+        1.0,
+        0.02869,
+        0.02913,
+        0.02808,
+        0.00761,
+        0.00761,
+        0.00761,
+        0.00761,
+        0.00761
+      ],
+      [
+        0.01929,
+        0.04424,
+        0.02869,
+        1.0,
+        0.04277,
+        0.04404,
+        0.00776,
+        0.00776,
+        0.00776,
+        0.00776,
+        0.00776
+      ],
+      [
+        0.0186,
+        0.04607,
+        0.02913,
+        0.04277,
+        1.0,
+        0.04065,
+        0.00761,
+        0.00761,
+        0.00761,
+        0.00761,
+        0.00761
+      ],
+      [
+        0.01868,
+        0.04534,
+        0.02808,
+        0.04404,
+        0.04065,
+        1.0,
+        0.00763,
+        0.00763,
+        0.00763,
+        0.00763,
+        0.00763
+      ],
+      [
+        0.00778,
+        0.00785,
+        0.00761,
+        0.00776,
+        0.00761,
+        0.00763,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.00778,
+        0.00785,
+        0.00761,
+        0.00776,
+        0.00761,
+        0.00763,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.00778,
+        0.00785,
+        0.00761,
+        0.00776,
+        0.00761,
+        0.00763,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.00778,
+        0.00785,
+        0.00761,
+        0.00776,
+        0.00761,
+        0.00763,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.00778,
+        0.00785,
+        0.00761,
+        0.00776,
+        0.00761,
+        0.00763,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "deltaW_cos_matrix": [
+      [
+        1.0,
+        0.00291,
+        0.00273,
+        0.00265,
+        0.00266,
+        0.00293,
+        0.00011,
+        0.00011,
+        0.00011,
+        0.00011,
+        0.00011
+      ],
+      [
+        0.00291,
+        1.0,
+        0.00587,
+        0.00933,
+        0.01217,
+        0.01228,
+        1e-05,
+        1e-05,
+        1e-05,
+        1e-05,
+        1e-05
+      ],
+      [
+        0.00273,
+        0.00587,
+        1.0,
+        0.00473,
+        0.00558,
+        0.00609,
+        -5e-05,
+        -5e-05,
+        -5e-05,
+        -5e-05,
+        -5e-05
+      ],
+      [
+        0.00265,
+        0.00933,
+        0.00473,
+        1.0,
+        0.00798,
+        0.00872,
+        0.00012,
+        0.00012,
+        0.00012,
+        0.00012,
+        0.00012
+      ],
+      [
+        0.00266,
+        0.01217,
+        0.00558,
+        0.00798,
+        1.0,
+        0.01052,
+        9e-05,
+        9e-05,
+        9e-05,
+        9e-05,
+        9e-05
+      ],
+      [
+        0.00293,
+        0.01228,
+        0.00609,
+        0.00872,
+        0.01052,
+        1.0,
+        0.00016,
+        0.00016,
+        0.00016,
+        0.00016,
+        0.00016
+      ],
+      [
+        0.00011,
+        1e-05,
+        -5e-05,
+        0.00012,
+        9e-05,
+        0.00016,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.00011,
+        1e-05,
+        -5e-05,
+        0.00012,
+        9e-05,
+        0.00016,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.00011,
+        1e-05,
+        -5e-05,
+        0.00012,
+        9e-05,
+        0.00016,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.00011,
+        1e-05,
+        -5e-05,
+        0.00012,
+        9e-05,
+        0.00016,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.00011,
+        1e-05,
+        -5e-05,
+        0.00012,
+        9e-05,
+        0.00016,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ]
+  }
+}

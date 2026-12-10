@@ -1,0 +1,9 @@
+eval,in_library,n_test,base_acc,oracle_acc,oracle_adapter,random_adapter_acc,minilm_cone_acc,centroid_cone_acc,knn_cone_acc,top2_lora_merge_acc,top2_merged_pair,arrow_acc,pie_verifier_acc,routing_acc_minilm,routing_acc_centroid,routing_acc_knn,routing_acc_arrow
+gsm8k,True,60,0.0667,0.3333,arc_c,0.2,0.3167,0.3,0.2833,0.3,gsm8k+hellaswag,0.3,0.0667,1.0,1.0,1.0,0.5
+arc_c,True,60,0.6,0.7667,csqa,0.6,0.7167,0.7333,0.75,0.7667,arc_c+mmlu,0.6167,0.65,0.9333,0.9833,0.8667,0.0167
+boolq,True,60,0.7833,0.8167,arc_c,0.7667,0.8,0.8167,0.8667,0.8167,boolq+mmlu,0.75,0.8167,1.0,1.0,1.0,0.2333
+hellaswag,True,60,0.4333,0.65,hellaswag,0.6167,0.65,0.6,0.6,0.7333,hellaswag+csqa,0.4667,0.5667,0.9667,1.0,1.0,0.1
+csqa,True,60,0.55,0.65,hellaswag,0.65,0.65,0.65,0.6,0.6167,csqa+arc_c,0.6,0.6167,0.9167,0.9167,0.9333,0.0833
+mmlu,True,60,0.4833,0.5333,arc_c,0.4833,0.45,0.4667,0.5,0.5833,arc_c+mmlu,0.4667,0.4667,0.1,0.2167,0.0833,0.15
+triviaqa,False,60,0.65,0.65,gsm8k,0.5833,0.6333,0.65,0.65,0.5833,csqa+arc_c,0.6167,0.5833,-1.0,-1.0,-1.0,-1.0
+mbpp,False,60,0.2833,0.5,gsm8k,0.4333,0.2833,0.2833,0.2833,0.55,gsm8k+arc_c,0.3667,0.2833,-1.0,-1.0,-1.0,-1.0

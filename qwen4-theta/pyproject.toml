@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwen4-theta"
+version = "0.1.0"
+description = "Qwen4-architecture Bidirectional Hybrid MoE Foundation Model for Neural Network Weights (Theta-style cVAE)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "torch>=2.4",
+    "transformers>=4.48",
+    "safetensors>=0.4",
+    "huggingface-hub>=0.24",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+data = [
+    "datasets>=3.0",
+    "torchvision>=0.19",
+    "timm>=1.0",
+    "pyarrow>=16.0",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

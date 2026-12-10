@@ -1,0 +1,6 @@
+{
+  "model": "qwen4_theta_1.5b_h100_2000step",
+  "spearman_vs_prompt_cone_overlap": 0.2357,
+  "p_prompt_cone": 0.3977,
+  "mean_offdiag_sim": 1.0
+}

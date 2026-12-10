@@ -1,0 +1,58 @@
+{
+  "checkpoint": "/home/droptops/qt314/runs/qwen4_theta_1.5b_h100_v21/final",
+  "n_adapters": 6,
+  "n_pairs": 15,
+  "max_windows": 8,
+  "baselines": {
+    "grassmann_vs_cone_rho": 0.9179,
+    "deltaW_cos_vs_cone_rho": 0.9143
+  },
+  "qwen4_theta_raw_encode": {
+    "sim_min": 1.0,
+    "sim_max": 1.0,
+    "sim_spread": 0.0,
+    "vs_grassmann_rho": 0.1871,
+    "vs_deltaW_rho": -0.0262,
+    "vs_cone_rho": 0.189
+  },
+  "qwen4_theta_glr_encode_delta_mean": {
+    "sim_min": -0.301617,
+    "sim_max": 0.972446,
+    "sim_spread": 1.274063,
+    "vs_grassmann_rho": -0.0929,
+    "vs_deltaW_rho": -0.1357,
+    "vs_cone_rho": -0.1679
+  },
+  "qwen4_theta_glr_encode_delta_flat": {
+    "sim_min": 0.346253,
+    "sim_max": 0.378523,
+    "sim_spread": 0.03227,
+    "vs_grassmann_rho": 0.2,
+    "vs_deltaW_rho": 0.2893,
+    "vs_cone_rho": 0.1
+  },
+  "qwen4_theta_glr_encode_delta_energy": {
+    "sim_min": 0.999791,
+    "sim_max": 0.999944,
+    "sim_spread": 0.000154,
+    "vs_grassmann_rho": 0.2179,
+    "vs_deltaW_rho": 0.3179,
+    "vs_cone_rho": 0.1571
+  },
+  "qwen4_theta_glr_encode_delta_gram": {
+    "sim_min": 0.994971,
+    "sim_max": 0.998752,
+    "sim_spread": 0.003781,
+    "vs_grassmann_rho": 0.2429,
+    "vs_deltaW_rho": 0.35,
+    "vs_cone_rho": 0.1964
+  },
+  "qwen4_theta_glr_encode_delta_hybrid": {
+    "sim_min": 0.997379,
+    "sim_max": 0.999345,
+    "sim_spread": 0.001967,
+    "vs_grassmann_rho": 0.2214,
+    "vs_deltaW_rho": 0.3286,
+    "vs_cone_rho": 0.1679
+  }
+}

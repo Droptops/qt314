@@ -1,0 +1,19 @@
+{
+  "c2_beam": 2,
+  "explorer_model": "Qwen/Qwen3-8B",
+  "kill_criteria": {
+    "H1_min_token_reduction_pct_vs_U": 35.0,
+    "H2_max_solve_rate_drop_pts_vs_U": 2.0,
+    "H2_max_state_f_fatal": 0.25,
+    "H3_pruner_ece_below": 0.1
+  },
+  "n_24_cal": 20,
+  "n_24_test": 30,
+  "n_cw_cal": 6,
+  "n_cw_test": 12,
+  "protocol": "QT-3.14 PIE Tier 1 v2 \u2014 State-Level Fatal-Kill Calibration Follow-Up",
+  "pruner_model": "mistralai/Mistral-7B-Instruct-v0.2",
+  "seed": 42,
+  "token_budget_24": 1200,
+  "token_budget_cw": 1800
+}

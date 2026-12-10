@@ -1,0 +1,164 @@
+# QT 3.14 — Unified Weight-Space Multi-LoRA Serving, PIE Calibrated Pruning & `Qwen4-Theta 1.5B`
+
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776ab.svg)](pyproject.toml)
+[![Weights on HF](https://img.shields.io/badge/HuggingFace-Qwen4--Theta--1.5B--v2.1-ffd21e.svg)](https://huggingface.co/Droptops/Qwen4-Theta-1.5B-v2.1)
+
+**QT 3.14** is a unified research and serving stack connecting three empirically tested pillars under strict zero-test-leakage protocols:
+
+1. **Unified Weight-Space Multi-LoRA Serving Router & OpenAI-Compatible API (`unified_router/`, `serving/`):**
+   - Exact `O(r^2 d)` gauge-invariant **Grassmann + ΔW LoRA Indexer** (`ρ = +0.918` vs behavioral cones, `< 15 ms`, zero `d_out × d_in` materialization).
+   - **Cone-of-Competence + Grassmann-Modulated Top-2 LoRA Merging** with zero-leakage **Procedural vs. Parametric-Factual out-of-cone gating** and live **`SakanaAI/text-to-lora` hot-insert** (`7.88s` forge → `0.069 ms` cache hits).
+   - **Adapter-Keyed KV Prefix Cache** recovering **`75.0%` KV cache hits** across 6 mixed LoRAs on real GPU inference (**`2.20×` faster TTFT** than interleaved multi-LoRA, **`1.42×` faster** than uncached base).
+   - Drops into any OpenAI client via `POST /v1/chat/completions` (including SSE streaming + live Mission Control HTML telemetry UI).
+2. **PIE Calibrated Cross-Family Pruning & Selective Abstention (`pillar3_pie_routing/`):**
+   - Pre-registered follow-up (`SHA-256: 3603de32...`) solving the `H2` fatal-kill problem via state-level sibling floors (`k_floor = 2`) and dev-calibrated `τ_fatal`.
+   - Passes **all 3 pre-registered hypotheses (`H1 / H2 / H3`)**: raises Game-of-24 solves **above unpruned search** (`10.0% → 16.67%`, `+6.67 pts`) while cutting tokens **`-54.44%`** (`3.66×` tokens/solve, `2.54×` wall-clock speedup, `ECE = 0.0391`).
+3. **`Qwen4-Theta 1.5B` Weight-Space Autoencoder (`qwen4-theta/`):**
+   - Hybrid **Bidirectional Gated DeltaNet** (custom DV-tiled Triton forward/backward kernels + 2×2 Block Schur Complement WY inverse) + **Bidirectional Sparse Attention** + **CUTLASS `torch._grouped_mm` Sparse MoE** (`1.52B` total / `462.5M` active, `30.3%` active).
+   - **`2.49×`** faster DGX Spark GB10 training, **`1.90×`** faster H100 inference (`42.63 ms/win` steady-state), **10/10 consecutive `[NEW BEST]`** held-out 4-zoo records (`raw R² +0.3333 → +0.3427`, `ref20 +0.3499 → +0.3608`, `gpt2 +156%`), and **`ρ = +0.7976`** global 64-model alignment with official `theta-200M`.
+
+---
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+    Q["Incoming Prompt"] --> BGE["BGE-Large Encoder"]
+    BGE --> Gate{"In-Library Cone Gate"}
+    Gate -->|"High Margin"| Single["CONE_SINGLE LoRA"]
+    Gate -->|"Boundary"| Merge["CONE_TOP2_MERGE (Grassmann-Modulated)"]
+    Gate -->|"Out-of-Cone"| OOD{"Procedural vs Factual Gate"}
+    OOD -->|"Parametric Factual"| Base["BASE_FACTUAL_FALLBACK (0.06 ms)"]
+    OOD -->|"Procedural Task"| Cache{"T2L Adapter Cache"}
+    Cache -->|"Hit"| Hit["T2L_CACHE_HIT (0.07 ms)"]
+    Cache -->|"Miss"| Synth["SakanaAI Text-to-LoRA Hot-Insert (7.9 s)"]
+    Synth --> Idx["Exact Grassmann + DeltaW Index (rho=0.918)"]
+    Single --> KV["Adapter-Keyed KV Prefix Cache (2.20x TTFT)"]
+    Merge --> KV
+    Base --> KV
+    Hit --> KV
+    Idx --> KV
+    KV --> PIE["PIE Calibrated Verifier / Pruner (ECE 0.039)"]
+    PIE --> Out["OpenAI /v1/chat/completions + PIE Authority Tier"]
+```
+
+---
+
+## Headline Verified Benchmarks
+
+### 1. Unified Multi-LoRA Serving Router (480 Prompts / 8 Benchmarks, Mistral-7B, Zero Test Leakage)
+
+| Benchmark | In-Library? | Base Acc | **QT 3.14 Router** | Δ vs Base | Dominant Route Mode | Median Route |
+|---|:-:|---:|---:|---:|---|---:|
+| `gsm8k` | Yes | `6.67%` | **`30.00%`** | **`+23.33 pts`** | `CONE_SINGLE` (`55/60`) | `0.319 ms` |
+| `arc_c` | Yes | `60.00%` | **`76.67%`** | **`+16.67 pts`** | `CONE_TOP2_MERGE` (`51/60`) | `0.301 ms` |
+| `boolq` | Yes | `78.33%` | **`81.67%`** | **`+3.33 pts`** | `CONE_SINGLE` (`42/60`) | `0.299 ms` |
+| `hellaswag` | Yes | `43.33%` | **`60.00%`** | **`+16.67 pts`** | `CONE_SINGLE` (`41/60`) | `0.306 ms` |
+| `csqa` | Yes | `55.00%` | **`70.00%`** | **`+15.00 pts`** | `CONE_TOP2_MERGE` (`39/60`) | `0.305 ms` |
+| `mmlu` | Yes | `48.33%` | **`50.00%`** | **`+1.67 pts`** | `BASE_FACTUAL_FALLBACK` (`33/60`) | `0.066 ms` |
+| `triviaqa` | **No (OOD Factual)** | `65.00%` | **`65.00%`** | **`0.00 pts`** | `BASE_FACTUAL_FALLBACK` (`60/60`) | `0.058 ms` |
+| `mbpp` | **No (OOD Procedural)** | `28.33%` | **`45.00%`** | **`+16.67 pts`** | `T2L_SYNTH` (`1`) + `T2L_CACHE_HIT` (`59`) | `0.069 ms` |
+| **Overall 8-Eval Mean** | **All 480** | **`48.12%`** | **`59.79%`** | **`+11.67 pts`** | **Zero regressions on any eval** | **`< 0.32 ms`** |
+
+- **PIE Selective Tiers (dev-fitted, `AUC = 0.6508`):** `HIGH_CONF_SERVE` **`82.61%`** (`9.6%` cov) > `STANDARD_SERVE` **`59.73%`** (`76.0%` cov) > `ABSTAIN_OR_ESCALATE` **`44.93%`** (`14.4%` cov); 50% coverage accuracy = **`73.75%`**.
+- **Real GPU Adapter-Grouped KV Prefix Cache (24 mixed 6-LoRA requests, 777-tok prefix):** `naive_interleaved_6lora 313.45 ms (0% hit)` → **`adapter_grouped_6lora 142.21 ms (75.0% hit, 2.20× speedup vs interleaved, 1.42× vs uncached base)`**.
+
+### 2. PIE Tier 1 v2 Pre-Registered Tree Search Pruning (Game of 24 `n=30`, `Qwen3-8B` + `Mistral-7B` Pruner)
+
+| Condition | Solved | Solve Rate | Total Tokens | Tok / Solve | Token Δ vs `U` | `f_fatal` | `ECE` | `H1 / H2 / H3` |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| `U` (Unpruned) | `3/30` | `10.00%` | `15,067` | `5,022.3` | `0.00%` | `0.000` | — | Reference |
+| `B` (Self-Judge) | `3/30` | `10.00%` | `21,415` | `7,138.3` | `+42.13%` | `0.000` | `0.8954` | Control |
+| `C1_v1` (Fixed `τ=0.40`) | `0/30` | `0.00%` | `1,353` | `∞` | `-91.02%` | `1.000` | `0.0391` | `PASS / KILLED / PASS` |
+| **`C2_state_floor` (`k_floor=2`)** | **`5/30`** | **`16.67%`** | **`6,899`** | **`1,379.8`** (`3.64×`) | **`-54.20%`** | **`0.143`** | **`0.0391`** | **`PASS / PASS / PASS`** |
+| **`C3_adaptive_beam`** | **`5/30`** | **`16.67%`** | **`6,863`** | **`1,372.6`** (`3.66×`) | **`-54.44%`** | **`0.143`** | **`0.0391`** | **`PASS / PASS / PASS`** |
+
+### 3. `Qwen4-Theta 1.5B` v2.1 Held-Out 4-Zoo Reconstruction & Kernel Speedups
+
+| Model / Eval | `raw R²` | `ref10 R²` | `ref20 R²` | `gpt2 raw → ref20` | H100 `ms/win` | GB10 Train Speed |
+|---|---:|---:|---:|---|---:|---:|
+| `Qwen4-Theta 1.5B` (`v1 2k`) | `+0.3333` | `+0.3441` | `+0.3499` | `+0.0210 → +0.0539` | `89.38 ms` | `702 tok/s` |
+| **`Qwen4-Theta 1.5B` (`v2.1 6k`)** | **`+0.3427`** | **`+0.3551`** | **`+0.3608`** | **`+0.0537 → +0.0836`** | **`47.06 ms` (`42.6` steady)** | **`1,747 tok/s` (`2.49×`)** |
+
+---
+
+## Honest Negative Findings & Key Systems Bugs Fixed
+
+- **Exact Analytical Grassmann Beats Neural LoRA Indexing:** Even after infinite procedural LoRA co-training lifted `Qwen4-Theta`'s second-order LoRA modes from negative to positive (`delta_gram: -0.275 → +0.350`, `delta_energy: -0.525 → +0.318` `vs_ΔW`), exact `O(r^2 d)` analytical Grassmann (`ρ = +0.9179` vs behavioral cones across 100% of all 64 adapter matrices) stays the production router's indexer.
+- **`transformers 5.x` Meta-Device `persistent=False` RoPE Bug:** `from_pretrained()` allocated `PartialRotaryEmbedding.inv_freq` via uninitialized `torch.empty`, leaving heap garbage/NaNs across all 6 full-attention layers. Fixed via lazy device-cached `_get_inv_freq(device)` and locked with a dedicated regression test in `qwen4-theta/tests/test_qwen4_theta.py`.
+- **Sign-Flip Augmentation Tradeoff on `ViT-S`:** Random weight sign-flip augmentation (`--weight-aug`) boosted held-out reconstruction `R²` and raised `ResNet18→ViT-S` separation AUC to `1.0000`, but flattened intra-ViT residual rank ordering (`swap_spearman_rho = -0.0626` vs `v1`'s `+0.7991`). See [PAPER.md](PAPER.md) and [MODEL_CARD.md](MODEL_CARD.md) for full details.
+
+---
+
+## Quickstart
+
+### 1. Run the OpenAI-Compatible Serving Server + Live Mission Control UI
+
+```bash
+pip install -e ".[serving]"
+pip install -e ./qwen4-theta
+
+# Launch on GPU (default port 8314, serves Dashboard UI at http://localhost:8314/)
+python -m serving.server \
+  --host 0.0.0.0 \
+  --port 8314 \
+  --routing-dir results/pillar3_routing
+
+# Or test zero-GPU mock mode immediately:
+python -m serving.server --mock --port 8314
+```
+
+Point any OpenAI SDK client at it:
+
+```python
+from openai import OpenAI
+
+client = OpenAI(base_url="http://localhost:8314/v1", api_key="qt314")
+resp = client.chat.completions.create(
+    model="qt314-router",
+    messages=[{"role": "user", "content": "Janet's ducks lay 16 eggs per day..."}],
+    max_tokens=160,
+)
+print(resp.choices[0].message.content)
+```
+
+### 2. Run the Full Verification Suite
+
+```bash
+pytest -q tests/test_serving_api.py qwen4-theta/tests/test_qwen4_theta.py
+python tests/live_smoke_test.py --base-url http://localhost:8314
+```
+
+### 3. Load `Qwen4-Theta-1.5B-v2.1` Weights
+
+```python
+import torch
+from qwen4_theta import Qwen4ThetaModel
+
+model = Qwen4ThetaModel.from_pretrained("Droptops/Qwen4-Theta-1.5B-v2.1").to("cuda", dtype=torch.bfloat16).eval()
+```
+
+---
+
+## Repository Layout
+
+- `serving/` — OpenAI-compatible FastAPI engine (`server.py`, `engine.py`, `schemas.py`, `dashboard.html`, `launch_spark_server.sh`)
+- `unified_router/` — `O(r^2 d)` Grassmann indexer, zero-leakage procedural vs. factual gate, `QT314UnifiedRouter`, and 8-benchmark evaluator
+- `pillar3_pie_routing/` — Pre-registered PIE Tier 1 v1/v2 search pruning harnesses and Pillar 3B cone routing
+- `qwen4-theta/` — `Qwen4-Theta 1.5B` model package, custom Triton DeltaNet + CUTLASS `grouped_mm` MoE kernels, Muon+AdamW DDP trainer, and 17-test suite
+- `pillar1_benchmark/`, `pillar2_blindspots_range/` — 11-model head-to-head and Pillar 2 range-expansion evaluation scripts
+- `results/` — Verified JSON/CSV outputs, pre-registration SHA-256 digests, and training metrics logs
+- `PAPER.md` — Full technical report & experimental write-up
+- `MODEL_CARD.md` — Hugging Face model card for `Qwen4-Theta-1.5B-v2.1`
+
+## Citation
+
+```bibtex
+@misc{qt314_2026,
+  title  = {QT 3.14: Unified Weight-Space Multi-LoRA Serving, Calibrated Cross-Family Pruning, and Linear-Attention Weight Autoencoding},
+  author = {Droptops},
+  year   = {2026},
+  url    = {https://github.com/Droptops/qt314}
+}
+```

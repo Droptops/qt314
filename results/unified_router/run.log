@@ -1,0 +1,116 @@
+=== [Init] Loading BGE-large Embedder, Grassmann Weight Indexer & T2L Hypernetwork ===
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 11751.11it/s]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 697.54it/s]
+[Index] Registered 6 LoRAs in Grassmann Weight Indexer
+  gsm8k      nearest in weight space: [{'adapter': 'hellaswag', 'grassmann': 0.01929, 'deltaW_cos': 0.00265}, {'adapter': 'arc_c', 'grassmann': 0.01917, 'deltaW_cos': 0.00291}]
+  arc_c      nearest in weight space: [{'adapter': 'csqa', 'grassmann': 0.04607, 'deltaW_cos': 0.01217}, {'adapter': 'mmlu', 'grassmann': 0.04534, 'deltaW_cos': 0.01228}]
+  boolq      nearest in weight space: [{'adapter': 'arc_c', 'grassmann': 0.02985, 'deltaW_cos': 0.00587}, {'adapter': 'csqa', 'grassmann': 0.02913, 'deltaW_cos': 0.00558}]
+  hellaswag  nearest in weight space: [{'adapter': 'arc_c', 'grassmann': 0.04424, 'deltaW_cos': 0.00933}, {'adapter': 'mmlu', 'grassmann': 0.04404, 'deltaW_cos': 0.00872}]
+  csqa       nearest in weight space: [{'adapter': 'arc_c', 'grassmann': 0.04607, 'deltaW_cos': 0.01217}, {'adapter': 'hellaswag', 'grassmann': 0.04277, 'deltaW_cos': 0.00798}]
+  mmlu       nearest in weight space: [{'adapter': 'arc_c', 'grassmann': 0.04534, 'deltaW_cos': 0.01228}, {'adapter': 'hellaswag', 'grassmann': 0.04404, 'deltaW_cos': 0.00872}]
+
+=== [Step 1] Loading Exact Pillar 3B Dev & Held-Out Test Splits ===
+Ignoring part of dataset_info from the dataset card: The `splits` field in YAML is malformed or missing the name/num_examples/num_bytes fields
+Ignoring part of dataset_info from the dataset card: The `splits` field in YAML is malformed or missing the name/num_examples/num_bytes fields
+Ignoring part of dataset_info from the dataset card: The `splits` field in YAML is malformed or missing the name/num_examples/num_bytes fields
+Ignoring part of dataset_info from the dataset card: The `splits` field in YAML is malformed or missing the name/num_examples/num_bytes fields
+
+=== [Step 2] Loading mistralai/Mistral-7B-Instruct-v0.2 on GPU ===
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 13255.53it/s]
+
+=== [Step 3] Running REAL GPU Adapter-Grouped KV Prefix Cache Benchmark ===
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/home/droptops/theta/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py:1794: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `MistralForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+{
+  "n_requests": 24,
+  "n_adapters": 6,
+  "prefix_tokens": 777,
+  "uncached_base_ttft_ms": 201.58,
+  "cached_base_ttft_ms": 87.42,
+  "naive_interleaved_6lora_ttft_ms": 313.45,
+  "naive_interleaved_hit_rate": 0.0,
+  "adapter_grouped_6lora_ttft_ms": 142.21,
+  "adapter_grouped_hit_rate": 0.75,
+  "grouped_vs_interleaved_speedup_x": 2.2,
+  "grouped_vs_uncached_speedup_x": 1.42
+}
+
+=== [Step 4] Evaluating Base Model & Fitting PIE Verifier on Dev Split ===
+  [Base] gsm8k      test acc =   6.7%
+  [Base] arc_c      test acc =  60.0%
+  [Base] boolq      test acc =  78.3%
+  [Base] hellaswag  test acc =  43.3%
+  [Base] csqa       test acc =  55.0%
+  [Base] mmlu       test acc =  48.3%
+  [Base] triviaqa   test acc =  65.0%
+  [Base] mbpp       test acc =  28.3%
+[PIE Verifier] Fitted on 480 dev outcomes: {'weights': {'centroid_cos': 0.4136, 'knn_cos': 0.2599, 'contrastive_margin': 6.0963, 'grassmann_compat': -0.0022, 'base_entropy': -0.9565}, 'tau_high_conf': 0.6907, 'tau_abstain': 0.5042}
+
+=== [Step 5] Routing All 480 Held-Out Test Prompts (incl. Live T2L Hot-Insert on Unseen Procedural!) ===
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/268 [00:00<?, ?it/s]Loading weights: 100%|██████████| 268/268 [00:00<00:00, 4588.75it/s]
+Loading weights:   0%|          | 0/268 [00:00<?, ?it/s]Loading weights: 100%|██████████| 268/268 [00:00<00:00, 9186.61it/s]
+Loading weights:   0%|          | 0/268 [00:00<?, ?it/s]Loading weights: 100%|██████████| 268/268 [00:00<00:00, 6022.52it/s]
+  [Route gsm8k     ] modes={'CONE_SINGLE': 55, 'T2L_SYNTHESIZED_HOT_INSERT': 3, 'BASE_FACTUAL_FALLBACK': 1, 'T2L_CACHE_HIT': 1} | median_lat=0.32ms
+  [Route arc_c     ] modes={'CONE_TOP2_MERGE': 51, 'BASE_FACTUAL_FALLBACK': 8, 'CONE_SINGLE': 1} | median_lat=0.30ms
+  [Route boolq     ] modes={'CONE_SINGLE': 42, 'BASE_FACTUAL_FALLBACK': 7, 'CONE_TOP2_MERGE': 11} | median_lat=0.30ms
+  [Route hellaswag ] modes={'CONE_SINGLE': 41, 'BASE_FACTUAL_FALLBACK': 5, 'CONE_TOP2_MERGE': 14} | median_lat=0.31ms
+  [Route csqa      ] modes={'BASE_FACTUAL_FALLBACK': 5, 'CONE_TOP2_MERGE': 39, 'CONE_SINGLE': 16} | median_lat=0.30ms
+Loading weights:   0%|          | 0/268 [00:00<?, ?it/s]Loading weights: 100%|██████████| 268/268 [00:00<00:00, 8112.31it/s]
+  [Route mmlu      ] modes={'CONE_TOP2_MERGE': 22, 'BASE_FACTUAL_FALLBACK': 33, 'T2L_SYNTHESIZED_HOT_INSERT': 1, 'T2L_CACHE_HIT': 3, 'CONE_SINGLE': 1} | median_lat=0.07ms
+  [Route triviaqa  ] modes={'BASE_FACTUAL_FALLBACK': 60} | median_lat=0.06ms
+Loading weights:   0%|          | 0/268 [00:00<?, ?it/s]Loading weights: 100%|██████████| 268/268 [00:00<00:00, 11009.00it/s]
+  [Route mbpp      ] modes={'T2L_SYNTHESIZED_HOT_INSERT': 1, 'T2L_CACHE_HIT': 59} | median_lat=0.07ms
+
+=== [Step 6] Executing All 480 Routed Decisions on Mistral-7B GPU (Grouped by Route Signature) ===
+  Grouped 480 requests into 36 unique adapter execution groups.
+  [Unified] gsm8k      | base=  6.7% -> unified= 30.0% (+23.3 pts) | mode=CONE_SINGLE
+  [Unified] arc_c      | base= 60.0% -> unified= 76.7% (+16.7 pts) | mode=CONE_TOP2_MERGE
+  [Unified] boolq      | base= 78.3% -> unified= 81.7% ( +3.3 pts) | mode=CONE_SINGLE
+  [Unified] hellaswag  | base= 43.3% -> unified= 60.0% (+16.7 pts) | mode=CONE_SINGLE
+  [Unified] csqa       | base= 55.0% -> unified= 70.0% (+15.0 pts) | mode=CONE_TOP2_MERGE
+  [Unified] mmlu       | base= 48.3% -> unified= 50.0% ( +1.7 pts) | mode=BASE_FACTUAL_FALLBACK
+  [Unified] triviaqa   | base= 65.0% -> unified= 65.0% ( +0.0 pts) | mode=BASE_FACTUAL_FALLBACK
+  [Unified] mbpp       | base= 28.3% -> unified= 45.0% (+16.7 pts) | mode=T2L_CACHE_HIT
+
+=== QT 3.14 Unified Serving Router Summary ===
+{
+  "base_8eval_mean": 0.4812,
+  "unified_8eval_mean": 0.5979,
+  "base_6inlib_mean": 0.4861,
+  "unified_6inlib_mean": 0.6139,
+  "base_2unseen_mean": 0.4667,
+  "unified_2unseen_mean": 0.55
+}
+{
+  "HIGH_CONF_SERVE": {
+    "count": 46,
+    "coverage": 0.0958,
+    "accuracy": 0.8261
+  },
+  "STANDARD_SERVE": {
+    "count": 365,
+    "coverage": 0.7604,
+    "accuracy": 0.5973
+  },
+  "ABSTAIN_OR_ESCALATE": {
+    "count": 69,
+    "coverage": 0.1437,
+    "accuracy": 0.4493
+  }
+}
+{
+  "n_requests": 24,
+  "n_adapters": 6,
+  "prefix_tokens": 777,
+  "uncached_base_ttft_ms": 201.58,
+  "cached_base_ttft_ms": 87.42,
+  "naive_interleaved_6lora_ttft_ms": 313.45,
+  "naive_interleaved_hit_rate": 0.0,
+  "adapter_grouped_6lora_ttft_ms": 142.21,
+  "adapter_grouped_hit_rate": 0.75,
+  "grouped_vs_interleaved_speedup_x": 2.2,
+  "grouped_vs_uncached_speedup_x": 1.42
+}
+[Saved] /home/droptops/qt314/results/unified_router/unified_router_report.json
