@@ -1,24 +1,25 @@
-# QT 3.14: Unified Multi-LoRA Serving, State-Level Calibrated Tree Pruning, Linear-Attention Weight Autoencoding, and Cross-Family PIE Coding Agents
+# QT 3.14: Unified Weight-Space Multi-LoRA Serving, State-Level Calibrated Tree Pruning, and Linear-Attention Weight Autoencoding
 
 **Author:** Droptops Research  
 **Date:** December 2026  
 **Code:** [github.com/Droptops/qt314](https://github.com/Droptops/qt314)  
 **Weights:** [huggingface.co/Droptops/Qwen4-Theta-1.5B-v2.1](https://huggingface.co/Droptops/Qwen4-Theta-1.5B-v2.1)  
-**Agent Card:** [AGENT_CARD.md](AGENT_CARD.md)  
+**Spun-Out PIE Coding Agent (`QT-Fusion v3`):** [github.com/Droptops/qt-fusion](https://github.com/Droptops/qt-fusion)  
 **License:** Apache-2.0
 
 ---
 
 ## Abstract
 
-Serving specialized low-rank adapters (LoRAs), verifying autonomous coding agents, and indexing checkpoints in parameter space are typically built as disconnected engineering stacks. We present **QT 3.14 (v3.0)**, an end-to-end research, serving, and agentic systems stack evaluated under strict zero-leakage protocols and pre-registered falsification criteria across four tightly linked contributions:
+Serving specialized low-rank adapters (LoRAs) alongside adaptive test-time reasoning typically treats routing, adapter synthesis, KV cache scheduling, output calibration, and neural weight-space indexing as disconnected engineering problems. We present **QT 3.14**, an end-to-end research and serving stack evaluated under strict zero-leakage protocols and pre-registered falsification criteria across three tightly linked contributions (plus a spun-out cross-family coding agent applying PIE verification at [github.com/Droptops/qt-fusion](https://github.com/Droptops/qt-fusion)):
 
 1. **State-Level Calibrated Cross-Family Pruning (PIE v2).** We identify why naive branch-level confidence thresholds suffer catastrophic search collapse (`f_fatal = 1.000`, `0/30` solved) under high dead-branch base rates (`92.75%`), and introduce **state-level fatal-kill calibration** (`k_floor = 2` surviving siblings per state, dev-calibrated state-level fatal-kill bound `τ_fatal`). On Game of 24 (`n = 30`, SHA-256 pre-registered), `Qwen3-8B` guided by a Platt-calibrated `Mistral-7B-Instruct-v0.2` pruner (`ECE = 0.0391`, `22.9×` better than self-judge `0.8954`) raises solve rate **above unpruned search** (`10.00% → 16.67%`, `+6.67 pts`) while reducing token consumption by **`54.44%`** (`3.66×` tokens per solve, `2.54×` wall-clock speedup), passing all three pre-registered gates (`H1 / H2 / H3`). On Mini-Crosswords (`n = 12`), the pruner attains `ranking_auc_dead = 0.9782` and improves row accuracy `3.5×` (`3.33% → 11.67%`).
 2. **Unified Weight-Space Multi-LoRA Serving Router.** We combine prompt-space BGE task cones, exact **$O(r^2 d)$ Grassmann subspace geometry** (`ρ = +0.9179` with task cones in `< 15 ms` without forming dense `ΔW`), an out-of-cone procedural-vs-factual gate, on-demand **`SakanaAI/text-to-lora`** hot-insertion, PIE selective authority tiers, and **adapter-grouped KV prefix caching** in a single OpenAI-compatible serving engine. Across `480` held-out prompts spanning `8` benchmarks (`6` in-library + `2` completely unseen OOD), accuracy rises from **`48.12% → 59.79%` (`+11.67 pts`, zero regressions)**: unseen factual `triviaqa` routes `60/60` to base fallback (`0.0 pts` harm, `0.058 ms`), unseen procedural `mbpp` hot-synthesizes a single adapter (`7.88 s`) and serves `59` cache hits (`0.069 ms`, `28.33% → 45.00%`), PIE confidence tiers stratify accuracy cleanly (`82.61% > 59.73% > 44.93%`), and adapter-grouped KV caching accelerates time-to-first-token (TTFT) by **`2.20×`** over interleaved multi-LoRA serving (`142.21 ms` vs `313.45 ms`, `75.0%` hit rate).
-3. **Linear-Attention Sparse-MoE Weight Autoencoding (`Qwen4-Theta 1.5B` v2.1).** We build a `1.52B`-parameter (`462.5M` active, `30.3%` active) weight-space variational autoencoder combining 18 alternating bidirectional Gated DeltaNet linear-attention layers, 6 bidirectional block-sparse full-attention layers, 4-stream low-rank Hyper-Connections (`hc_count=4, hc_lowrank=128`), and 36-expert (`top-6` active + shared) Sparse MoE. Kernel optimizations deliver **`2.49×`** faster GB10 training, **`1.90×`** faster H100 inference (`42.63 ms/win` steady-state), and `-19.62 GB` peak VRAM. Trained for `6,000` cumulative H100 steps (cloud GPU spend `$63.07`), `v2.1` achieves `10/10` monotonic held-out 4-zoo reconstruction gains (`raw R² +0.3427`, `ref20 R² +0.3608`, `gpt2 +156%` relative raw `R²`), aligns global 64-model weight geometry at `ρ = +0.7976` with official `theta-200M`, achieves **`AUC = 1.0000`** on `ResNet18 → ViT-S` shift detection, and reaches **`0.9714` AUC / `90.0%` 1-NN** backbone fingerprinting, **`66.67%` R@1 / `0.7207` MRR** `vit-cifar10` lineage retrieval (beating official `theta-200M` and `theta-1B`), and **`ρ = 0.9671`** epoch regression on a downstream weight-space utility suite.
-4. **Cross-Family PIE-Verified Multi-Model Coding Agent (`QT-Fusion v3`).** Extending cross-family calibrated verification from tree search to autonomous terminal/SWE execution, we pair an upfront **`claude-opus-5-5`** Architect & 2-turn Rescue escalation layer with a low-cost **`gemini-4-neon`** Executor (`70.5%` of execution turns), an OpenAI **`gpt-6.2-sol`** (`/v1/responses`) third-family failover, and a two-stage **Cross-Family PIE Terminal Verifier** (`gemini-decision-1` fast-path + `gpt-6-luna` deep auditor). Evaluated on **all `89/89` Official Pinned Terminal-Bench 2.1 tasks** rebuilt natively for `linux/arm64` (`0` x86-incompatible) under Harbor, strict single-pass `pass@1` (zero retries) reaches **`78 / 89` (`87.64%`)** with **`0` timeouts** (**`78 / 87` = `89.66%`** excluding `2` upstream provider cyber-policy blocks) at **`$0.2422`** median / **`$0.3515`** mean cost per task (`+33.3` to `+50.0 pp` over the controlled `2/6 = 33.3%` single-model `gemini-4-neon` baseline on the same 6 tasks), **`82 / 89` (`92.13%`)** two-run `pass@2`, and **`6 / 6` (`100.0%`) PIE rejection precision** with **`0` false rejections** across `190` verdicts (`0.30%` of clean v3 spend).
+3. **Linear-Attention Sparse-MoE Weight Autoencoding (`Qwen4-Theta 1.5B` v2.1).** We build a `1.52B`-parameter (`462.5M` active, `30.3%` active) weight-space variational autoencoder combining 18 alternating bidirectional Gated DeltaNet linear-attention layers, 6 bidirectional block-sparse full-attention layers, 4-stream low-rank Hyper-Connections (`hc_count=4, hc_lowrank=128`), and 36-expert (`top-6` active + shared) Sparse MoE. Kernel optimizations deliver **`2.49×`** faster GB10 training, **`1.90×`** faster H100 inference (`42.63 ms/win` steady-state), and `-19.62 GB` peak VRAM. Trained for `6,000` cumulative H100 steps (total project cloud spend `$63.07`), `v2.1` achieves `10/10` monotonic held-out 4-zoo reconstruction gains (`raw R² +0.3427`, `ref20 R² +0.3608`, `gpt2 +156%` relative raw `R²`), aligns global 64-model weight geometry at `ρ = +0.7976` with official `theta-200M`, achieves **`AUC = 1.0000`** on `ResNet18 → ViT-S` shift detection, and reaches **`0.9714` AUC / `90.0%` 1-NN** backbone fingerprinting, **`66.67%` R@1 / `0.7207` MRR** `vit-cifar10` lineage retrieval (beating official `theta-200M` and `theta-1B`), and **`ρ = 0.9671`** epoch regression on a downstream weight-space utility suite.
 
-Equally important, we report three **honest negative findings** and five **real systems bugs** caught during evaluation: (i) analytical Grassmann geometry (`ρ = +0.9179`) still decisively beats strided-8 neural LoRA indexing (`+0.350`–`+0.468`), so production serving keeps exact Grassmann; (ii) global weight sign-flip augmentation (`--weight-aug`) improved reconstruction `R²` and family AUC (`1.0000`) while compressing within-`ViT-S` variance (`swap_spearman_rho: +0.7991 → -0.0626`), and `6k`-step CIFAR-10 midpoint reconstruction remains functional-accuracy-limited (`10.26%`); and (iii) on Official TB 2.1, `2` security tasks remain gated by upstream provider cybersecurity filters and `5` tasks represent persistent frontier capability gaps (`install-windows-3.11`, `make-doom-for-mips`, `make-mips-interpreter`, `pytorch-model-cli`, `video-processing`).
+Equally important, we report two **honest negative findings** and three **real systems bugs** caught during evaluation: (i) analytical Grassmann geometry (`ρ = +0.9179`) still decisively beats strided-8 neural LoRA indexing (`+0.350`–`+0.468`), so production serving keeps exact Grassmann; and (ii) global weight sign-flip augmentation (`--weight-aug`) improved reconstruction `R²` and family AUC (`1.0000`) while compressing within-`ViT-S` variance (`swap_spearman_rho: +0.7991 → -0.0626`), and `6k`-step CIFAR-10 midpoint reconstruction remains functional-accuracy-limited (`10.26%`).
+
+*(Note: Our downstream application of Track 1's Cross-Family PIE Verifier to autonomous coding agents — **QT-Fusion v3**, achieving `78/89 = 87.64%` clean `pass@1` and `6/6 = 100%` PIE rejection precision across 190 verdicts on Official Terminal-Bench 2.1 — has been spun out to its own repository at [github.com/Droptops/qt-fusion](https://github.com/Droptops/qt-fusion).)*
 
 ---
 
@@ -29,9 +30,8 @@ Modern LLM deployments increasingly operate as **multi-adapter, multi-budget inf
 - **Search collapse in test-time pruning.** Self-judging language models are famously overconfident (`ECE ≈ 0.90`), wasting tokens on dead reasoning branches. Yet replacing self-judging with a well-calibrated verifier is still insufficient if branch pruning uses a naive fixed threshold when the base rate of dead branches exceeds `90%`: every sibling at a valid search state gets killed simultaneously.
 - **Routing brittleness and KV cache thrashing under multi-LoRA serving.** Prompt-only adapter routers cannot assess compatibility between unseen adapters or prevent parametric factual degradation when an out-of-domain (OOD) prompt falls near an adapter boundary. Meanwhile, naive interleaved multi-LoRA scheduling thrashes shared system-prompt KV caches (`0%` hit rate), inflating TTFT above uncached base inference.
 - **Scalability limits of dense weight autoencoders.** Analyzing or indexing checkpoints in parameter space (e.g., `Theta-200M`/`Theta-1B`) relies on dense quadratic attention over long weight-token sequences. Extending weight autoencoders to linear-attention hybrid sparse-MoE backbones (`Qwen4-Theta 1.5B`) raises open questions around kernel speed, LoRA `GL(r)` gauge invariance, and whether neural weight encoders outperform exact analytical low-rank geometry.
-- **Cost, silence, and verification failures in single-family coding agents.** Running a frontier reasoning model on every bash step of a multi-turn CLI benchmark is expensive (`$1–$3+/task`), while running a single cheap model suffers planning errors, silent empty-turn refusal loops, and unverified premature completion. Combining asymmetric multi-family delegation with an independent low-cost PIE completion verifier tests whether cross-family calibration generalizes from toy tree search to real Dockerized engineering tasks.
 
-QT 3.14 addresses all four questions inside one reproducible, falsification-first framework. Every benchmark in this paper obeys strict train/dev/test isolation, zero test-set tuning, and explicit pre-registered or head-to-head acceptance gates.
+QT 3.14 addresses all three questions inside one reproducible, falsification-first framework. Every benchmark in this paper obeys strict train/dev/test isolation, zero test-set tuning, and explicit pre-registered or head-to-head acceptance gates.
 
 ---
 
@@ -89,17 +89,6 @@ Because a LoRA modifies every layer's key/value projections, prefix KV tensors d
 - **Fine-Grained Sparse MoE:** `36` routed experts (`top-6` active) + `1` shared expert (`moe_intermediate_size = 384`), accelerated via zero-sync CUTLASS `torch._grouped_mm` dispatch with zero Python expert loops.
 - **Weight-Space Objectives & LoRA Canonicalization:** Standardized per-token MSE + auxiliary load-balancing loss, co-trained with `GL(r)` SVD-canonicalized procedural rank-16 LoRAs (`512..4096`-dim) and non-cancelling second-order pooling (`delta_energy`, `delta_gram`, `delta_hybrid`) to overcome zero-mean sign cancellation (`mean_t(ΔZ_t)` collapse).
 - **Optimizer:** Hybrid **Muon** (Newton–Schulz orthogonalized updates on 2D hidden weights) + **AdamW** on embeddings/norms/projections, strictly maintaining **FP32 master weights** under BF16 autocast.
-
----
-
-### 2.4 Track 4 — QT-Fusion v3: Asymmetric Three-Family Coding Harness & PIE Terminal Verification
-
-QT-Fusion v3 (`qt_fusion/`) applies cross-family calibration and asymmetric model routing to autonomous shell/code agents running inside Docker sandboxes (Harbor / LocalSandbox):
-
-1. **Asymmetric Architect + Executor Split:** At turn 0, **`claude-opus-5-5`** acts as a single-call **Architect** (`8.2%` of total spend) producing a structured execution plan, file hypotheses, and verification checklist. Routine multi-step shell, edit, and test turns execute on fast, inexpensive **`gemini-4-neon`** (`max_tokens = 16,384`, handling `70.5%` of turns in the full-89 run).
-2. **Empty-Response-Aware 3-Family Failover & Sustained `architect_rescue`:** Whenever the primary Executor throws a provider error, returns an empty refusal/thought-only turn, or stalls for `3+` consecutive failing/no-op turns, QT-Fusion escalates across model families — first to **`claude-opus-5-5`** for a sustained `2`-turn `architect_rescue` window (`escalation_turns = 2`) and then to OpenAI **`gpt-6.2-sol`** via native `/v1/responses` (`_chat_openai_responses()`) when both Gemini and Anthropic refuse. Consecutive empty/refusal turns are capped (`max_consecutive_empty_turns = 3`) to prevent runaway token burn.
-3. **Two-Stage Cross-Family PIE Terminal Verifier (`qt_fusion/pie_verifier.py`):** Before accepting a candidate completion, a fast calibrated decision model (**`gemini-decision-1`**, `$0.0008/call`) inspects the task prompt, git/file artifacts, and final command evidence. Whenever calibrated confidence falls below the decision band (`p < 0.72` or zero independent evidence), PIE escalates to a third-family deep auditor (**`gpt-6-luna`**) that returns specific actionable defects and forces the Executor to keep working instead of terminating prematurely.
-4. **Cooperative Wall-Clock Deadlines & Byte-Exact File I/O:** A cooperative `780s` deadline inside `QTFusionAgent.run()` triggers a forced final verification/synthesis pass before Harbor's `900s` hard kill, eliminating abrupt timeouts while preserving 100% of partial token/cost telemetry on cancellation. `BaseSandbox.write_file()` writes wrapped base64 streams via `printf '%s' ... | base64 -d > <path>` (and `: > <path>` for empty files) to guarantee byte-exact fidelity.
 
 ---
 
@@ -178,24 +167,6 @@ On our downstream weight-space utility benchmark (`benchmarks/utility_bench_qwen
 
 ---
 
-### 3.4 Track 4 — QT-Fusion v3 on Official Terminal-Bench 2.1 (`89 / 89` Native ARM64)
-
-We rebuilt all `89 / 89` pinned Official Terminal-Bench 2.1 Docker environments (`terminal-bench/terminal-bench-2-1@sha256:7d7bdc1cbedad549fc1140404bd4dc45e5fd0ea7c4186773687d177ad3a0699a`) natively for `linux/arm64` on DGX Spark (`0` x86-incompatible tasks; `3` tasks required upstream Debian `bullseye` EOL archive / dead GitHub repo packaging fixes with zero task semantic changes, and all `3` passed in both full-89 sweeps). All Harbor runs used `qt-fusion-harbor:0.20.0`, `QT_FUSION_PROFILE=trifamily`, `QT_FUSION_MAX_TURNS=32`, `-n 4`, and `28/28` unit tests in `tests/test_qt_fusion.py`.
-
-| Configuration | Protocol (Pinned TB 2.1 `arm64`) | Official Score | Timeouts / Exc | Mean / Median Cost | Key Outcome |
-|---|---|---:|---:|---:|---|
-| Baseline ReAct (`gemini-4-neon`) | 6-task controlled baseline | `2 / 6` (`33.3%`) | `0` / `2` `BadRequestError` | `$0.0818` | Single-model ReAct without Fusion/PIE |
-| QT-Fusion (same 6 tasks) | Control / Full-89 v2 | **`4–5 / 6` (`66.7–83.3%`)** | `0` / `0` | `$0.17–$0.19` | **`+33.3` to `+50.0 pp`** harness lift, `0` errors |
-| QT-Fusion v2 (Full 89) | Single-pass `pass@1` | **`76 / 89` (`85.39%`)** | `2` / `0` | `$0.3378` / `$0.2273` | Baseline full sweep (`$30.06` recorded) |
-| **QT-Fusion v3 (Full 89 Clean)** | **Strict `pass@1`, 0 retries** | **`78 / 89` (`87.64%`)** | **`0` / `1` (`cyber_policy`)** | **`$0.3515` / `$0.2422`** | **`78 / 87` (`89.66%`) excl. 2 cyber-policy blocks (`$31.28`)** |
-| QT-Fusion `v2 ∪ v3_clean` | Two-run `pass@2` union | **`82 / 89` (`92.13%`)** | — | — | `83 / 89` (`93.26%`) incl. `v3_retry_2_oai` `vulnerable-secret` pass |
-
-- **Structural Fixes Held `100%` on Clean Single Pass:** Comparing `v2` (`76/89`) to independent zero-retry `v3_clean` (`78/89`), all `+6` structural gains flipped `FAIL/TIMEOUT → PASS` (`adaptive-rejection-sampler`, `dna-insert`, `fix-code-vulnerability`, `gcode-to-text`, `largest-eigenval`, `regex-chess`), while `4` multi-step CLI tasks exhibited ordinary `pass@1` stochastic flips (`configure-git-webserver`, `filter-js-from-html`, `rstan-to-pystan`, `winning-avg-corewars`). Only `5` tasks (`5.6%`) failed both sweeps due to genuine model capability limits (`install-windows-3.11`, `make-doom-for-mips`, `make-mips-interpreter`, `pytorch-model-cli`, `video-processing`), plus `2` upstream cybersecurity policy blocks (`break-filter-js-from-html`, `vulnerable-secret`).
-- **Cross-Family PIE Verifier Precision (`201` Total Harbor Trials):** Across `190` PIE verdicts (`86` v2 + `19` v3 validation + `85` clean v3), PIE achieved **`6 / 6` (`100.0%`) rejection precision** and **`0` (`0.0%`) false rejections** at a total cumulative verifier spend of **`$0.3378`** (`0.48%` of `$71.07` total campaign spend; **`$0.0947` = `0.30%`** on the clean v3 run).
-- **Explicit Benchmark Boundary:** Official Terminal-Bench 2.1 (`87.64%` clean `pass@1`, frontier reference band `85–92.8%` at `~$1–$3+/task`) is distinct from the substantially harder AA Coding Agent Index v2.1 / Terminal-Bench 4.1 (`~58` band), and these numbers must not be conflated.
-
----
-
 ## 4. Honest Negative Findings & Real Systems Bug Catches
 
 We report every failure mode uncovered during development rather than filtering unfavorable outcomes:
@@ -206,33 +177,30 @@ Co-training `Qwen4-Theta v2.1` on procedural rank-16 LoRAs (`512..4096`-dim) suc
 ### 4.2 Negative Finding 2: `--weight-aug` Sign-Flip vs Within-ViT Residual Ranking (`Pillar 2`)
 In the strict Pillar 2 cross-family swap (`ResNet18` old span → `ViT-S` new span), `v2.1` improved family detection to **`AUC = 1.0000`** (`mean_e_new = 0.0987` vs `null_q99 = 0.0413`), yet within-`ViT-S` residual rank correlation dropped from `v1 2k`'s **`+0.7991` (`PASS`, `p = 2.8e-6`)** to **`-0.0626` (`KILL`, `p = 0.77`)**. Diagnostics trace this directly to global random weight sign-flip augmentation (`--weight-aug`), which acts as a regularizer for reconstruction `R²` and inter-family separation but collapses subtle symmetric intra-`ViT-S` variance (`within-ViT pairwise ρ = +0.1364`). Future runs optimizing intra-family ranking should disable global sign-flip augmentation.
 
-### 4.3 Five Real Systems Bugs Caught & Fixed
+### 4.3 Three Real Systems Bugs Caught & Fixed
 1. **`transformers 5.x` Meta-Device `persistent=False` RoPE Corruption (`sparse_attention.py`):** Under `from_pretrained()`, `transformers 5.x` materializes non-persistent buffers via uninitialized `torch.empty`, silently filling `PartialRotaryEmbedding.inv_freq` with heap garbage (`0.0`, `6e-16`, or `NaN`). Replaced with deterministic lazy device-cached `_get_inv_freq(device)` and locked via unit test `test_from_pretrained_preserves_rope_inv_freq_and_exact_output`.
 2. **BF16 Master Weights on `--resume` (`train.py`):** Resuming from a BF16 safetensors export without `.float()` silently ran Muon+AdamW on 7-bit-mantissa master weights, degrading `4zoo_R2` from `0.3333 → 0.3273`. Caught early (saving `~$25`), fixed with mandatory FP32 master promotion, and verified by `10/10` monotonic `[NEW BEST]` checkpoints in `v2.1`.
 3. **Zero-Mean `ΔZ` Sign Cancellation (`autoencoder.py`):** Naive `mean_t(ΔZ_t)` pooling across zero-mean weight slices cancels LoRA delta norm to `0.0080` (`vs_cone = -0.4357`). Resolved via `GL(r)` canonicalization and second-order `delta_energy` / `delta_gram` pooling.
-4. **Silent Trailing Newline Corruption in `BaseSandbox.write_file()` (`qt_fusion/sandbox.py`):** Piping `echo '<b64>' | base64 -d` injected a silent extra `\n` at the end of written files, breaking exact-byte tasks such as `dna-insert` and `regex-chess`. Fixed with wrapped `printf '%s' ... | base64 -d` (`: > path` for empty files) and locked with a live bash byte-exactness unit test.
-5. **OpenAI GPT-6 Reasoning + Tool-Calling Endpoint Mismatch (`qt_fusion/providers.py`):** `gpt-6.2-sol` rejects `reasoning_effort='none'` on `/v1/chat/completions` when function tools are attached, causing failover `BadRequestError` crashes during v2/v3 validation. Resolved by routing GPT-6 models through native OpenAI `/v1/responses` (`_chat_openai_responses()`) with exact `function_call` / `function_call_output` translation, locked by `2` unit tests.
 
 ---
 
 ## 5. Reproducibility & Compute Ledger
 
-All experiments were executed across two local NVIDIA DGX Spark (`GB10`) nodes, temporary NVIDIA Brev `2× H100 NVL 96 GB` cloud instances (`$5.69/hr`), and frontier provider APIs for the 201-trial Official Terminal-Bench 2.1 campaign:
+All experiments were executed across two local NVIDIA DGX Spark (`GB10`) nodes and temporary NVIDIA Brev `2× H100 NVL 96 GB` cloud instances (`$5.69/hr`):
 
-| Phase | Compute / API | Total Spend | Key Artifacts |
+| Phase | Compute | Total Spend | Key Artifacts |
 |---|---|---:|---|
 | QT 3.14 v1 (Pillar 1/2/3 + H100 2k) | `2× GB10` + `2× H100 NVL` | `$21.77` | `results/h100_run/`, `results/pillar3_pie/`, `results/pillar3_routing/` |
 | QT 3.14 v2 (PIE v2 + Unified Router + H100 v2.1 6k) | `2× GB10` + `2× H100 NVL` | `$41.30` | `results/pillar3_pie_v2/`, `results/unified_router/`, `results/h100_v2_run/` |
 | Serving Server + `Qwen4-Theta` Utility Bench | Local `GB10` (`Spark`) | `$0.00` | `serving/`, `benchmarks/utility_bench_qwen4_theta.py`, `results/qwen4_theta_v21_utility_bench.json` |
-| QT-Fusion v2/v3 Full 89-Task Official TB 2.1 Campaign (`201` Harbor trials) | Local `Spark-FE` (`arm64`) + Frontier APIs | `$71.07` | `qt_fusion/`, `AGENT_CARD.md`, `results/harbor_tb21_full89/{v2,v3,v3_clean}/` |
-| **Total End-to-End Project Spend** | **Cloud GPU (`$63.07`) + Agent API (`$71.07`)** | **`$134.14`** | Full JSON/CSV/Harbor archives, SHA-256 pre-registrations, `48` unit tests |
+| **Total End-to-End Project Cloud Spend** | — | **`$63.07`** | Full JSON/CSV reports, SHA-256 pre-registrations, `20/20` unit tests |
 
-To reproduce the serving stack, QT-Fusion v3 harness, or test suite:
+To reproduce the serving stack or run the test suite:
 ```bash
 git clone https://github.com/Droptops/qt314.git
 cd qt314
-pip install -e ".[serving,fusion,dev]"
-pytest -q tests/test_qt_fusion.py tests/test_serving_api.py qwen4-theta/tests/test_qwen4_theta.py
+pip install -e ".[serving,dev]"
+pytest -q
 python -m serving.server --host 0.0.0.0 --port 8314
 ```
 
@@ -240,4 +208,4 @@ python -m serving.server --host 0.0.0.0 --port 8314
 
 ## 6. Conclusion
 
-QT 3.14 demonstrates that unifying calibrated decision theory, exact algebraic weight geometry, hardware-aware serving, and asymmetric multi-family agent verification produces large, verifiable wins on disciplined budgets (`$63.07` GPU compute + `$71.07` 201-trial TB 2.1 API sweep). State-level fatal-kill control unlocks **`3.66×`** token-efficiency gains *while beating unpruned search accuracy*; exact $O(r^2 d)$ Grassmann indexing paired with task cones, procedural-vs-factual gating, live Text-to-LoRA synthesis, and adapter-keyed KV caching lifts 8-benchmark serving accuracy by **`+11.67 pts` with zero regressions** and **`2.20×` faster TTFT**; `Qwen4-Theta 1.5B v2.1` validates linear-attention sparse-MoE weight autoencoding with **`2.49×` faster kernels**, **`ρ = +0.7976`** global geometry alignment, and **`0.9714` AUC** backbone fingerprinting; and **QT-Fusion v3** extends cross-family PIE verification to **`87.64%` (`78/89`)** strict single-pass `pass@1` (**`0` timeouts**, **`$0.24` median/task**, **`100%` PIE rejection precision across 190 verdicts**) on Official Terminal-Bench 2.1 — while transparently documenting every negative finding, systems bug, and policy boundary encountered along the way.
+QT 3.14 demonstrates that unifying calibrated decision theory, exact algebraic weight geometry, and hardware-aware serving produces large, verifiable wins on modest budgets (`$63.07` total cloud compute). State-level fatal-kill control unlocks **`3.66×`** token-efficiency gains *while beating unpruned search accuracy*; exact $O(r^2 d)$ Grassmann indexing paired with task cones, procedural-vs-factual gating, live Text-to-LoRA synthesis, and adapter-keyed KV caching lifts 8-benchmark serving accuracy by **`+11.67 pts` with zero regressions** and **`2.20×` faster TTFT**; and `Qwen4-Theta 1.5B v2.1` validates linear-attention sparse-MoE weight autoencoding with **`2.49×` faster kernels**, **`ρ = +0.7976`** global geometry alignment, and **`0.9714` AUC** backbone fingerprinting — while cleanly documenting exactly where analytical geometry still wins. For our spun-out cross-family PIE coding agent (`QT-Fusion v3`, `87.64%` clean `pass@1` on Official Terminal-Bench 2.1), see **[github.com/Droptops/qt-fusion](https://github.com/Droptops/qt-fusion)**.

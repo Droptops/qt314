@@ -4,16 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "qt314"
-version = "3.0.0"
-description = "QT 3.14: Cross-Family PIE Coding Agent (QT-Fusion v3), Unified Multi-LoRA Serving, Calibrated Tree Pruning, and Linear-Attention Weight Autoencoding (Qwen4-Theta)"
+version = "2.1.1"
+description = "QT 3.14: Unified Weight-Space Multi-LoRA Serving, PIE Calibrated Pruning, and Linear-Attention Weight Autoencoding (Qwen4-Theta 1.5B)"
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.11"
 authors = [{ name = "Droptops" }]
 keywords = [
-    "coding-agent",
-    "cross-family-verification",
-    "terminal-bench",
     "lora",
     "multi-lora-serving",
     "grassmann-manifold",
@@ -36,11 +33,6 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-fusion = [
-    "google-genai>=3.5.0",
-    "openai>=1.60",
-    "anthropic>=0.45",
-]
 serving = [
     "fastapi>=0.115",
     "uvicorn>=0.32",
@@ -54,11 +46,10 @@ dev = [
 
 [project.scripts]
 qt314-serve = "serving.server:main"
-qt-fusion = "qt_fusion.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["unified_router*", "serving*", "pillar1_benchmark*", "pillar2_blindspots_range*", "pillar3_pie_routing*", "qt_fusion*"]
+include = ["unified_router*", "serving*", "pillar1_benchmark*", "pillar2_blindspots_range*", "pillar3_pie_routing*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests", "qwen4-theta/tests"]

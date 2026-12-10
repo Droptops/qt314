@@ -20,7 +20,7 @@ pipeline_tag: feature-extraction
 **`Qwen4-Theta-1.5B-v2.1`** is a `1.52B`-parameter (`462.5M` active per token, `30.3%` active) sparse Mixture-of-Experts weight-space variational autoencoder trained to compress, reconstruct, refine, and embed neural network checkpoints across heterogeneous architectures (`ResNet-18`, `ViT`, `GPT-2`) and low-rank adapters (`LoRA`).
 
 - **Codebase & Technical Paper:** [github.com/Droptops/qt314](https://github.com/Droptops/qt314)
-- **Sibling Cross-Family Coding Agent Card (QT-Fusion v3):** [AGENT_CARD.md](https://github.com/Droptops/qt314/blob/main/AGENT_CARD.md) (`78/89 = 87.64%` clean single-pass `pass@1` on Official Terminal-Bench 2.1)
+- **Related Spun-Out Coding Agent (`QT-Fusion v3`):** [github.com/Droptops/qt-fusion](https://github.com/Droptops/qt-fusion) ([AGENT_CARD.md](https://github.com/Droptops/qt-fusion/blob/main/AGENT_CARD.md) — independent PIE-verified coding harness; does not use `Qwen4-Theta`)
 - **Format:** `bfloat16` `safetensors` (`3.05 GB`, verified `0.0000` `R²` delta vs FP32 master weights on the 16-model held-out 4-zoo eval)
 - **License:** Apache-2.0
 
